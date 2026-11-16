@@ -259,7 +259,9 @@
       "patterns": "Minták",
       "environment": "Környezet",
       "dataQuality": "Adatminőség"
-    }
+    },
+    "quickSearch": "Gyorskeresés",
+    "skipToContent": "Ugrás a fő tartalomra"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Az eBird felfedezése (új lapon nyílik meg)",
         "compareCalls": "Hangok összehasonlítása",
         "compareCallsAria": "{name} hangjainak összehasonlítása a Cornell All About Birds oldalon (új lapon nyílik meg)"
+      },
+      "funFact": {
+        "title": "Érdekesség",
+        "another": "Másik érdekesség",
+        "unavailable": "Ehhez a fajhoz még nincs forrással ellátott érdekesség.",
+        "loadFailed": "Az érdekességek nem tölthetők be. Próbálja újra."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "használt",
       "free": "szabad",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Állomás állapota",
+      "description": "A kamerák, a vizuális import és a hangelemzés élő állapota.",
+      "camerasOnline": "Online kamerák",
+      "audioInference": "Hangkövetkeztetés (átlag)",
+      "lastAudio": "Utolsó sikeres hangelemzés",
+      "imported": "Importált megfigyelések",
+      "pipeline": "Feldolgozás állapota",
+      "lastImport": "Utolsó sikeres import",
+      "notConfigured": "Nincs beállítva",
+      "paused": "Ütemezett szünet",
+      "importFailures": "Importálási hibák (munkamenet)",
+      "audioDrops": "Eldobott hangblokkok (munkamenet)",
+      "updated": "Ellenőrizve: {time}",
+      "partialError": "Néhány állapotellenőrzés sikertelen volt. A hiányzó értékek ismeretlenként jelennek meg; frissítsen az újrapróbálkozáshoz.",
+      "liveNote": "Csak élő állapot. A munkamenet számlálói újraindításkor nullázódnak. A kamerák rendelkezésre állása, a videókövetkeztetés késleltetése, a YA-WAMF állapota és a szinkronizálási késés itt nincs mérve."
     }
   },
   "terminal": {

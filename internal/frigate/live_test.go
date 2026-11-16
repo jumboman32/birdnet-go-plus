@@ -21,6 +21,8 @@ func TestFrigateLiveFrames(t *testing.T) {
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		assert.Equal(t, "/api/feeder", r.URL.Path)
 		assert.Equal(t, "3", r.URL.Query().Get("fps"))
+		assert.Equal(t, "0", r.URL.Query().Get("timestamp"), "do not overlay the camera's own clock")
+		assert.Equal(t, "1", r.URL.Query().Get("bbox"), "keep bird detection boxes visible")
 		cookie, err := r.Cookie("frigate_token")
 		assert.NoError(t, err)
 		if cookie != nil {

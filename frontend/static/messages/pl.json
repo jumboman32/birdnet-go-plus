@@ -259,7 +259,9 @@
       "patterns": "Wzorce",
       "environment": "Środowisko",
       "dataQuality": "Jakość danych"
-    }
+    },
+    "quickSearch": "Szybkie wyszukiwanie",
+    "skipToContent": "Przejdź do głównej treści"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Odkryj eBird (otwiera nową kartę)",
         "compareCalls": "Porównaj głosy",
         "compareCallsAria": "Porównaj głosy {name} w Cornell All About Birds (otwiera nową kartę)"
+      },
+      "funFact": {
+        "title": "Ciekawostka",
+        "another": "Inna ciekawostka",
+        "unavailable": "Dla tego gatunku nie ma jeszcze ciekawostki z podanym źródłem.",
+        "loadFailed": "Nie udało się wczytać ciekawostek. Spróbuj ponownie."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "użyte",
       "free": "wolne",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stan stacji",
+      "description": "Bieżący stan kamer, importu obserwacji wizualnych i analizy dźwięku.",
+      "camerasOnline": "Kamery online",
+      "audioInference": "Inferencja dźwięku (średnia)",
+      "lastAudio": "Ostatnia udana analiza dźwięku",
+      "imported": "Zaimportowane obserwacje",
+      "pipeline": "Stan przetwarzania",
+      "lastImport": "Ostatni udany import",
+      "notConfigured": "Nie skonfigurowano",
+      "paused": "Zaplanowana przerwa",
+      "importFailures": "Błędy importu (sesja)",
+      "audioDrops": "Odrzucone bloki dźwięku (sesja)",
+      "updated": "Sprawdzono o {time}",
+      "partialError": "Niektóre kontrole stanu nie powiodły się. Niedostępne odczyty są oznaczone jako nieznane; odśwież, aby ponowić próbę.",
+      "liveNote": "Tylko bieżący stan. Liczniki sesji są zerowane przy ponownym uruchomieniu. Historyczna dostępność kamer, opóźnienie inferencji wideo, stan YA-WAMF i opóźnienie synchronizacji nie są tu mierzone."
     }
   },
   "terminal": {

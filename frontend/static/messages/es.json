@@ -259,7 +259,9 @@
       "patterns": "Patrones",
       "environment": "Entorno",
       "dataQuality": "Calidad de datos"
-    }
+    },
+    "quickSearch": "Búsqueda rápida",
+    "skipToContent": "Saltar al contenido principal"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Explorar eBird (abre una pestaña nueva)",
         "compareCalls": "Comparar cantos",
         "compareCallsAria": "Comparar los cantos de {name} en Cornell All About Birds (abre una pestaña nueva)"
+      },
+      "funFact": {
+        "title": "Dato curioso",
+        "another": "Otro dato",
+        "unavailable": "Todavía no hay datos con fuente disponibles para esta especie.",
+        "loadFailed": "No se pudieron cargar los datos. Inténtalo de nuevo."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "usado",
       "free": "libre",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Estado de la estación",
+      "description": "Estado en directo de las cámaras, la importación visual y el análisis de audio.",
+      "camerasOnline": "Cámaras conectadas",
+      "audioInference": "Inferencia de audio (media)",
+      "lastAudio": "Último análisis de audio correcto",
+      "imported": "Observaciones importadas",
+      "pipeline": "Estado del procesamiento",
+      "lastImport": "Última importación correcta",
+      "notConfigured": "Sin configurar",
+      "paused": "Pausa programada",
+      "importFailures": "Fallos de importación (sesión)",
+      "audioDrops": "Bloques de audio descartados (sesión)",
+      "updated": "Comprobado a las {time}",
+      "partialError": "Algunas comprobaciones fallaron. Las lecturas no disponibles se muestran como desconocidas; actualiza para reintentar.",
+      "liveNote": "Solo estado en directo. Los contadores de sesión se restablecen al reiniciar. Aquí no se miden la disponibilidad histórica de las cámaras, la latencia de inferencia de vídeo, el estado de YA-WAMF ni el retraso de sincronización."
     }
   },
   "terminal": {

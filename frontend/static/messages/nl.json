@@ -259,7 +259,9 @@
       "patterns": "Patronen",
       "environment": "Omgeving",
       "dataQuality": "Gegevenskwaliteit"
-    }
+    },
+    "quickSearch": "Snel zoeken",
+    "skipToContent": "Naar hoofdinhoud"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "eBird verkennen (opent een nieuw tabblad)",
         "compareCalls": "Roepen vergelijken",
         "compareCallsAria": "Roepen van {name} vergelijken op Cornell All About Birds (opent een nieuw tabblad)"
+      },
+      "funFact": {
+        "title": "Wist je dat?",
+        "another": "Nog een weetje",
+        "unavailable": "Voor deze soort is nog geen weetje met bron beschikbaar.",
+        "loadFailed": "De weetjes konden niet worden geladen. Probeer het opnieuw."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "gebruikt",
       "free": "vrij",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stationstatus",
+      "description": "Actuele status van camera’s, visuele import en audioanalyse.",
+      "camerasOnline": "Camera’s online",
+      "audioInference": "Audio-inferentie (gemiddeld)",
+      "lastAudio": "Laatste geslaagde audioanalyse",
+      "imported": "Geïmporteerde waarnemingen",
+      "pipeline": "Verwerkingsstatus",
+      "lastImport": "Laatste geslaagde import",
+      "notConfigured": "Niet ingesteld",
+      "paused": "Geplande pauze",
+      "importFailures": "Importfouten (sessie)",
+      "audioDrops": "Verworpen audioblokken (sessie)",
+      "updated": "Gecontroleerd om {time}",
+      "partialError": "Sommige statuscontroles zijn mislukt. Niet-beschikbare metingen worden als onbekend weergegeven; vernieuw om opnieuw te proberen.",
+      "liveNote": "Alleen actuele status. Sessietellers worden bij een herstart gewist. Camera-uptime, video-inferentievertraging, YA-WAMF-status en synchronisatievertraging worden hier niet gemeten."
     }
   },
   "terminal": {

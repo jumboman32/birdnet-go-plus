@@ -4,9 +4,10 @@ import { renderTyped } from '../../../../../test/render-helpers';
 import DetectionCardGrid from './DetectionCardGrid.svelte';
 
 describe('Recent audio and camera detections', () => {
-  it('keeps overlapping IDs separate and orders cards by observation time', () => {
+  it.each([false, true])('keeps cards ordered with compact=%s', compact => {
     const { container } = renderTyped(DetectionCardGrid, {
       props: {
+        compact,
         data: [
           {
             id: 8,
@@ -21,6 +22,7 @@ describe('Recent audio and camera detections', () => {
             confidence: 0.9,
             verified: 'unverified',
             locked: false,
+            spectrogramOnly: true,
           },
         ],
         cameraData: [
@@ -35,6 +37,7 @@ describe('Recent audio and camera detections', () => {
         onRefresh: vi.fn(),
       },
     });
+    expect(container.querySelectorAll('.spectrogram-container')).toHaveLength(compact ? 0 : 1);
     const cards = container.querySelectorAll('article');
     expect(cards).toHaveLength(2);
     expect(cards[0]).toHaveTextContent('Blue Jay');

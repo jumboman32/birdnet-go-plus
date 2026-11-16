@@ -47,6 +47,7 @@
 
   interface Props {
     data: Detection[];
+    compact?: boolean;
     cameraData?: VisualObservation[];
     loading?: boolean;
     error?: string | null;
@@ -63,6 +64,7 @@
 
   let {
     data = [],
+    compact = false,
     cameraData = [],
     loading = false,
     error = null,
@@ -210,6 +212,7 @@
 </script>
 
 <section
+  class:compact
   class={cn(
     'card col-span-12 h-full bg-[var(--color-base-100)] shadow-sm rounded-2xl border border-border-100 overflow-hidden',
     className
@@ -220,13 +223,13 @@
     <div class="flex items-center justify-between">
       <div class="flex flex-col">
         <h3 class="font-semibold">{t('dashboard.recentDetections.title')}</h3>
-        <p class="text-sm text-[var(--color-base-content)]/60">
+        <p class:hidden={compact} class="text-sm text-[var(--color-base-content)]/60">
           {t('dashboard.recentDetections.subtitle')}
         </p>
       </div>
       <div class="flex items-center gap-3">
         <!-- Custom Show Limit Dropdown -->
-        <div class="limit-dropdown-container">
+        <div class:hidden={compact} class="limit-dropdown-container">
           <button
             bind:this={dropdownButtonRef}
             type="button"
@@ -303,7 +306,7 @@
           <div
             class="absolute inset-0 bg-[var(--color-base-100)]/80 z-20 flex items-center justify-center rounded-lg pointer-events-none"
           >
-            <span class="loading loading-spinner loading-md"></span>
+            <span role="status">{t('common.loading')}</span>
           </div>
         {/if}
 
@@ -321,6 +324,8 @@
               {@const detection = item.detection}
               <DetectionCard
                 {detection}
+                showSpectrogram={!compact}
+                showMetadata={!compact}
                 isNew={newDetectionIds.has(detection.id)}
                 isExcluded={isSpeciesExcluded(detection.commonName)}
                 {onFreezeStart}
@@ -359,6 +364,20 @@
 {/if}
 
 <style>
+  .compact .detection-cards-grid {
+    --recent-species-name-size: clamp(1.25rem, 2vw, 1.625rem);
+    --recent-card-height-scale: 1;
+    --recent-card-min-height: 14rem;
+
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    min-height: 0;
+  }
+
+  .compact .detection-cards-grid > :global(.detection-card) {
+    grid-column: auto;
+  }
+
   /* ========================================================================
      Custom Limit Dropdown Styling
      ======================================================================== */
@@ -481,14 +500,25 @@
     container-type: inline-size;
   }
 
+  /* Scale the shared photo/footer baseline equally for audio and camera cards. */
   .detection-cards-grid {
+    --recent-card-height-scale: 1.1;
+    --recent-card-min-height: 21.375rem;
+    --recent-card-row-gap: 1rem;
+
     display: grid;
     grid-template-columns: 1fr;
     grid-auto-rows: minmax(min-content, 1fr);
-    min-height: clamp(28rem, 65vh, 52rem);
+    row-gap: calc(var(--recent-card-row-gap) * var(--recent-card-height-scale));
+    min-height: calc(clamp(28rem, 65vh, 52rem) * var(--recent-card-height-scale));
   }
 
-  @container (min-width: 640px) {
+  .detection-cards-grid > :global(.detection-card) {
+    min-height: calc(var(--recent-card-min-height) * var(--recent-card-height-scale));
+  }
+
+  /* Preserve column counts after the overall content width is reduced by 5%. */
+  @container (min-width: 608px) {
     .detection-cards-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -498,7 +528,7 @@
     }
   }
 
-  @container (min-width: 960px) {
+  @container (min-width: 912px) {
     .detection-cards-grid.three-columns {
       grid-template-columns: repeat(3, minmax(0, 1fr));
     }

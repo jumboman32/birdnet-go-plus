@@ -259,7 +259,9 @@
       "patterns": "Modelli",
       "environment": "Ambiente",
       "dataQuality": "Qualità dei dati"
-    }
+    },
+    "quickSearch": "Ricerca rapida",
+    "skipToContent": "Vai al contenuto principale"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Esplora eBird (apre una nuova scheda)",
         "compareCalls": "Confronta i richiami",
         "compareCallsAria": "Confronta i richiami di {name} su Cornell All About Birds (apre una nuova scheda)"
+      },
+      "funFact": {
+        "title": "Curiosità",
+        "another": "Un’altra curiosità",
+        "unavailable": "Non è ancora disponibile una curiosità con fonte per questa specie.",
+        "loadFailed": "Impossibile caricare le curiosità. Riprova."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "usato",
       "free": "libero",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stato della stazione",
+      "description": "Stato in tempo reale di telecamere, importazione visiva e analisi audio.",
+      "camerasOnline": "Telecamere online",
+      "audioInference": "Inferenza audio (media)",
+      "lastAudio": "Ultima analisi audio riuscita",
+      "imported": "Osservazioni importate",
+      "pipeline": "Stato dell’elaborazione",
+      "lastImport": "Ultima importazione riuscita",
+      "notConfigured": "Non configurato",
+      "paused": "Pausa programmata",
+      "importFailures": "Importazioni fallite (sessione)",
+      "audioDrops": "Blocchi audio scartati (sessione)",
+      "updated": "Controllato alle {time}",
+      "partialError": "Alcuni controlli non sono riusciti. Le letture non disponibili sono indicate come sconosciute; aggiorna per riprovare.",
+      "liveNote": "Solo stato in tempo reale. I contatori di sessione si azzerano al riavvio. Qui non vengono misurati la disponibilità storica delle telecamere, la latenza di inferenza video, lo stato di YA-WAMF e il ritardo di sincronizzazione."
     }
   },
   "terminal": {

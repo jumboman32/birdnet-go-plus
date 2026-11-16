@@ -259,7 +259,9 @@
       "patterns": "Modeļi",
       "environment": "Vide",
       "dataQuality": "Datu kvalitāte"
-    }
+    },
+    "quickSearch": "Ātrā meklēšana",
+    "skipToContent": "Pāriet uz galveno saturu"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Izpētīt eBird (atver jaunu cilni)",
         "compareCalls": "Salīdzināt balsis",
         "compareCallsAria": "Salīdzināt {name} balsis vietnē Cornell All About Birds (atver jaunu cilni)"
+      },
+      "funFact": {
+        "title": "Interesants fakts",
+        "another": "Vēl viens fakts",
+        "unavailable": "Šai sugai vēl nav pieejams fakts ar avotu.",
+        "loadFailed": "Neizdevās ielādēt faktus. Mēģiniet vēlreiz."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "izmantots",
       "free": "brīvs",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stacijas stāvoklis",
+      "description": "Kameru, vizuālā importa un audio analīzes pašreizējais stāvoklis.",
+      "camerasOnline": "Tiešsaistes kameras",
+      "audioInference": "Audio inference (vidēji)",
+      "lastAudio": "Pēdējā veiksmīgā audio analīze",
+      "imported": "Importētie novērojumi",
+      "pipeline": "Apstrādes stāvoklis",
+      "lastImport": "Pēdējais veiksmīgais imports",
+      "notConfigured": "Nav konfigurēts",
+      "paused": "Plānota pauze",
+      "importFailures": "Importa kļūmes (sesija)",
+      "audioDrops": "Atmestie audio bloki (sesija)",
+      "updated": "Pārbaudīts {time}",
+      "partialError": "Dažas stāvokļa pārbaudes neizdevās. Nepieejamie rādījumi tiek parādīti kā nezināmi; atsvaidziniet, lai mēģinātu vēlreiz.",
+      "liveNote": "Tikai pašreizējais stāvoklis. Sesijas skaitītāji tiek atiestatīti pēc restartēšanas. Šeit netiek mērīta kameru vēsturiskā pieejamība, videoferences aizture, YA-WAMF stāvoklis un sinhronizācijas aizture."
     }
   },
   "terminal": {

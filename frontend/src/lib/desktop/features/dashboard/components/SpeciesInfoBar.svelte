@@ -220,7 +220,7 @@
 
   .species-name {
     font-weight: 750;
-    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-size: var(--recent-species-name-size, clamp(1.5rem, 2.5vw, 2rem));
     text-decoration: none;
     overflow-wrap: anywhere;
     color: white;

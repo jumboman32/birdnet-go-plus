@@ -256,6 +256,7 @@
 
   // System subpage title keys
   const systemSubpages: Record<string, string> = {
+    '/station-health': 'system.stationHealth.title',
     '/database': 'system.sections.database',
     '/terminal': 'system.sections.terminal',
     '/inference': 'system.sections.inference',

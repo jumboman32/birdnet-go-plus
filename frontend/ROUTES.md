@@ -40,6 +40,7 @@ All pages live under the `/ui/` prefix. `/` redirects to `/ui/dashboard` on the 
 | `/ui/system/inference`          | `system`                 | `views/System`                              | Server-side auth; section of the system page                                    |
 | `/ui/system/import-export`      | `system`                 | `views/System`                              | Server-side auth; section of the system page                                    |
 | `/ui/system/health`             | `system-health`          | `views/SystemHealth`                        | Server-side auth                                                                |
+| `/ui/system/station-health`     | `system`                 | `views/System`                              | Live camera, visual import and audio processing status; server-side auth        |
 | `/ui/settings`                  | `settings`               | `views/Settings`                            | Server-side auth; shows the `main` section without redirecting                  |
 | `/ui/settings/analysis`         | `settings`               | `views/Settings`                            | Server-side auth                                                                |
 | `/ui/settings/main`             | `settings`               | `views/Settings`                            | Server-side auth                                                                |

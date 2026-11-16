@@ -259,7 +259,9 @@
       "patterns": "Vzory",
       "environment": "Prostredie",
       "dataQuality": "Kvalita dát"
-    }
+    },
+    "quickSearch": "Rýchle vyhľadávanie",
+    "skipToContent": "Prejsť na hlavný obsah"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Preskúmať eBird (otvorí novú kartu)",
         "compareCalls": "Porovnať hlasy",
         "compareCallsAria": "Porovnať hlasy druhu {name} na Cornell All About Birds (otvorí novú kartu)"
+      },
+      "funFact": {
+        "title": "Zaujímavosť",
+        "another": "Ďalšia zaujímavosť",
+        "unavailable": "Pre tento druh zatiaľ nie je k dispozícii zaujímavosť so zdrojom.",
+        "loadFailed": "Zaujímavosti sa nepodarilo načítať. Skúste to znova."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "použité",
       "free": "voľné",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stav stanice",
+      "description": "Živý stav kamier, importu vizuálnych pozorovaní a analýzy zvuku.",
+      "camerasOnline": "Kamery online",
+      "audioInference": "Zvuková inferencia (priemer)",
+      "lastAudio": "Posledná úspešná analýza zvuku",
+      "imported": "Importované pozorovania",
+      "pipeline": "Stav spracovania",
+      "lastImport": "Posledný úspešný import",
+      "notConfigured": "Nenakonfigurované",
+      "paused": "Plánovaná prestávka",
+      "importFailures": "Zlyhania importu (relácia)",
+      "audioDrops": "Zahodené zvukové bloky (relácia)",
+      "updated": "Skontrolované o {time}",
+      "partialError": "Niektoré kontroly stavu zlyhali. Nedostupné údaje sú označené ako neznáme; obnovte ich pre nový pokus.",
+      "liveNote": "Iba živý stav. Počítadlá relácie sa pri reštarte vynulujú. Dostupnosť kamier, latencia videoinferencie, stav YA-WAMF a oneskorenie synchronizácie sa tu nemerajú."
     }
   },
   "terminal": {

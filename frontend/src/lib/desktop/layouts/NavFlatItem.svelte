@@ -27,10 +27,10 @@
   }: NavFlatItemProps = $props();
 
   const menuItemBase =
-    'flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-150 w-full text-left';
+    'flex min-h-11 items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-colors duration-150 w-full text-left';
   const menuItemDefault =
     'text-[var(--color-base-content)]/80 hover:text-[var(--color-base-content)] hover:menu-hover';
-  const menuItemActive = 'menu-item-active';
+  const menuItemActive = 'menu-item-active font-semibold ring-1 ring-[var(--color-primary)]/20';
   const focusRingClasses =
     'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-1 focus-visible:ring-offset-[var(--color-base-100)]';
 
@@ -58,7 +58,7 @@
     focusRingClasses
   )}
 >
-  <Icon class="size-5 shrink-0" />
+  <Icon class="size-5 shrink-0" aria-hidden="true" />
   {#if !isCollapsed}
     <span>{label}</span>
   {/if}

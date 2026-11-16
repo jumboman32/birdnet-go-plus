@@ -19,7 +19,7 @@ The layout wrapper that `App.svelte` puts around every page. It provides:
 **Props:**
 
 - `title`: page title shown in the header
-- `currentPage`: page id; the search box is shown when it is `dashboard` or `detections`
+- `currentPage`: page id used by the shared search box, available on every page
 - `currentPath`: current path, used by the sidebar for active highlighting (defaults to `/ui/<currentPage>`)
 - `securityEnabled`, `accessAllowed`: security state, passed to the header and sidebar
 - `version`: version string shown in the sidebar footer
@@ -49,7 +49,7 @@ The layout wrapper that `App.svelte` puts around every page. It provides:
 The top bar, laid out as three sections:
 
 - Left: a menu button that toggles the drawer (hidden at `lg` and wider) and the page title
-- Center: the search box when `showSearch` is true, otherwise a spacer that keeps the layout stable
+- Center: quick search when `showSearch` is true; on tablets it occupies its own row
 - Right: the quiet hours indicator, the audio level indicator, the notification bell, and the settings menu (shown from the `md` breakpoint up, it holds the theme toggle)
 
 **Props:**
@@ -121,3 +121,7 @@ What `src/App.svelte` does with a route:
 - The sidebar is an overlay drawer below the `lg` breakpoint and a fixed column from `lg` up
 - The sidebar collapse toggle is available only from `lg` up
 - The settings menu in the header appears from `md` up
+
+The shared shell includes a keyboard skip link to main content and a 5% narrower content area. Search supports Ctrl/Cmd+K without taking focus from an open dialog. Review & Accuracy is available in the Explore navigation group.
+
+Detection detail pages use a moderately wider 88rem cap. Their species card includes locally bundled, species-specific natural-history facts with direct source and license links. The Another fact button cycles through the available facts. Unmatched species show an explicit unavailable state rather than generic bird trivia. Fact data is loaded in alphabetical chunks and supports scientific-name aliases. The spectrogram has a compact height while retaining its full time and frequency range.

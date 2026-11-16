@@ -16,6 +16,7 @@
 -->
 <script lang="ts">
   import ConfidenceCircle from '$lib/desktop/components/data/ConfidenceCircle.svelte';
+  import SourceBadge from '$lib/desktop/features/dashboard/components/SourceBadge.svelte';
   import WeatherDetails from '$lib/desktop/components/data/WeatherDetails.svelte';
   import AudioPlayer from '$lib/desktop/components/media/AudioPlayer.svelte';
   import SpectrogramImage from '$lib/desktop/components/media/SpectrogramImage.svelte';
@@ -36,6 +37,7 @@
   import { buildAppUrl, getCurrentPathWithQuery } from '$lib/utils/urlHelpers';
   import { loggers } from '$lib/utils/logger';
   import { audioUrlFor, getPlaybackDenoiseDefault } from '$lib/utils/playbackDenoise';
+  import { getBirdFunFacts, type SpeciesFunFact } from '$lib/utils/birdFunFacts';
   import { localizeSpeciesName } from '$lib/utils/speciesDisplay';
   import {
     Download,
@@ -49,6 +51,8 @@
     Sunset,
     ExternalLink,
     Headphones,
+    Lightbulb,
+    RefreshCw,
   } from '@lucide/svelte';
 
   function getCornellCallsLink(commonName: string): string {
@@ -126,6 +130,38 @@
   let canReview = $derived($hasReviewPermission);
   let clipExtractionEnabled = $derived($isAuthenticated);
   let detection = $state<Detection | null>(null);
+  let funFacts = $state<SpeciesFunFact[]>([]);
+  let funFactIndex = $state(0);
+  let isLoadingFunFacts = $state(false);
+  let funFactsFailed = $state(false);
+  let funFactRetry = $state(0);
+  const funFact = $derived(funFacts[funFactIndex]);
+
+  $effect(() => {
+    const name = detection?.scientificName;
+    void funFactRetry;
+    let cancelled = false;
+    funFacts = [];
+    funFactIndex = 0;
+    funFactsFailed = false;
+    isLoadingFunFacts = Boolean(name);
+    if (name) {
+      void getBirdFunFacts(name)
+        .then(facts => {
+          if (!cancelled) funFacts = facts;
+        })
+        .catch(() => {
+          if (!cancelled) funFactsFailed = true;
+        })
+        .finally(() => {
+          if (!cancelled) isLoadingFunFacts = false;
+        });
+    }
+    return () => {
+      cancelled = true;
+    };
+  });
+
   let speciesInfo = $state<SpeciesInfo | null>(null);
   let taxonomyInfo = $state<TaxonomyInfo | null>(null);
   let isLoadingDetection = $state(true);
@@ -688,6 +724,74 @@
           </div>
         </div>
       </div>
+      <section class="fun-fact-panel" aria-labelledby="fun-fact-heading">
+        <h3 id="fun-fact-heading" class="section-heading flex items-center gap-2">
+          <Lightbulb class="w-5 h-5 text-[var(--color-primary)]" aria-hidden="true" />
+          {t('detections.detail.funFact.title')}
+        </h3>
+        {#if isLoadingFunFacts}
+          <p role="status">{t('common.loading')}</p>
+        {:else if funFact}
+          <p
+            lang="en"
+            class="text-sm leading-relaxed text-[var(--color-base-content)]/85"
+            aria-live="polite"
+          >
+            {funFact.text}
+          </p>
+          <div class="flex flex-wrap items-center justify-between gap-3 mt-3 text-xs">
+            <div class="flex flex-wrap items-center gap-2">
+              <a
+                href={funFact.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1 text-[var(--color-primary)] underline underline-offset-4"
+              >
+                {funFact.sourceName}<ExternalLink class="w-3 h-3" aria-hidden="true" />
+              </a>
+              {#if funFact.licenseUrl}
+                <a
+                  href={funFact.licenseUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline underline-offset-4 opacity-70">CC BY-SA 4.0</a
+                >
+              {/if}
+            </div>
+
+            {#if funFacts.length > 1}
+              <button
+                type="button"
+                class="inline-flex min-h-11 items-center gap-2 rounded-lg px-2 text-[var(--color-primary)] hover:bg-[var(--color-primary)]/10"
+                onclick={() => {
+                  funFactIndex = (funFactIndex + 1) % funFacts.length;
+                }}
+              >
+                <RefreshCw class="w-3.5 h-3.5" aria-hidden="true" />
+                {t('detections.detail.funFact.another')}
+                <span class="opacity-60">{funFactIndex + 1}/{funFacts.length}</span>
+              </button>
+            {/if}
+          </div>
+        {:else}
+          <p class="text-sm text-[var(--color-base-content)]/65">
+            {t(
+              funFactsFailed
+                ? 'detections.detail.funFact.loadFailed'
+                : 'detections.detail.funFact.unavailable'
+            )}
+          </p>
+          {#if funFactsFailed}
+            <button
+              type="button"
+              class="mt-2 underline"
+              onclick={() => {
+                funFactRetry += 1;
+              }}>{t('common.retry')}</button
+            >
+          {/if}
+        {/if}
+      </section>
     </div>
 
     <!-- Taxonomy Card -->
@@ -759,6 +863,7 @@
       <!-- Date & Time -->
       <div class="meta-section">
         <div class="meta-date">{det.date}</div>
+        <SourceBadge detection={det} variant="inline" />
         <div class="meta-time-row">
           <Clock class="w-3.5 h-3.5" />
           <span>{det.time}</span>
@@ -1037,7 +1142,9 @@
                   showSpectrogram={true}
                   spectrogramSize="lg"
                   spectrogramRaw={false}
-                  responsive={true}
+                  responsive={false}
+                  width="100%"
+                  height="var(--detail-spectrogram-height)"
                   className="w-full"
                   enableClipExtraction={clipExtractionEnabled}
                   clipLabel={`${detection.commonName}_${detection.date}_${detection.time.replace(/:/g, '-')}`}
@@ -1159,6 +1266,12 @@
     flex-direction: column;
     gap: 1.5rem;
     width: 100%;
+  }
+
+  .fun-fact-panel {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-100);
   }
 
   /* ----- Surface card (replaces DaisyUI card) ----- */
@@ -1773,6 +1886,8 @@
 
   /* ----- Audio Container ----- */
   .detail-audio-container {
+    --detail-spectrogram-height: clamp(14rem, 28vh, 20rem);
+
     width: 100%;
   }
 
@@ -1782,7 +1897,8 @@
 
   .detail-audio-container :global(img) {
     width: 100%;
-    height: auto;
+    height: var(--detail-spectrogram-height);
+    object-fit: fill;
     display: block;
   }
 

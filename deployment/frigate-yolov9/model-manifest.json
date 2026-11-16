@@ -1,0 +1,24 @@
+{
+  "upstreamCommit": "5b1ea9a8b3f0ffe4fe0e203ec6232d788bb3fcff",
+  "inputSize": 320,
+  "models": {
+    "s": {
+      "file": "yolov9-s-320.onnx",
+      "source": "https://github.com/WongKinYiu/yolov9/releases/download/v0.1/yolov9-s-converted.pt",
+      "weightsSHA256": "09bf9ca4adef37944f4406455b5b81b451c1e67307916e4702da68cda4d3e46d",
+      "onnxSHA256": "9040417dbec0f9999f2c76b38e6f2d696f2cb4dbb05c163d38d80dc88a20d1a3",
+      "input": [1, 3, 320, 320],
+      "output": [[1, 84, 2100]],
+      "datatype": "float32"
+    },
+    "t": {
+      "file": "yolov9-t-320.onnx",
+      "source": "https://github.com/WongKinYiu/yolov9/releases/download/v0.1/yolov9-t-converted.pt",
+      "weightsSHA256": "61e080e964e65e32b884477c5e6344c607c7e02103d64649de810edaeb869803",
+      "onnxSHA256": "7ced21749e9a232748ffb7d83f692a42fa0e00611318d6e42ed1f50c0e5ce309",
+      "input": [1, 3, 320, 320],
+      "output": [[1, 84, 2100]],
+      "datatype": "float32"
+    }
+  }
+}

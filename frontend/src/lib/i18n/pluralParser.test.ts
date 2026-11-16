@@ -3,10 +3,26 @@
  * Issue #1682: Search result UI has placeholder text instead of real values
  */
 
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { parsePlural } from './pluralParser';
 
 describe('pluralParser', () => {
+  it('reuses plural rules while keeping language categories and counts independent', async () => {
+    vi.resetModules();
+    const { parsePlural: parse } = await import('./pluralParser');
+    const rulesSpy = vi.spyOn(Intl, 'PluralRules');
+    const message = '{count, plural, one {one} few {few} other {# others}}';
+    try {
+      expect(parse(message, { count: 1 }, 'en')).toBe('one');
+      expect(parse(message, { count: 3 }, 'en')).toBe('3 others');
+      expect(parse(message, { count: 3 }, 'pl')).toBe('few');
+      expect(parse(message, { count: 5 }, 'pl')).toBe('5 others');
+      expect(rulesSpy).toHaveBeenCalledTimes(2);
+    } finally {
+      rulesSpy.mockRestore();
+    }
+  });
+
   describe('parsePlural', () => {
     it('handles simple plural with count=0', () => {
       const message = '{count, plural, =0 {No results} one {# result} other {# results}}';

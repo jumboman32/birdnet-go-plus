@@ -62,7 +62,9 @@ function applyDocumentLanguage(locale: Locale): void {
 // State management with Svelte 5 runes
 const initialLocale = getInitialLocale();
 let currentLocale = $state<Locale>(initialLocale);
-let messages = $state<Record<string, string>>({});
+// Dictionaries are replaced as a whole. Avoid proxying thousands of read-only messages.
+let messages = $state.raw<Record<string, string>>({});
+const messagesAvailable = $derived(Object.keys(messages).length > 0);
 // Locale of the messages currently shown, which lags currentLocale while a
 // switch is loading, is DEFAULT_LOCALE while the English fallback is shown,
 // and stays on the old one when the English fallback fails too.
@@ -196,7 +198,7 @@ async function loadMessages(locale: Locale): Promise<void> {
 
     // The page still shows the messages it had (or the English critical
     // fallbacks when none ever loaded); keep html lang on that language.
-    applyDocumentLanguage(Object.keys(messages).length > 0 ? messagesLocale : DEFAULT_LOCALE);
+    applyDocumentLanguage(messagesAvailable ? messagesLocale : DEFAULT_LOCALE);
 
     // Mark initial load as complete even on failure to prevent waitForTranslations() from hanging
     // Components will use critical fallbacks for essential UI strings
@@ -256,7 +258,7 @@ function getNestedValue(obj: Record<string, unknown>, path: string): unknown {
 export function t(key: string, params?: Record<string, unknown>): string {
   // Before the first messages load, serve the critical fallbacks for the
   // loading and error screens so they never show raw keys
-  if (Object.keys(messages).length === 0) {
+  if (!messagesAvailable) {
     if (key in CRITICAL_FALLBACKS) {
       // eslint-disable-next-line security/detect-object-injection
       return CRITICAL_FALLBACKS[key];
@@ -332,7 +334,7 @@ export function isLoading(): boolean {
  * @returns True if translations are available, false otherwise
  */
 export function hasTranslations(): boolean {
-  return Object.keys(messages).length > 0;
+  return messagesAvailable;
 }
 
 /**

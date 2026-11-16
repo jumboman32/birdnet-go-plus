@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "samples": 12,
+    "cameraFPS": 5.05,
+    "processFPS": 1.975,
+    "skippedFPS": 3.1416666666666666,
+    "detectionFPS": 15.166666666666666,
+    "inferenceMs": 64.53666666666666,
+    "detectorCPU": 432.56666666666666,
+    "ffmpegCPU": 16.325,
+    "frigateContainerCPUPercentOneCore": 529.1283333333333,
+    "memoryFirst": "1.19GiB / 7.725GiB",
+    "memoryLast": "1.192GiB / 7.725GiB"
+  },
+  "gpu": {
+    "samples": 12,
+    "cameraFPS": 5.033333333333333,
+    "processFPS": 4.075,
+    "skippedFPS": 1.025,
+    "detectionFPS": 50.875,
+    "inferenceMs": 16.518333333333334,
+    "detectorCPU": 11.358333333333333,
+    "ffmpegCPU": 13.05,
+    "frigateContainerCPUPercentOneCore": 61.2875,
+    "memoryFirst": "983.3MiB / 7.725GiB",
+    "memoryLast": "990.7MiB / 7.725GiB"
+  },
+  "sampling": "12 sequential samples per window, roughly one minute each; live scene rather than identical replay",
+  "recall": "Not measured; no manually annotated real-visit comparison",
+  "falsePositiveRate": "Not measured",
+  "containerCPUReductionPercent": 88.4172711723999,
+  "windowsGPUWorker": {
+    "cpuPercentOneCoreShortSample": 38.59,
+    "workingSetMiBShortSample": 184.08,
+    "gpuEnginePercentShortSample": 21.2,
+    "actualProvider": "DmlExecutionProvider",
+    "profileGPUKernelEvents": 62
+  },
+  "vmmemTaskManagerCPU": "No comparable sustained Windows Task Manager measurements; ordinary process counters are not substituted for guest-wide CPU."
+}

@@ -5,6 +5,23 @@
 import { safeArrayAccess } from './security';
 import { parseLocalDateString } from './date';
 
+const MAX_NUMBER_FORMATTERS = 32;
+const numberFormatters = new Map<number, Intl.NumberFormat>();
+let relativeTimeFormatter: Intl.RelativeTimeFormat | undefined;
+
+function getNumberFormatter(decimals: number): Intl.NumberFormat {
+  const cached = numberFormatters.get(decimals);
+  if (cached) return cached;
+
+  const formatter = new Intl.NumberFormat(undefined, {
+    minimumFractionDigits: decimals,
+    maximumFractionDigits: decimals,
+  });
+  if (numberFormatters.size >= MAX_NUMBER_FORMATTERS) numberFormatters.clear();
+  numberFormatters.set(decimals, formatter);
+  return formatter;
+}
+
 /**
  * Convert various input types into a valid Date object
  * @param value - Date, string, number, null, or undefined
@@ -139,10 +156,7 @@ export function formatNumber(num: number | string, decimals: number = 0): string
   const n = typeof num === 'string' ? parseFloat(num) : num;
   if (isNaN(n)) return '0';
 
-  return n.toLocaleString(undefined, {
-    minimumFractionDigits: decimals,
-    maximumFractionDigits: decimals,
-  });
+  return getNumberFormatter(decimals).format(n);
 }
 
 /**
@@ -180,7 +194,7 @@ export function formatRelativeTime(date: Date | string | number | null | undefin
   const now = new Date();
   const diffInSeconds = Math.floor((now.getTime() - d.getTime()) / 1000);
 
-  const rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
+  const rtf = (relativeTimeFormatter ??= new Intl.RelativeTimeFormat('en', { numeric: 'auto' }));
 
   if (Math.abs(diffInSeconds) < 60) {
     return rtf.format(-diffInSeconds, 'second');

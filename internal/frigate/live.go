@@ -17,10 +17,11 @@ import (
 )
 
 const (
-	liveStreamLifetime = 30 * time.Second
-	liveFrameRate      = "3"
-	liveFrameHeight    = "720"
-	liveMediaType      = "multipart/x-mixed-replace"
+	liveStreamLifetime   = 30 * time.Second
+	liveFrameRate        = "3"
+	liveFrameHeight      = "720"
+	liveTimestampOverlay = "0"
+	liveMediaType        = "multipart/x-mixed-replace"
 )
 
 var cameraNamePattern = regexp.MustCompile(`^[a-zA-Z0-9_-][a-zA-Z0-9_.-]*$`)
@@ -64,7 +65,8 @@ func (c *Client) Stream(ctx context.Context, camera string, consume func([]byte)
 		return errors.NewStd("invalid Frigate URL")
 	}
 	u.Path = strings.TrimRight(u.Path, "/") + "/api/" + camera
-	u.RawQuery = url.Values{"fps": {liveFrameRate}, "height": {liveFrameHeight}, "bbox": {"1"}, "timestamp": {"1"}}.Encode()
+	// Keep the camera's own clock readable instead of drawing a second clock over it.
+	u.RawQuery = url.Values{"fps": {liveFrameRate}, "height": {liveFrameHeight}, "bbox": {"1"}, "timestamp": {liveTimestampOverlay}}.Encode()
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, u.String(), http.NoBody)
 	if err != nil {
 		return errors.NewStd("cannot create Frigate live request")

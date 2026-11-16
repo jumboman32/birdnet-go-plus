@@ -3,6 +3,19 @@
  * Extracted for testability from store.svelte.ts
  */
 
+const MAX_PLURAL_RULES = 32;
+const pluralRulesByLocale = new Map<string, Intl.PluralRules>();
+
+function getPluralRules(locale: string): Intl.PluralRules {
+  const cached = pluralRulesByLocale.get(locale);
+  if (cached) return cached;
+
+  const rules = new Intl.PluralRules(locale);
+  if (pluralRulesByLocale.size >= MAX_PLURAL_RULES) pluralRulesByLocale.clear();
+  pluralRulesByLocale.set(locale, rules);
+  return rules;
+}
+
 /**
  * Parse ICU MessageFormat plural syntax in a message string
  * @param message - The message containing plural syntax
@@ -39,7 +52,7 @@ export function parsePlural(
       // Get the correct plural category (with fallback for invalid locales)
       let category: Intl.LDMLPluralRule;
       try {
-        const pluralRules = new Intl.PluralRules(locale);
+        const pluralRules = getPluralRules(locale);
         category = pluralRules.select(count);
       } catch {
         // Invalid locale - fall back to 'other' category

@@ -6,7 +6,19 @@
   import NotificationBell from '$lib/desktop/components/ui/NotificationBell.svelte';
   import HeaderSettingsMenu from '$lib/desktop/components/ui/HeaderSettingsMenu.svelte';
   import { navigation } from '$lib/stores/navigation.svelte';
-  import { Menu } from '@lucide/svelte';
+  import {
+    Menu,
+    LayoutDashboard,
+    BarChart3,
+    Settings,
+    Camera,
+    Bird,
+    CalendarDays,
+    Search,
+    ListChecks,
+    Activity,
+    Info,
+  } from '@lucide/svelte';
   import { t } from '$lib/i18n';
 
   interface Props {
@@ -41,14 +53,29 @@
     className = '',
   }: Props = $props();
 
+  const PAGE_ICONS = [
+    { prefix: 'analytics/', icon: BarChart3 },
+    { prefix: 'settings', icon: Settings },
+    { prefix: 'cameras', icon: Camera },
+    { prefix: 'calendar', icon: CalendarDays },
+    { prefix: 'species', icon: Bird },
+    { prefix: 'search', icon: Search },
+    { prefix: 'detections', icon: ListChecks },
+    { prefix: 'system', icon: Activity },
+    { prefix: 'about', icon: Info },
+  ];
+  const PageIcon = $derived(
+    PAGE_ICONS.find(item => currentPage.startsWith(item.prefix))?.icon ?? LayoutDashboard
+  );
+
   // Handle sidebar toggle
   function handleSidebarToggle() {
     if (onSidebarToggle) {
       onSidebarToggle();
     } else {
       // Default behavior - toggle drawer checkbox if it exists
-      const drawer = document.getElementById('my-drawer') as HTMLInputElement;
-      if (drawer) {
+      const drawer = document.getElementById('my-drawer');
+      if (drawer instanceof HTMLInputElement) {
         drawer.checked = !drawer.checked;
       }
     }
@@ -74,12 +101,12 @@
 
 <header
   class={cn(
-    'col-span-12 flex items-center justify-between gap-2 p-1 sm:gap-4 sm:p-2 lg:p-4',
+    'app-header col-span-12 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-3 rounded-2xl border border-[var(--border-100)] bg-[var(--color-base-100)] px-4 py-3 my-4 shadow-sm xl:grid-cols-[minmax(0,1fr)_minmax(15rem,28rem)_auto]',
     className
   )}
 >
   <!-- Left section: Sidebar toggle and title -->
-  <div class="flex items-center gap-2 sm:gap-4">
+  <div class="order-1 flex min-w-0 items-center gap-3">
     {#if showSidebarToggle}
       <button
         onclick={handleSidebarToggle}
@@ -90,24 +117,30 @@
       </button>
     {/if}
 
-    <h1 class="text-base sm:text-xl lg:text-2xl font-bold">
+    <span
+      class="hidden md:inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--color-primary)]/10 text-[var(--color-primary)]"
+      aria-hidden="true"><PageIcon size={21} /></span
+    >
+    <h1 class="truncate text-lg font-semibold tracking-tight xl:text-xl" {title}>
       {title}
     </h1>
   </div>
 
   <!-- Center section: Search box -->
   {#if showSearch}
-    <SearchBox {currentPage} onSearch={handleSearch} onNavigate={handleNavigate} />
-  {:else}
-    <!-- Spacer to maintain layout when search is hidden -->
-    <!-- Match SearchBox height: input-sm (32px) on mobile, input-md (40px) on sm+ screens -->
-    <div class="grow flex items-center">
-      <div class="w-full md:w-3/4 lg:w-4/5 xl:w-5/6 max-w-4xl mx-auto h-12"></div>
-    </div>
+    <SearchBox
+      {currentPage}
+      showOnPages={[currentPage.toLowerCase()]}
+      fullWidth
+      placeholder={t('navigation.quickSearch')}
+      className="order-3 col-span-2 min-w-0 xl:order-2 xl:col-span-1"
+      onSearch={handleSearch}
+      onNavigate={handleNavigate}
+    />
   {/if}
 
   <!-- Right section: Action items -->
-  <div class="flex items-center gap-2">
+  <div class="order-2 flex shrink-0 items-center justify-end gap-2 xl:order-3">
     <QuietHoursIndicator />
 
     {#if showAudioLevel}

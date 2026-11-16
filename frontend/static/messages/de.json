@@ -259,7 +259,9 @@
       "patterns": "Muster",
       "environment": "Umgebung",
       "dataQuality": "Datenqualität"
-    }
+    },
+    "quickSearch": "Schnellsuche",
+    "skipToContent": "Zum Hauptinhalt springen"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "eBird erkunden (öffnet einen neuen Tab)",
         "compareCalls": "Rufe vergleichen",
         "compareCallsAria": "Rufe von {name} auf Cornell All About Birds vergleichen (öffnet einen neuen Tab)"
+      },
+      "funFact": {
+        "title": "Schon gewusst?",
+        "another": "Weitere interessante Tatsache",
+        "unavailable": "Für diese Art ist noch keine interessante Tatsache mit Quellenangabe verfügbar.",
+        "loadFailed": "Die Fakten konnten nicht geladen werden. Bitte erneut versuchen."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "belegt",
       "free": "frei",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stationszustand",
+      "description": "Live-Status von Kameras, visuellen Importen und Audioanalyse.",
+      "camerasOnline": "Kameras online",
+      "audioInference": "Audio-Inferenz (Durchschnitt)",
+      "lastAudio": "Letzte erfolgreiche Audioanalyse",
+      "imported": "Importierte Beobachtungen",
+      "pipeline": "Verarbeitungsstatus",
+      "lastImport": "Letzter erfolgreicher Import",
+      "notConfigured": "Nicht konfiguriert",
+      "paused": "Geplante Pause",
+      "importFailures": "Importfehler (Sitzung)",
+      "audioDrops": "Verworfene Audioblöcke (Sitzung)",
+      "updated": "Geprüft um {time}",
+      "partialError": "Einige Statusprüfungen sind fehlgeschlagen. Nicht verfügbare Messwerte werden als unbekannt angezeigt; zum Wiederholen aktualisieren.",
+      "liveNote": "Nur Live-Status. Sitzungszähler werden beim Neustart zurückgesetzt. Kamera-Verfügbarkeit, Video-Inferenzlatenz, YA-WAMF-Zustand und Synchronisierungsverzögerung werden hier nicht gemessen."
     }
   },
   "terminal": {

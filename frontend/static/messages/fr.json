@@ -259,7 +259,9 @@
       "patterns": "Modèles",
       "environment": "Environnement",
       "dataQuality": "Qualité des données"
-    }
+    },
+    "quickSearch": "Recherche rapide",
+    "skipToContent": "Aller au contenu principal"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Explorer eBird (ouvre un nouvel onglet)",
         "compareCalls": "Comparer les cris",
         "compareCallsAria": "Comparer les cris de {name} sur Cornell All About Birds (ouvre un nouvel onglet)"
+      },
+      "funFact": {
+        "title": "Le saviez-vous ?",
+        "another": "Une autre anecdote",
+        "unavailable": "Aucune anecdote sourcée n’est encore disponible pour cette espèce.",
+        "loadFailed": "Impossible de charger les anecdotes. Réessayez."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "utilisé",
       "free": "libre",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "État de la station",
+      "description": "État en direct des caméras, des imports visuels et de l’analyse audio.",
+      "camerasOnline": "Caméras en ligne",
+      "audioInference": "Inférence audio (moyenne)",
+      "lastAudio": "Dernière analyse audio réussie",
+      "imported": "Observations importées",
+      "pipeline": "État du traitement",
+      "lastImport": "Dernier import réussi",
+      "notConfigured": "Non configuré",
+      "paused": "Pause programmée",
+      "importFailures": "Échecs d’import (session)",
+      "audioDrops": "Blocs audio perdus (session)",
+      "updated": "Vérifié à {time}",
+      "partialError": "Certaines vérifications ont échoué. Les mesures indisponibles sont indiquées comme inconnues ; actualisez pour réessayer.",
+      "liveNote": "État en direct uniquement. Les compteurs de session sont remis à zéro au redémarrage. La disponibilité historique des caméras, la latence d’inférence vidéo, l’état de YA-WAMF et le délai de synchronisation ne sont pas mesurés ici."
     }
   },
   "terminal": {

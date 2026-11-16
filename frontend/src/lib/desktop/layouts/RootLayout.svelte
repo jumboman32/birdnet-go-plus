@@ -11,6 +11,8 @@
   import OfflineBanner from '$lib/desktop/components/ui/OfflineBanner.svelte';
   import RestartBanner from '$lib/desktop/components/ui/RestartBanner.svelte';
   import { fetchRestartStatus } from '$lib/stores/restart.svelte';
+  import { t } from '$lib/i18n';
+  import { Z_INDEX } from '$lib/utils/z-index';
 
   interface Props {
     title?: string;
@@ -61,10 +63,14 @@
     // SSE notifications are auto-initialized when imported
 
     // Set theme from localStorage
-    const savedTheme = globalThis.localStorage.getItem('theme');
-    if (savedTheme) {
-      document.documentElement.setAttribute('data-theme', savedTheme);
-      document.documentElement.setAttribute('data-theme-controller', savedTheme);
+    try {
+      const savedTheme = globalThis.localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        document.documentElement.setAttribute('data-theme-controller', savedTheme);
+      }
+    } catch {
+      // Keep the active theme when browser privacy settings block storage.
     }
 
     // Handle HTTPS redirect if configured
@@ -105,6 +111,16 @@
   }
 </script>
 
+<a
+  href="#mainContent"
+  class="skip-link"
+  style:z-index={Z_INDEX.PORTAL_TOOLTIP}
+  onclick={event => {
+    event.preventDefault();
+    document.getElementById('mainContent')?.focus();
+  }}>{t('navigation.skipToContent')}</a
+>
+
 <div
   class={cn(
     'drawer lg:drawer-open min-h-screen bg-[var(--color-base-200)] transition-all duration-200',
@@ -117,18 +133,20 @@
   <div
     class="drawer-content"
     class:dashboard-wide={currentPage === 'dashboard'}
+    class:detail-wide={currentPage === 'detection-detail'}
     class:summary-wide={currentPage === 'analytics/summary'}
+    class:cameras-wide={currentPage === 'cameras'}
   >
     <!-- Header -->
     <div class="mx-auto max-w-7xl">
-      <div class="grid grid-cols-12 grid-rows-[min-content] p-3 pt-0 lg:px-8 lg:pb-0">
+      <div class="main-content grid grid-cols-12 grid-rows-[min-content] p-3 pt-0 lg:px-8 lg:pb-0">
         <Header
           {title}
           {currentPage}
           {securityEnabled}
           {accessAllowed}
           showSidebarToggle={true}
-          showSearch={currentPage === 'dashboard' || currentPage === 'detections'}
+          showSearch={true}
           onSidebarToggle={handleSidebarToggle}
           onSearch={handleSearch}
           onNavigate={handleNavigate}
@@ -147,11 +165,12 @@
     </div>
 
     <!-- Main content -->
-    <main class="min-h-screen">
+    <main class="min-h-screen" aria-label={title}>
       <div class="mx-auto max-w-7xl">
         <div
           id="mainContent"
-          class="grid grid-cols-12 grid-rows-[min-content] gap-y-8 p-3 pt-0 lg:p-8 lg:pt-0"
+          tabindex="-1"
+          class="main-content grid grid-cols-12 grid-rows-[min-content] gap-y-8 p-3 pt-0 lg:p-8 lg:pt-0"
         >
           {#if children}
             {@render children()}
@@ -187,6 +206,26 @@
 <ToastContainer />
 
 <style>
+  .skip-link {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--color-primary);
+    border-radius: 0.75rem;
+    background: var(--color-base-100);
+    color: var(--color-base-content);
+    transform: translateY(-200%);
+  }
+
+  .skip-link:focus {
+    transform: translateY(0);
+  }
+
+  .main-content:focus {
+    outline: none;
+  }
+
   /* =================================================================
      Drawer Layout Styles
      All drawer-related styles are centralized here for maintainability
@@ -247,20 +286,31 @@
   /* Single source of truth for content max-width */
   :root {
     --content-max-width: 80rem; /* 1280px */
+    --ui-content-width-scale: 0.95;
   }
 
   .dashboard-wide {
     --content-max-width: 95%;
   }
 
+  .detail-wide {
+    --content-max-width: 88rem;
+  }
+
   .summary-wide {
     --content-max-width: 85.5%;
   }
 
+  .cameras-wide {
+    /* Use the available workspace for the camera and recent detections. */
+    --content-max-width: 100%;
+    --ui-content-width-scale: 1;
+  }
+
   /* Max-width container */
   :global(.drawer-content .max-w-7xl) {
-    max-width: var(--content-max-width);
-    width: 100%;
+    max-width: calc(var(--content-max-width) * var(--ui-content-width-scale));
+    width: calc(100% * var(--ui-content-width-scale));
     margin-left: auto;
     margin-right: auto;
   }

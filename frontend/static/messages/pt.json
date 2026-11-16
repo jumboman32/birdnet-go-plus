@@ -259,7 +259,9 @@
       "patterns": "Padrões",
       "environment": "Ambiente",
       "dataQuality": "Qualidade dos dados"
-    }
+    },
+    "quickSearch": "Pesquisa rápida",
+    "skipToContent": "Saltar para o conteúdo principal"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Explorar o eBird (abre um novo separador)",
         "compareCalls": "Comparar vocalizações",
         "compareCallsAria": "Comparar as vocalizações de {name} no Cornell All About Birds (abre um novo separador)"
+      },
+      "funFact": {
+        "title": "Curiosidade",
+        "another": "Outra curiosidade",
+        "unavailable": "Ainda não há uma curiosidade com fonte disponível para esta espécie.",
+        "loadFailed": "Não foi possível carregar as curiosidades. Tente novamente."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "usado",
       "free": "livre",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Estado da estação",
+      "description": "Estado em tempo real das câmaras, da importação visual e da análise de áudio.",
+      "camerasOnline": "Câmaras online",
+      "audioInference": "Inferência de áudio (média)",
+      "lastAudio": "Última análise de áudio bem-sucedida",
+      "imported": "Observações importadas",
+      "pipeline": "Estado do processamento",
+      "lastImport": "Última importação bem-sucedida",
+      "notConfigured": "Não configurado",
+      "paused": "Pausa agendada",
+      "importFailures": "Falhas de importação (sessão)",
+      "audioDrops": "Blocos de áudio descartados (sessão)",
+      "updated": "Verificado às {time}",
+      "partialError": "Algumas verificações falharam. As leituras indisponíveis são apresentadas como desconhecidas; atualize para tentar novamente.",
+      "liveNote": "Apenas estado em tempo real. Os contadores de sessão são repostos ao reiniciar. A disponibilidade histórica das câmaras, a latência de inferência de vídeo, o estado do YA-WAMF e o atraso de sincronização não são medidos aqui."
     }
   },
   "terminal": {

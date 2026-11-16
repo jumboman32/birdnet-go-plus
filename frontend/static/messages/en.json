@@ -259,7 +259,9 @@
       "patterns": "Patterns",
       "environment": "Environment",
       "dataQuality": "Data Quality"
-    }
+    },
+    "quickSearch": "Quick search",
+    "skipToContent": "Skip to main content"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Explore eBird (opens new tab)",
         "compareCalls": "Compare calls",
         "compareCallsAria": "Compare {name} calls on Cornell All About Birds (opens new tab)"
+      },
+      "funFact": {
+        "title": "Fun fact",
+        "another": "Another fact",
+        "unavailable": "No sourced fact is available for this species yet.",
+        "loadFailed": "Facts could not be loaded. Try again."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "used",
       "free": "free",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Station Health",
+      "description": "Live status of your camera, visual import, and audio analysis pipeline.",
+      "camerasOnline": "Cameras online",
+      "audioInference": "Audio inference (average)",
+      "lastAudio": "Last successful audio analysis",
+      "imported": "Imported observations",
+      "pipeline": "Pipeline status",
+      "lastImport": "Last successful import",
+      "notConfigured": "Not configured",
+      "paused": "Scheduled pause",
+      "importFailures": "Import failures (session)",
+      "audioDrops": "Dropped audio chunks (session)",
+      "updated": "Checked at {time}",
+      "partialError": "Some status checks failed. Unavailable readings are shown as unknown; refresh to retry.",
+      "liveNote": "Live status only. Session counters reset on restart. Camera uptime, video inference latency, YA-WAMF health, and sync delay are not measured here."
     }
   },
   "terminal": {

@@ -259,7 +259,9 @@
       "patterns": "Kaavat",
       "environment": "Ympäristö",
       "dataQuality": "Tiedon laatu"
-    }
+    },
+    "quickSearch": "Pikahaku",
+    "skipToContent": "Siirry pääsisältöön"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Tutustu eBirdiin (avautuu uuteen välilehteen)",
         "compareCalls": "Vertaa ääniä",
         "compareCallsAria": "Vertaa lajin {name} ääniä Cornell All About Birds -sivustolla (avautuu uuteen välilehteen)"
+      },
+      "funFact": {
+        "title": "Tiesitkö?",
+        "another": "Toinen tieto",
+        "unavailable": "Tästä lajista ei ole vielä saatavilla lähteistettyä tietoa.",
+        "loadFailed": "Tietoja ei voitu ladata. Yritä uudelleen."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "käytössä",
       "free": "vapaana",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Aseman tila",
+      "description": "Kameroiden, visuaalisten havaintojen tuonnin ja äänianalyysin reaaliaikainen tila.",
+      "camerasOnline": "Kamerat verkossa",
+      "audioInference": "Äänipäättely (keskiarvo)",
+      "lastAudio": "Viimeisin onnistunut äänianalyysi",
+      "imported": "Tuodut havainnot",
+      "pipeline": "Käsittelyn tila",
+      "lastImport": "Viimeisin onnistunut tuonti",
+      "notConfigured": "Ei määritetty",
+      "paused": "Ajastettu tauko",
+      "importFailures": "Tuontivirheet (istunto)",
+      "audioDrops": "Hylätyt äänilohkot (istunto)",
+      "updated": "Tarkistettu {time}",
+      "partialError": "Osa tilatarkistuksista epäonnistui. Puuttuvat lukemat näkyvät tuntemattomina; yritä uudelleen päivittämällä.",
+      "liveNote": "Vain reaaliaikainen tila. Istuntolaskurit nollautuvat uudelleenkäynnistyksessä. Kameroiden käytettävyyttä, videopäättelyn viivettä, YA-WAMF-palvelun tilaa tai synkronointiviivettä ei mitata tässä."
     }
   },
   "terminal": {

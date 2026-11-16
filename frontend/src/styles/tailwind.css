@@ -543,7 +543,10 @@
     color: var(--color-base-content);
     border: 1px solid var(--border-100);
     border-radius: var(--radius-field);
-    transition: all var(--animation-input) ease-in-out;
+    transition:
+      border-color var(--animation-input) ease-in-out,
+      background-color var(--animation-input) ease-in-out,
+      box-shadow var(--animation-input) ease-in-out;
   }
 
   .input:hover:not(:disabled, :focus) {
@@ -565,6 +568,11 @@
   .input::placeholder {
     color: var(--color-base-content);
     opacity: 0.5;
+  }
+
+  .input[aria-invalid='true'],
+  .select[aria-invalid='true'] {
+    border-color: var(--color-error);
   }
 
   /* Input sizes */
@@ -1122,6 +1130,8 @@
   .card {
     background-color: var(--color-base-100);
     border-radius: var(--radius-box);
+    border: 1px solid color-mix(in srgb, var(--border-100) 75%, transparent);
+    box-shadow: 0 2px 10px -6px color-mix(in srgb, var(--color-base-content) 14%, transparent);
   }
 
   .card-bordered {

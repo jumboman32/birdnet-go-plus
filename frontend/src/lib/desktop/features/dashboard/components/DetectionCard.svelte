@@ -19,6 +19,7 @@
   import type { Detection } from '$lib/types/detection.types';
   import WeatherBadge from './WeatherBadge.svelte';
   import MoonBadge from './MoonBadge.svelte';
+  import SourceBadge from './SourceBadge.svelte';
   import PlayOverlay from './PlayOverlay.svelte';
   import SpeciesInfoBar from './SpeciesInfoBar.svelte';
   import SpectrogramImage from '$lib/desktop/components/media/SpectrogramImage.svelte';
@@ -43,6 +44,8 @@
   interface Props {
     detection: Detection;
     isNew?: boolean;
+    showSpectrogram?: boolean;
+    showMetadata?: boolean;
     isExcluded?: boolean;
     onFreezeStart?: () => void;
     onFreezeEnd?: () => void;
@@ -57,6 +60,8 @@
   let {
     detection,
     isNew = false,
+    showSpectrogram = true,
+    showMetadata = true,
     isExcluded = false,
     onFreezeStart,
     onFreezeEnd,
@@ -152,13 +157,13 @@
   }
 
   const showsSpectrogram = $derived(
-    Boolean(detection.clipName) || Boolean(detection.spectrogramOnly)
+    showSpectrogram && (Boolean(detection.clipName) || Boolean(detection.spectrogramOnly))
   );
 
   // Start/stop loader based on visibility. Skip entirely when this detection has
   // no clip: there is no spectrogram to fetch.
   $effect(() => {
-    if (detection.clipName && isVisible) {
+    if (showSpectrogram && detection.clipName && isVisible) {
       loader.start(detection.id);
     } else {
       loader.stop();
@@ -210,21 +215,24 @@
 >
   <!-- Photograph and metadata remain separate from the audio seek area. -->
   <div class="detection-card-inner">
-    <!-- Weather details below the time and confidence row. -->
-    <div class="absolute top-14 left-3 right-3 flex flex-wrap items-center gap-2 z-10">
-      {#if detection.weather?.weatherIcon}
-        <WeatherBadge
-          weatherIcon={detection.weather.weatherIcon}
-          description={detection.weather.description}
-          temperature={detection.weather.temperature}
-          units={detection.weather.units}
-          timeOfDay={detection.timeOfDay}
-        />
-      {/if}
-      {#if detection.weather?.moonPhaseName && detection.timeOfDay === 'night'}
-        <MoonBadge moonPhaseName={detection.weather.moonPhaseName} />
-      {/if}
-    </div>
+    {#if showMetadata}
+      <!-- Weather details below the time and confidence row. -->
+      <div class="absolute top-14 left-3 right-3 flex flex-wrap items-center gap-2 z-10">
+        <SourceBadge {detection} />
+        {#if detection.weather?.weatherIcon}
+          <WeatherBadge
+            weatherIcon={detection.weather.weatherIcon}
+            description={detection.weather.description}
+            temperature={detection.weather.temperature}
+            units={detection.weather.units}
+            timeOfDay={detection.timeOfDay}
+          />
+        {/if}
+        {#if detection.weather?.moonPhaseName && detection.timeOfDay === 'night'}
+          <MoonBadge moonPhaseName={detection.weather.moonPhaseName} />
+        {/if}
+      </div>
+    {/if}
 
     <!-- Bottom Species Info Bar -->
     <SpeciesInfoBar {detection} />

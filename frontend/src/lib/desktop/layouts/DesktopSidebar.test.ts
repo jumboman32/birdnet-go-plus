@@ -223,6 +223,7 @@ describe('DesktopSidebar - flat task-grouped sections', () => {
       ['analytics.hub.tabs.summary', '/analytics/summary'],
       ['analytics.species.title', '/analytics/species'],
       ['navigation.search', '/search'],
+      ['analytics.hub.tabs.quality', '/analytics/review'],
       ['analytics.hub.tabs.patterns', '/analytics/activity'],
       ['analytics.hub.tabs.trends', '/analytics/trends'],
       ['analytics.hub.tabs.nocturnal', '/analytics/nocturnal'],
@@ -396,6 +397,32 @@ describe('DesktopSidebar - collapsed footer auth button focus tooltips (#1282)',
 
     await fireEvent.blur(loginButton);
     expect(container.querySelector('.sidebar-tooltip')).toBeNull();
+  });
+});
+
+describe('DesktopSidebar - Station Health', () => {
+  const sidebarTest = createComponentTestFactory(DesktopSidebar);
+
+  it('marks Station Health current under System and navigates to its route', async () => {
+    const previous = get(sidebar);
+    sidebar.expand();
+    try {
+      const onNavigate = vi.fn();
+      sidebarTest.render({ currentRoute: '/ui/system/station-health', onNavigate });
+      const item = screen.getByRole('button', { name: 'system.stationHealth.title' });
+      expect(item).toHaveAttribute('aria-current', 'page');
+      await fireEvent.click(item);
+      expect(onNavigate).toHaveBeenCalledWith('/system/station-health');
+    } finally {
+      sidebar.setCollapsed(previous);
+    }
+  });
+
+  it('hides Station Health from signed-out visitors when security is enabled', () => {
+    sidebarTest.render({ securityEnabled: true, accessAllowed: false });
+    expect(
+      screen.queryByRole('button', { name: 'system.stationHealth.title' })
+    ).not.toBeInTheDocument();
   });
 });
 

@@ -1,0 +1,29 @@
+{
+  "local": {
+    "standard": {
+      "meanMs": 6.685850999565446,
+      "medianMs": 6.392349991074298,
+      "p95Ms": 9.392145007586803
+    },
+    "bound": {
+      "meanMs": 5.83347300067544,
+      "medianMs": 5.436600004031789,
+      "p95Ms": 9.014034995198017
+    },
+    "outputsBitIdentical": true
+  },
+  "frigateRPC": {
+    "current": {
+      "meanMs": 20.472815690372954,
+      "medianMs": 18.61469799769111,
+      "p95Ms": 36.66592095032683
+    },
+    "candidate": {
+      "meanMs": 18.513561959698563,
+      "medianMs": 16.410947999247583,
+      "p95Ms": 30.882971951359643
+    },
+    "detectionsBitIdentical": true
+  },
+  "method": "Paired alternating runs on the same seven photographs, while the live GPU worker remained active; 200 local and 100 RPC measurements per variant."
+}

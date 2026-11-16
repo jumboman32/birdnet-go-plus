@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { fireEvent, screen, waitFor, cleanup } from '@testing-library/svelte';
+import { fireEvent, screen, waitFor, cleanup, within } from '@testing-library/svelte';
 import { renderTyped } from '../../../../../test/render-helpers';
 import { api } from '$lib/utils/api';
 import CameraLivePage from './CameraLivePage.svelte';
@@ -11,21 +11,23 @@ describe('Live cameras', () => {
   });
 
   it('shows how to configure a disabled integration', async () => {
-    vi.spyOn(api, 'get')
-      .mockResolvedValueOnce({ enabled: false, cameras: [] })
-      .mockResolvedValue({ data: [] });
+    vi.spyOn(api, 'get').mockImplementation(async url =>
+      url.includes('/cameras') ? { enabled: false, cameras: [] } : { data: [] }
+    );
     renderTyped(CameraLivePage);
     expect(await screen.findByText('cameraLive.disabled')).toBeInTheDocument();
     expect(screen.queryByRole('img')).not.toBeInTheDocument();
   });
 
   it('Accessibility: announces pause and releases the same-origin video stream', async () => {
-    vi.spyOn(api, 'get')
-      .mockResolvedValueOnce({
-        enabled: true,
-        cameras: [{ name: 'feeder', online: true, fps: 4 }],
-      })
-      .mockResolvedValue({ data: [] });
+    vi.spyOn(api, 'get').mockImplementation(async url =>
+      url.includes('/cameras')
+        ? {
+            enabled: true,
+            cameras: [{ name: 'feeder', online: true, fps: 4 }],
+          }
+        : { data: [] }
+    );
     renderTyped(CameraLivePage);
     const image = await screen.findByRole('img', { name: 'feeder' });
     expect(image.getAttribute('src')).toContain(
@@ -43,12 +45,14 @@ describe('Live cameras', () => {
   });
 
   it('does not request video from an offline camera', async () => {
-    vi.spyOn(api, 'get')
-      .mockResolvedValueOnce({
-        enabled: true,
-        cameras: [{ name: 'feeder', online: false, fps: 0 }],
-      })
-      .mockResolvedValue({ data: [] });
+    vi.spyOn(api, 'get').mockImplementation(async url =>
+      url.includes('/cameras')
+        ? {
+            enabled: true,
+            cameras: [{ name: 'feeder', online: false, fps: 0 }],
+          }
+        : { data: [] }
+    );
     renderTyped(CameraLivePage);
     expect(await screen.findByText('cameraLive.offlineHelp')).toBeInTheDocument();
     expect(screen.queryByRole('img')).not.toBeInTheDocument();
@@ -105,9 +109,9 @@ describe('Live cameras', () => {
   });
 
   it('keeps saved species observations visible when Frigate is unreachable', async () => {
-    vi.spyOn(api, 'get')
-      .mockRejectedValueOnce(new Error('Server error'))
-      .mockResolvedValue({
+    vi.spyOn(api, 'get').mockImplementation(async url => {
+      if (url.includes('/cameras')) throw new Error('Server error');
+      return {
         data: [
           {
             id: 8,
@@ -121,14 +125,16 @@ describe('Live cameras', () => {
             snapshotStatus: 'available',
           },
         ],
-      });
+      };
+    });
     renderTyped(CameraLivePage);
-    expect(await screen.findByText('Blue Jay')).toBeInTheDocument();
-    expect(screen.getByText('Cyanocitta cristata')).toBeInTheDocument();
-    expect(screen.getByText('84%')).toBeInTheDocument();
-    expect(screen.getByText('common.unknown')).toBeInTheDocument();
+    const observations = within(await screen.findByRole('table'));
+    expect(await observations.findByText('Blue Jay')).toBeInTheDocument();
+    expect(observations.getByText('Cyanocitta cristata')).toBeInTheDocument();
+    expect(observations.getByText('84%')).toBeInTheDocument();
+    expect(observations.getByText('common.unknown')).toBeInTheDocument();
     expect(screen.getByText('cameraLive.connectionError')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'cameraLive.snapshot' })).toHaveAttribute(
+    expect(observations.getByRole('link', { name: 'cameraLive.snapshot' })).toHaveAttribute(
       'href',
       '/api/v2/visual-detections/8/snapshot'
     );

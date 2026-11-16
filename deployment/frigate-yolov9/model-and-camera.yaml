@@ -1,0 +1,29 @@
+# Merge these sections into the existing config; do not replace the full file.
+detectors:
+  openvino:
+    type: openvino
+    device: CPU
+model:
+  model_type: yolo-generic
+  width: 320
+  height: 320
+  input_tensor: nchw
+  input_dtype: float
+  input_pixel_format: rgb
+  path: /config/model_cache/yolov9-s-320.onnx
+  labelmap_path: /labelmap/coco-80.txt
+cameras:
+  feeder:
+    detect:
+      enabled: true
+      fps: 5
+    motion:
+      threshold: 20
+      contour_area: 10
+    objects:
+      track:
+        - bird
+      filters:
+        bird:
+          min_score: 0.30
+          threshold: 0.50

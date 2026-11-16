@@ -1,0 +1,194 @@
+{
+  "Cyanocitta cristata": [
+    {
+      "text": "Blue Jays are not blue because of blue pigment. Their feathers contain brown melanin; microscopic feather structures scatter light to create the blue appearance.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Blue_Jay/overview",
+      "excerpt": false
+    },
+    {
+      "text": "Blue Jays can copy hawk calls, especially Red-shouldered Hawks - so that hawk sound near your feeder may be a jay.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Blue_Jay/overview",
+      "excerpt": false
+    }
+  ],
+  "Cardinalis cardinalis": [
+    {
+      "text": "A cardinal may spend hours fighting its own reflection in a window or car mirror, mistaking the image for a territorial rival.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Northern_Cardinal/overview",
+      "excerpt": false
+    }
+  ],
+  "Regulus satrapa": [
+    {
+      "text": "Barely bigger than a hummingbird, a Golden-crowned Kinglet can survive winter nights near -40 F (-40 C), sometimes huddling with others for warmth.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Golden-crowned_Kinglet/overview",
+      "excerpt": false
+    },
+    {
+      "text": "Each nostril of a Golden-crowned Kinglet is covered by one tiny feather.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Golden-crowned_Kinglet/overview",
+      "excerpt": false
+    }
+  ],
+  "Poecile atricapillus": [
+    {
+      "text": "Black-capped Chickadees replace some brain neurons each autumn, helping them adapt to changes in their flock and surroundings.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Black-capped_Chickadee/overview",
+      "excerpt": false
+    },
+    {
+      "text": "Other bird species eavesdrop on chickadee alarm calls, even when their own alarm calls sound completely different.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Black-capped_Chickadee/overview",
+      "excerpt": false
+    }
+  ],
+  "Melanerpes carolinus": [
+    {
+      "text": "A Red-bellied Woodpecker can reach its tongue almost two inches beyond its bill to fish prey out of deep cracks.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Red-bellied_Woodpecker/overview",
+      "excerpt": false
+    }
+  ],
+  "Spinus tristis": [
+    {
+      "text": "A cowbird chick in a goldfinch nest usually cannot survive more than a few days: the goldfinches' seed-only baby food does not meet its needs.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/American_Goldfinch/overview",
+      "excerpt": false
+    },
+    {
+      "text": "A goldfinch pair can develop almost identical flight calls, which may help distinguish one pair from another.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/American_Goldfinch/overview",
+      "excerpt": false
+    }
+  ],
+  "Sitta carolinensis": [
+    {
+      "text": "Nuthatches wedge nuts into tree bark and hammer them open with their bills - their name comes from this nut-hatching habit.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/White-breasted_Nuthatch/overview",
+      "excerpt": false
+    }
+  ],
+  "Baeolophus bicolor": [
+    {
+      "text": "Tufted Titmice sometimes pluck hair straight from living animals to line their nests. Even human hair has been found in their bedding.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Tufted_Titmouse/overview",
+      "excerpt": false
+    }
+  ],
+  "Thryothorus ludovicianus": [
+    {
+      "text": "One captive male Carolina Wren was recorded singing nearly 3,000 times in a single day.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Carolina_Wren/overview",
+      "excerpt": false
+    }
+  ],
+  "Zenaida macroura": [
+    {
+      "text": "Both Mourning Dove parents feed their chicks crop milk, a nourishing substance made from cells shed from the lining of their crop.",
+      "sourceName": "USDA Natural Resources Conservation Service",
+      "sourceUrl": "https://directives.nrcs.usda.gov/sites/default/files2/1719927342/Biology%20190-41%2C%20Mourning%20Dove.pdf",
+      "excerpt": false
+    }
+  ],
+  "Dryobates pubescens": [
+    {
+      "text": "Downy Woodpeckers are light enough to forage on weed stalks that cannot support their larger woodpecker relatives.",
+      "sourceName": "Indiana Audubon",
+      "sourceUrl": "https://indianaaudubon.org/portfolio/downy-woodpecker/",
+      "excerpt": false
+    }
+  ],
+  "Sturnus vulgaris": [
+    {
+      "text": "European Starlings can imitate more than birds: their repertoire can include motorcycles and tea kettles.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/news/which-birds-are-the-best-mimics/",
+      "excerpt": false
+    }
+  ],
+  "Mimus polyglottos": [
+    {
+      "text": "A Northern Mockingbird can learn as many as 200 songs during its lifetime, adding other species' voices to its own repertoire.",
+      "sourceName": "National Wildlife Federation",
+      "sourceUrl": "https://secure.nwf.org/Educational-Resources/Wildlife-Guide/Birds/Northern-Mockingbird",
+      "excerpt": false
+    }
+  ],
+  "Junco hyemalis": [
+    {
+      "text": "The snowbird nickname is literal seasonal behavior: many Dark-eyed Juncos arrive in the eastern United States for winter, then head north again each spring.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Dark-eyed_Junco/overview",
+      "excerpt": false
+    }
+  ],
+  "Cygnus columbianus": [
+    {
+      "text": "A Tundra Swan fishing for clams may lose its meal to a gull that snatches it straight from its bill; these theft attempts succeed about half the time.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Tundra_Swan/overview",
+      "excerpt": false
+    }
+  ],
+  "Loxia curvirostra": [
+    {
+      "text": "Red Crossbills can nest in the middle of winter if they find enough cones. Their crossed bill tips lever apart tightly closed cone scales to reach the seeds.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Red_Crossbill/overview",
+      "excerpt": false
+    }
+  ],
+  "Spizella passerina": [
+    {
+      "text": "A Chipping Sparrow can replace the feathers on its face and throat as many as six times in a single year.",
+      "sourceName": "Wisconsin Kickapoo Valley Reserve",
+      "sourceUrl": "https://kvr.state.wi.us/Natural-Features/KVR-Birds/KVR-Bird-List/Chipping-Sparrow/",
+      "excerpt": false
+    }
+  ],
+  "Mergus merganser": [
+    {
+      "text": "Common Merganser chicks leap from a tree-cavity nest within about a day of hatching. Their mother guards them, but the chicks catch their own food.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Common_Merganser/overview",
+      "excerpt": false
+    }
+  ],
+  "Melanitta americana": [
+    {
+      "text": "Courtship sounds helped settle a taxonomic mystery: a 2009 study of calls supported separating the Black Scoter from the Common Scoter.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Black_Scoter/overview",
+      "excerpt": false
+    }
+  ],
+  "Sturnella magna": [
+    {
+      "text": "Despite its name, the Eastern Meadowlark is a blackbird relative, sharing its family with cowbirds and orioles rather than true larks.",
+      "sourceName": "Cornell Lab / All About Birds",
+      "sourceUrl": "https://www.allaboutbirds.org/guide/Eastern_Meadowlark/overview",
+      "excerpt": false
+    }
+  ],
+  "Anaxyrus americanus": [
+    {
+      "text": "An adult American Toad can eat up to 1,000 insects in a day, turning a small backyard amphibian into a remarkably busy pest hunter.",
+      "sourceName": "University of Virginia / Mountain Lake Biological Station",
+      "sourceUrl": "https://mlbs.virginia.edu/organism/american-toad",
+      "excerpt": false
+    }
+  ]
+}

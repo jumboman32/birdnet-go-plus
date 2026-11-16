@@ -77,6 +77,7 @@ Performance Optimizations:
     TrendingUp,
     Leaf,
     Moon,
+    ListChecks,
   } from '@lucide/svelte';
   import { t } from '$lib/i18n';
   import type { Component } from 'svelte';
@@ -189,12 +190,14 @@ Performance Optimizations:
     analyticsBiodiversity: actualRoute === '/ui/analytics/biodiversity',
     analyticsNocturnal: actualRoute === '/ui/analytics/nocturnal',
     analyticsSpecies: actualRoute === '/ui/analytics/species',
+    analyticsReview: actualRoute === '/ui/analytics/review',
     search: actualRoute.startsWith('/ui/search'),
     about: actualRoute.startsWith('/ui/about'),
     system: actualRoute.startsWith('/ui/system'),
     systemOverview: actualRoute === '/ui/system',
     systemDatabase: actualRoute === '/ui/system/database',
     systemInference: actualRoute === '/ui/system/inference',
+    systemStationHealth: actualRoute === '/ui/system/station-health',
     systemTerminal: actualRoute === '/ui/system/terminal',
     systemHealth: actualRoute === '/ui/system/health',
     systemImportExport: actualRoute === '/ui/system/import-export',
@@ -239,11 +242,13 @@ Performance Optimizations:
     analyticsBiodiversity: onNavigate ? '/analytics/biodiversity' : '/ui/analytics/biodiversity',
     analyticsNocturnal: onNavigate ? '/analytics/nocturnal' : '/ui/analytics/nocturnal',
     analyticsSpecies: onNavigate ? '/analytics/species' : '/ui/analytics/species',
+    analyticsReview: onNavigate ? '/analytics/review' : '/ui/analytics/review',
     search: onNavigate ? '/search' : '/ui/search',
     about: onNavigate ? '/about' : '/ui/about',
     systemOverview: onNavigate ? '/system' : '/ui/system',
     systemDatabase: onNavigate ? '/system/database' : '/ui/system/database',
     systemInference: onNavigate ? '/system/inference' : '/ui/system/inference',
+    systemStationHealth: onNavigate ? '/system/station-health' : '/ui/system/station-health',
     systemTerminal: onNavigate ? '/system/terminal' : '/ui/system/terminal',
     systemHealth: onNavigate ? '/system/health' : '/ui/system/health',
     systemImportExport: onNavigate ? '/system/import-export' : '/ui/system/import-export',
@@ -310,6 +315,12 @@ Performance Optimizations:
             url: navigationUrls.search,
             routeKey: 'search',
           },
+          {
+            icon: ListChecks,
+            label: t('analytics.hub.tabs.quality'),
+            url: withQuery(navigationUrls.analyticsReview),
+            routeKey: 'analyticsReview',
+          },
         ],
       },
       {
@@ -342,12 +353,11 @@ Performance Optimizations:
           },
         ],
       },
-      // NOTE: The "Environment" (Weather, Soundscape) and "Data Quality" (Review)
-      // sections are intentionally omitted for now: those pages are not finished
+      // NOTE: The "Environment" (Weather, Soundscape) section is omitted for now:
+      // those pages are not finished
       // enough to ship. Their routes and pages still exist and stay reachable by
       // direct URL. To restore, re-add each section object here plus its
-      // routeCache / navigationUrls entries and the CloudSun / AudioLines /
-      // BadgeCheck icon imports, once they are release-ready.
+      // routeCache / navigationUrls entries and the CloudSun / AudioLines icon imports, once they are release-ready.
     ];
   });
 
@@ -357,6 +367,12 @@ Performance Optimizations:
       label: t('system.sections.overview'),
       url: navigationUrls.systemOverview,
       routeKey: 'systemOverview',
+    },
+    {
+      icon: LifeBuoy,
+      label: t('system.stationHealth.title'),
+      url: navigationUrls.systemStationHealth,
+      routeKey: 'systemStationHealth',
     },
     {
       icon: Database,

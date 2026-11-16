@@ -10,6 +10,7 @@
   import { X, Search, Filter, Clock, TriangleAlert } from '@lucide/svelte';
   import { dropdown } from '$lib/utils/transitions';
   import { safeArrayAccess } from '$lib/utils/security';
+  import { getStoredValue, setStoredValue } from '$lib/utils/storage';
 
   interface Props {
     className?: string;
@@ -20,6 +21,7 @@
     size?: 'sm' | 'md' | 'lg';
     showOnPages?: string[];
     currentPage?: string;
+    fullWidth?: boolean;
   }
 
   let {
@@ -31,7 +33,12 @@
     size = 'sm',
     showOnPages = ['dashboard', 'detections'],
     currentPage = 'dashboard',
+    fullWidth = false,
   }: Props = $props();
+
+  const SEARCH_HISTORY_KEY = 'birdnet-search-history';
+  const MAX_SEARCH_HISTORY = 10;
+  const SEARCH_KEYBOARD_SHORTCUTS = 'Control+k Meta+k';
 
   // Use untrack to explicitly capture initial value without creating dependency
   let searchQuery = $state(untrack(() => value));
@@ -61,14 +68,11 @@
   // Load search history from localStorage
   $effect(() => {
     if (typeof globalThis.window !== 'undefined') {
-      const saved = globalThis.localStorage.getItem('birdnet-search-history');
-      if (saved) {
-        try {
-          searchHistory = JSON.parse(saved).slice(0, 10); // Keep last 10 searches
-        } catch {
-          searchHistory = [];
-        }
-      }
+      searchHistory = getStoredValue<string[]>(
+        SEARCH_HISTORY_KEY,
+        [],
+        value => Array.isArray(value) && value.every(item => typeof item === 'string')
+      ).slice(0, MAX_SEARCH_HISTORY);
     }
   });
 
@@ -130,12 +134,12 @@
     // Remove if already exists
     const filtered = searchHistory.filter(item => item !== query);
     // Add to beginning
-    const newHistory = [query, ...filtered].slice(0, 10);
+    const newHistory = [query, ...filtered].slice(0, MAX_SEARCH_HISTORY);
     searchHistory = newHistory;
 
     // Save to localStorage
     if (typeof globalThis.window !== 'undefined') {
-      globalThis.localStorage.setItem('birdnet-search-history', JSON.stringify(newHistory));
+      setStoredValue(SEARCH_HISTORY_KEY, newHistory);
     }
   }
 
@@ -149,7 +153,7 @@
 
     // Save to localStorage
     if (typeof globalThis.window !== 'undefined') {
-      globalThis.localStorage.setItem('birdnet-search-history', JSON.stringify(newHistory));
+      setStoredValue(SEARCH_HISTORY_KEY, newHistory);
     }
 
     // Hide dropdown if no suggestions left
@@ -382,7 +386,17 @@
 
   // Focus search input with keyboard shortcut (Cmd/Ctrl + K)
   function handleGlobalKeyDown(event: KeyboardEvent) {
-    if ((event.metaKey || event.ctrlKey) && event.key === 'k') {
+    if (
+      event.defaultPrevented ||
+      !isVisible ||
+      document.querySelector('dialog[open]') ||
+      Array.from(document.querySelectorAll('[role="dialog"][aria-modal="true"]')).some(
+        dialog =>
+          dialog.getClientRects().length > 0 && getComputedStyle(dialog).visibility === 'visible'
+      )
+    )
+      return;
+    if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
       event.preventDefault();
       inputRef?.focus();
     }
@@ -415,7 +429,7 @@
   <div class={cn('grow flex justify-center relative', className)} role="search">
     <form
       onsubmit={handleSubmit}
-      class="relative w-full md:w-3/4 lg:w-4/5 xl:w-5/6 max-w-4xl mx-auto"
+      class={cn('relative w-full max-w-4xl mx-auto', !fullWidth && 'md:w-3/4 lg:w-4/5 xl:w-5/6')}
     >
       <div class="relative">
         <input
@@ -428,6 +442,7 @@
           onfocus={handleFocus}
           onblur={handleBlur}
           aria-label={placeholder}
+          aria-keyshortcuts={SEARCH_KEYBOARD_SHORTCUTS}
           {placeholder}
           autocomplete="off"
           class={inputClasses}

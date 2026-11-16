@@ -259,7 +259,9 @@
       "patterns": "Mönster",
       "environment": "Miljö",
       "dataQuality": "Datakvalitet"
-    }
+    },
+    "quickSearch": "Snabbsökning",
+    "skipToContent": "Hoppa till huvudinnehåll"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Utforska eBird (öppnas i en ny flik)",
         "compareCalls": "Jämför läten",
         "compareCallsAria": "Jämför läten från {name} på Cornell All About Birds (öppnas i en ny flik)"
+      },
+      "funFact": {
+        "title": "Visste du?",
+        "another": "Ett annat faktum",
+        "unavailable": "Det finns ännu inget faktum med källa för den här arten.",
+        "loadFailed": "Fakta kunde inte läsas in. Försök igen."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "använt",
       "free": "ledigt",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stationens hälsa",
+      "description": "Aktuell status för kameror, visuell import och ljudanalys.",
+      "camerasOnline": "Kameror online",
+      "audioInference": "Ljudinferens (genomsnitt)",
+      "lastAudio": "Senaste lyckade ljudanalys",
+      "imported": "Importerade observationer",
+      "pipeline": "Bearbetningsstatus",
+      "lastImport": "Senaste lyckade import",
+      "notConfigured": "Inte konfigurerad",
+      "paused": "Schemalagd paus",
+      "importFailures": "Importfel (session)",
+      "audioDrops": "Tappade ljudblock (session)",
+      "updated": "Kontrollerad {time}",
+      "partialError": "Vissa statuskontroller misslyckades. Otillgängliga mätvärden visas som okända; uppdatera för att försöka igen.",
+      "liveNote": "Endast aktuell status. Sessionsräknare nollställs vid omstart. Kamerornas historiska tillgänglighet, videoinferensens latens, YA-WAMF-status och synkroniseringsfördröjning mäts inte här."
     }
   },
   "terminal": {

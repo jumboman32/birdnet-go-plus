@@ -234,6 +234,8 @@ export type TranslationKey =
   | 'navigation.sections.patterns'
   | 'navigation.sections.environment'
   | 'navigation.sections.dataQuality'
+  | 'navigation.quickSearch'
+  | 'navigation.skipToContent'
   | 'about.title'
   | 'about.subtitle'
   | 'about.logoAlt'
@@ -732,6 +734,10 @@ export type TranslationKey =
   | 'detections.detail.resources.exploreEbirdAria'
   | 'detections.detail.resources.compareCalls'
   | 'detections.detail.resources.compareCallsAria' // params: name
+  | 'detections.detail.funFact.title'
+  | 'detections.detail.funFact.another'
+  | 'detections.detail.funFact.unavailable'
+  | 'detections.detail.funFact.loadFailed'
   | 'detections.headers.dateTime'
   | 'detections.headers.weather'
   | 'detections.headers.source'
@@ -1555,6 +1561,21 @@ export type TranslationKey =
   | 'system.storage.used'
   | 'system.storage.free'
   | 'system.storage.ram'
+  | 'system.stationHealth.title'
+  | 'system.stationHealth.description'
+  | 'system.stationHealth.camerasOnline'
+  | 'system.stationHealth.audioInference'
+  | 'system.stationHealth.lastAudio'
+  | 'system.stationHealth.imported'
+  | 'system.stationHealth.pipeline'
+  | 'system.stationHealth.lastImport'
+  | 'system.stationHealth.notConfigured'
+  | 'system.stationHealth.paused'
+  | 'system.stationHealth.importFailures'
+  | 'system.stationHealth.audioDrops'
+  | 'system.stationHealth.updated' // params: time
+  | 'system.stationHealth.partialError'
+  | 'system.stationHealth.liveNote'
   | 'terminal.title'
   | 'terminal.disabled'
   | 'terminal.disabledDescription'
@@ -4915,6 +4936,7 @@ export type TranslationParams = {
   'system.inference.sourcesDegraded': { count: string | number; total: string | number };
   'system.inference.coDetectedHelp': { seconds: string | number };
   'system.inference.modelFailingHelp': { reason: string | number };
+  'system.stationHealth.updated': { time: string | number };
   'analytics.hub.card.notEnoughDataHint': { min: string | number };
   'analytics.advanced.speciesSelection': { count: string | number; max: string | number };
   'analytics.advanced.detections': { count: string | number };

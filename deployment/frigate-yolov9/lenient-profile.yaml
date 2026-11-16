@@ -1,0 +1,14 @@
+# Merge into the existing feeder camera; preserve inputs, credentials and retention.
+# The GPU bridge must also use its lenient 0.20 bird candidate cutoff.
+cameras:
+  feeder:
+    motion:
+      threshold: 15
+      contour_area: 5
+    objects:
+      filters:
+        bird:
+          min_score: 0.20
+          threshold: 0.35
+    snapshots:
+      quality: 90

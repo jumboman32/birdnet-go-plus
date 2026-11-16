@@ -1,0 +1,3585 @@
+{
+  "vanellus cayanus": {
+    "scientificName": "Hoploxypterus cayanus",
+    "facts": [
+      {
+        "text": "The species name cayanus refers to Cayenne, the capital of French Guiana, where the pied plover can be found.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pied_plover",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus albiceps": {
+    "scientificName": "Vanellus albiceps",
+    "facts": [
+      {
+        "text": "Its wings and tail are strikingly patterned in black and white, the back is brown and the underparts white.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-crowned_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This species often feeds in small flocks when not breeding.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-crowned_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Females, males and young birds are similar in plumage.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-crowned_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus armatus": {
+    "scientificName": "Vanellus armatus",
+    "facts": [
+      {
+        "text": "The vernacular name derives from the repeated metallic 'tink, tink, tink' alarm call, which suggests a blacksmith's hammer striking an anvil.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blacksmith_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus chilensis": {
+    "scientificName": "Vanellus chilensis",
+    "facts": [
+      {
+        "text": "It reached Trinidad in 1961, Tobago in 1974, and has rapidly increased on both islands, sporadically making its way North to Barbados where one pair mated, nested, and produced chicks in 2007.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Southern_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The southern lapwing (Vanellus chilensis), commonly called quero-quero in Brazil, or tero in Argentina and Uruguay, tero-tero in Paraguay, and queltehue in Chile is a wader in the order Charadriiformes.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Southern_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus cinereus": {
+    "scientificName": "Vanellus cinereus",
+    "facts": [
+      {
+        "text": "The grey-headed lapwing (Vanellus cinereus) is a lapwing species which breeds in northeast China and Japan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-headed_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus coronatus": {
+    "scientificName": "Vanellus coronatus",
+    "facts": [
+      {
+        "text": "It is related to the more localized black-winged and Senegal lapwings, with which it shares some plumage characteristics.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Crowned_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus crassirostris": {
+    "scientificName": "Vanellus crassirostris",
+    "facts": [
+      {
+        "text": "It is mainly sedentary and found across central and eastern Africa, from Chad and South Sudan in the north to Mozambique in the southeast of its range.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Long-toed_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus duvaucelii": {
+    "scientificName": "Vanellus duvaucelii",
+    "facts": [
+      {
+        "text": "Formerly also called spur-winged lapwing, this name is better reserved for one of the \"spur-winged plovers\" of old, Vanellus spinosus of Africa, whose scientific name it literally translates.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/River_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The masked lapwing of Australasia was at one time also called \"spur-winged plover\" (and still is in New Zealand), completing the name confusion.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/River_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The river lapwing (Vanellus duvaucelii) is a lapwing species which breeds from the Indian subcontinent eastwards to Southeast Asia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/River_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus gregarius": {
+    "scientificName": "Vanellus gregarius",
+    "facts": [
+      {
+        "text": "It is a fully migratory bird, breeding in Kazakhstan and wintering in the Middle East, Indian subcontinent, and Sudan with a very small wintering population in Iberia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sociable_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus indicus": {
+    "scientificName": "Vanellus indicus",
+    "facts": [
+      {
+        "text": "They nest in a ground scrape laying three to four camouflaged eggs.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adults near the nest fly around, diving at potential predators while calling noisily.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The cryptically patterned chicks hatch and immediately follow their parents to feed, hiding by lying low on the ground or in the grass when threatened.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus leucurus": {
+    "scientificName": "Vanellus leucurus",
+    "facts": [
+      {
+        "text": "It is the only lapwing likely to be seen in other than very shallow water, where it picks insects and other small prey mainly from the surface.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-tailed_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its long yellow legs, pure white tail and distinctive brown, white and black wings make this species unmistakable.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-tailed_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The breeding season call is a peewit, similar to northern lapwing.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-tailed_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus lugubris": {
+    "scientificName": "Vanellus lugubris",
+    "facts": [
+      {
+        "text": "It is found in the African countries of Angola, Burundi, Cameroon, Republic of the Congo, Democratic Republic of the Congo, Ivory Coast, Eswatini, Gabon, Gambia, Ghana, Guinea, Kenya, Liberia, Malawi, Mali, Mozambique, Nigeria, Rwanda, Senegal, Sierra Leone, Somalia, South Africa, Tanzania, Togo, Uganda, Zambia, and Zimbabwe.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Senegal_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus macropterus": {
+    "scientificName": "Vanellus macropterus",
+    "facts": [
+      {
+        "text": "\"This conspicuous species has not been recorded since 1940, and it is likely to have declined severely owing to extensive habitat degradation and destruction, probably compounded by significant hunting pressure.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Javan_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The species is known historically from two areas on the island of Java, one in the west along the north coast and one in the east along the south coast.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Javan_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Habitat degradation and loss may have been to blame for the species decline.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Javan_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus malabaricus": {
+    "scientificName": "Vanellus malabaricus",
+    "facts": [
+      {
+        "text": "Like other lapwings and plovers, they are ground birds and their nest is a mere collection of tiny pebbles within which their well camouflaged eggs are laid.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The chicks are nidifugous, leaving the nest shortly after hatching and following their parents to forage for food.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found mainly on the dry plains of peninsular India and has a sharp call and is capable of fast flight.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus melanocephalus": {
+    "scientificName": "Vanellus melanocephalus",
+    "facts": [
+      {
+        "text": "Due to climate change, and the acute vulnerability caused by being a confined endemic species, habitat loss is expected to be 86.6 percent or more by 2070.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spot-breasted_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Found in both wet and dry montane habitats, including grassland, moorland, and marsh.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spot-breasted_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a non-migratory bird that occurs over 247,000 square kilometers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spot-breasted_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus melanopterus": {
+    "scientificName": "Vanellus melanopterus",
+    "facts": [
+      {
+        "text": "The black-winged lapwing or greater black-winged lapwing (Vanellus melanopterus) is an east African species that is found from the Ethiopian highlands in the north to central Kenya (race V. m. melanopterus), and again at middle to coastal elevations in eastern South Africa (race V. m. minor).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-winged_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a habitat specialist of short grass in well-watered temperate grasslands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-winged_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus miles": {
+    "scientificName": "Vanellus miles",
+    "facts": [
+      {
+        "text": "Despite the species being also known as the masked plover and often called the spur-winged plover or just plover in its native range, lapwings are classified to their own subfamily, Vanellinae, and not to the closely related plover subfamily, Charadriinae.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Masked_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It spends most of its time on the ground searching for food such as insects and worms, and has several distinctive calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Masked_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is common in Australian fields and open land, and is known for its defensive swooping behaviour during the nesting season.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Masked_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus resplendens": {
+    "scientificName": "Vanellus resplendens",
+    "facts": [
+      {
+        "text": "It is found in Argentina, Bolivia, Chile, Colombia, Ecuador, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Andean_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Andean lapwing is about 33 cm (13 in) long and weighs 193 to 230 g (6.8 to 8.1 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Andean_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The sexes are alike and have no seasonal changes in plumage.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Andean_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus senegallus": {
+    "scientificName": "Vanellus senegallus",
+    "facts": [
+      {
+        "text": "It is a resident breeder in most of sub-Saharan Africa outside the rainforests, although it has seasonal movements.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The tail is white, tipped black, and the long legs are yellow.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The African wattled lapwing has a loud peep-peep call.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_wattled_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus spinosus": {
+    "scientificName": "Vanellus spinosus",
+    "facts": [
+      {
+        "text": "The spur-winged lapwing is a medium-large wader with a black crown, chest, foreneck stripe and tail.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spur-winged_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The spur-winged lapwing breeds around the eastern Mediterranean, and in a wide band from sub-Saharan west Africa to Arabia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spur-winged_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Greek and Turkish breeders are migratory, but other populations are resident.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spur-winged_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus superciliosus": {
+    "scientificName": "Vanellus superciliosus",
+    "facts": []
+  },
+  "vanellus tectus": {
+    "scientificName": "Vanellus tectus",
+    "facts": [
+      {
+        "text": "It is a resident breeder across sub-Saharan Africa from Senegal to Ethiopia, although it has seasonal movements.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-headed_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It lays two or three eggs on a ground scrape.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-headed_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This species is a common breeder in wet lowland habitats close to water.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-headed_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus tricolor": {
+    "scientificName": "Vanellus tricolor",
+    "facts": [
+      {
+        "text": "The banded lapwing (Vanellus tricolor) is a small to medium-sized shorebird, found in small parties or large flocks on bare ground in open grasslands, agricultural land and open savannah.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Banded_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is native to Australia and in the past considered as a game bird for hunting.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Banded_lapwing",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanellus vanellus": {
+    "scientificName": "Vanellus vanellus",
+    "facts": []
+  },
+  "vanga curvirostris": {
+    "scientificName": "Vanga curvirostris",
+    "facts": [
+      {
+        "text": "It is now the only species placed in the genus Vanga that was introduced by the French ornithologist Louis Pierre Vieillot in 1816.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hook-billed_vanga",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "In 1760 the French zoologist Mathurin Jacques Brisson included a description of the hook-billed vanga in his Ornithologie based on a specimen collected on the island of Madagascar.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hook-billed_vanga",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vauriella albigularis": {
+    "scientificName": "Vauriella albigularis",
+    "facts": [
+      {
+        "text": "It is endemic to the Philippines (Negros and Panay islands) and formerly on Guimaras before its extirpation there.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-throated_jungle_flycatcher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vauriella goodfellowi": {
+    "scientificName": "Vauriella goodfellowi",
+    "facts": [
+      {
+        "text": "It is endemic to the Philippines found only on the island of Mindanao.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slaty-backed_jungle_flycatcher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slaty-backed_jungle_flycatcher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vauriella gularis": {
+    "scientificName": "Vauriella gularis",
+    "facts": [
+      {
+        "text": "It is endemic to the island of Borneo (elevated areas, including the Meratus Mountains).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eyebrowed_jungle_flycatcher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The natural habitat of the eyebrowed jungle flycatcher is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eyebrowed_jungle_flycatcher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It builds an open, mossy cup nest, generally in epiphytes or spiny palms.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eyebrowed_jungle_flycatcher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vauriella insignis": {
+    "scientificName": "Vauriella insignis",
+    "facts": [
+      {
+        "text": "It is endemic to Luzon island, in the Philippines.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-browed_jungle_flycatcher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The natural habitat of the white-browed jungle flycatcher is tropical moist montane forests of the Cordillera Mountain Range and possibly Sierra Madre Mountains.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-browed_jungle_flycatcher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veles binotatus": {
+    "scientificName": "Veles binotatus",
+    "facts": [
+      {
+        "text": "It is the only species in the genus Veles.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Brown_nightjar",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Cameroon, Central African Republic, Republic of the Congo, Democratic Republic of the Congo, Ivory Coast, Gabon, Ghana, and Liberia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Brown_nightjar",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis affinis": {
+    "scientificName": "Veniliornis affinis",
+    "facts": [
+      {
+        "text": "It is found in Bolivia, Brazil, Colombia, Ecuador, Peru, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-stained_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The red-stained woodpecker is about 15 to 18 cm (5.9 to 7.1 in) long and weighs 32 to 44 g (1.1 to 1.6 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-stained_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-stained_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis callonotus": {
+    "scientificName": "Veniliornis callonotus",
+    "facts": [
+      {
+        "text": "It is found in Colombia, Ecuador and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scarlet-backed_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The scarlet-backed woodpecker is about 13 cm (5.1 in) long and weighs 23 to 33 g (0.81 to 1.2 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scarlet-backed_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scarlet-backed_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis cassini": {
+    "scientificName": "Veniliornis cassini",
+    "facts": [
+      {
+        "text": "It is found in Brazil, the Guianas, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-collared_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The golden-collared woodpecker is about 16 cm (6.3 in) long and weighs about 24 to 38 g (0.85 to 1.3 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-collared_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-collared_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis chocoensis": {
+    "scientificName": "Veniliornis chocoensis",
+    "facts": [
+      {
+        "text": "The Choco woodpecker is 15 to 16 cm (5.9 to 6.3 in) long and weighs about 30 g (1.1 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Choc%C3%B3_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Choc%C3%B3_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their tail is dark brown with yellowish bars on most feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Choc%C3%B3_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis dignus": {
+    "scientificName": "Veniliornis dignus",
+    "facts": [
+      {
+        "text": "It is found in Colombia, Ecuador, Peru, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-vented_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The yellow-vented woodpecker is 16 to 17 cm (6.3 to 6.7 in) long and weighs 35 to 46 g (1.2 to 1.6 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-vented_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-vented_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis frontalis": {
+    "scientificName": "Veniliornis frontalis",
+    "facts": [
+      {
+        "text": "The dot-fronted woodpecker is about 16 cm (6.3 in) long and weighs 30 to 40 g (1.1 to 1.4 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dot-fronted_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dot-fronted_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their tail is dark brown with a yellow wash and thin whitish bars on the feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dot-fronted_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis kirkii": {
+    "scientificName": "Veniliornis kirkii",
+    "facts": [
+      {
+        "text": "It is found from Costa Rica south to Peru and east to Brazil, Guyana, and Trinidad and Tobago.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-rumped_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The red-rumped woodpecker is about 15 to 16 cm (5.9 to 6.3 in) long and weighs 30 to 42 g (1.1 to 1.5 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-rumped_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-rumped_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis lignarius": {
+    "scientificName": "Veniliornis lignarius",
+    "facts": [
+      {
+        "text": "It is found in Argentina, Bolivia, and Chile.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Striped_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The striped woodpecker is 15 to 16 cm (5.9 to 6.3 in) long and weighs 35 to 39 g (1.2 to 1.4 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Striped_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Striped_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis maculifrons": {
+    "scientificName": "Veniliornis maculifrons",
+    "facts": [
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-eared_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their tail is dark brown with paler bars on most feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-eared_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis mixtus": {
+    "scientificName": "Veniliornis mixtus",
+    "facts": [
+      {
+        "text": "It is found in Argentina, Bolivia, Brazil, Paraguay, and Uruguay.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Checkered_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The checkered woodpecker is about 14 cm (5.5 in) long and weighs 30 to 37 g (1.1 to 1.3 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Checkered_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Checkered_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis nigriceps": {
+    "scientificName": "Veniliornis nigriceps",
+    "facts": [
+      {
+        "text": "It is found in Bolivia, Colombia, Ecuador, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bar-bellied_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The bar-bellied woodpecker is 17 to 20 cm (6.7 to 7.9 in) long and weighs 39 to 46 g (1.4 to 1.6 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bar-bellied_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bar-bellied_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis passerinus": {
+    "scientificName": "Veniliornis passerinus",
+    "facts": [
+      {
+        "text": "The male has red only from the central crown to the hindneck.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It sometimes has a pale supercilium and moustache; the male has red only on the hindcrown and nape.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Subspecies diversus has faint or no facial stripes, very pale thin streaks on the wing coverts, and wide bars on the underparts; the male has red only from the central crown to the hindneck.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis sanguineus": {
+    "scientificName": "Veniliornis sanguineus",
+    "facts": [
+      {
+        "text": "Though some sources say that the blood-coloured woodpecker is found in \"the Guianas\", the South American Classification Committee of the American Ornithological Society has records only in Guyana and Suriname, and not French Guiana.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blood-colored_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The blood-coloured woodpecker is about 13 cm (5.1 in) long and weighs 23 to 30 g (0.81 to 1.1 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blood-colored_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blood-colored_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "veniliornis spilogaster": {
+    "scientificName": "Veniliornis spilogaster",
+    "facts": [
+      {
+        "text": "It is found in Argentina, Brazil, Paraguay, and Uruguay.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-spotted_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The white-spotted woodpecker is 16 to 19.5 cm (6.3 to 7.7 in) long and weighs 35 to 45 g (1.2 to 1.6 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-spotted_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females have the same plumage except on their heads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-spotted_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vermivora bachmanii": {
+    "scientificName": "Vermivora bachmanii",
+    "facts": [
+      {
+        "text": "Bachman's warbler (Vermivora bachmanii) is a possibly extinct passerine migratory bird.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bachman's_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This warbler was a migrant, breeding in swampy blackberry and cane thickets of the Southeastern and Midwestern United States and wintering in Cuba.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bachman's_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vermivora chrysoptera": {
+    "scientificName": "Vermivora chrysoptera",
+    "facts": [
+      {
+        "text": "This is most likely as a result of habitat loss and competition/interbreeding with the very closely related blue-winged warbler, Vermivora cyanoptera, albeit the latter point has been debated.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-winged_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It breeds in southeastern and south-central Canada and in the Appalachian Mountains in the northeastern to north-central United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-winged_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The majority (~70%) of the global population breeds in Wisconsin, Minnesota, and Manitoba.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-winged_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vermivora cyanoptera": {
+    "scientificName": "Vermivora cyanoptera",
+    "facts": [
+      {
+        "text": "The blue-winged warbler (Vermivora cyanoptera) is a fairly common migratory New World warbler, 11.5 cm (4.5 in) long and weighing 8.5 g (0.30 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-winged_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its breeding range is extending northwards, where it is replacing the very closely related golden-winged warbler (Vermivora chrysoptera).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-winged_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It breeds in eastern North America in southern Ontario and the eastern United States and winters in southern Central America.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-winged_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "verreauxia africana": {
+    "scientificName": "Verreauxia africana",
+    "facts": [
+      {
+        "text": "It is the only species placed in the genus Verreauxia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_piculet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Angola, Cameroon, Central African Republic, Republic of the Congo, Democratic Republic of the Congo, Ivory Coast, Equatorial Guinea, Gabon, Ghana, Liberia, and Uganda.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_piculet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua camerunensis": {
+    "scientificName": "Vidua camerunensis",
+    "facts": [
+      {
+        "text": "There are many indigobird species in the world, and they are mainly known for their song mimicry.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cameroon_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The different species of indigobirds are not morphologically different, but they do differ in the songs they choose to mimic.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cameroon_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The birds have a distinct blue color with underlying brown feathers and a small white beak to crack nuts and seeds.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cameroon_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua chalybeata": {
+    "scientificName": "Vidua chalybeata",
+    "facts": [
+      {
+        "text": "It is distinguishable from other indigobird species by bill and leg colours, the colour tinge of the male's breeding plumage, song, and to lesser extent, the nestling's plumage and mouth pattern.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Village_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The bill colour can be red or white depending on the population, and there is some regional variation in the colour tone of the male's plumage.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Village_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua codringtoni": {
+    "scientificName": "Vidua codringtoni",
+    "facts": [
+      {
+        "text": "It is found in Malawi, Tanzania, Zambia, and Zimbabwe.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Zambezi_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua fischeri": {
+    "scientificName": "Vidua fischeri",
+    "facts": [
+      {
+        "text": "Like all other whydah species, the straw-tailed whydah is a brood parasite.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Straw-tailed_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Ethiopia, Kenya, Somalia, South Sudan, Tanzania, and Uganda.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Straw-tailed_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua funerea": {
+    "scientificName": "Vidua funerea",
+    "facts": [
+      {
+        "text": "It is found in Angola, Burundi, Cameroon, Republic of the Congo, Democratic Republic of the Congo, Eswatini, Guinea-Bissau, Malawi, Mozambique, Nigeria, Sierra Leone, South Africa, Tanzania, Zambia, and Zimbabwe.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dusky_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua hypocherina": {
+    "scientificName": "Vidua hypocherina",
+    "facts": [
+      {
+        "text": "It is found in Ethiopia, Kenya, Somalia, South Sudan, Tanzania, and Uganda.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Steel-blue_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua interjecta": {
+    "scientificName": "Vidua interjecta",
+    "facts": [
+      {
+        "text": "It is found in the Sudanian savanna region in Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo (extreme north only), Ethiopia, Gambia, Ghana, Guinea, Liberia, Mali, Niger, Nigeria, Senegal, South Sudan, and Togo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Exclamatory_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The females and non-breeding males are 13–14 cm long, while breeding males grow exceptionally long tail feathers extending the bird's full length to 38–40 cm.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Exclamatory_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It differs from the long-tailed paradise whydah in the male having a marginally shorter and broader tail, and an orange-toned nape, rather than buff; and the females having a pink, rather than dark grey, bill.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Exclamatory_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua larvaticola": {
+    "scientificName": "Vidua larvaticola",
+    "facts": [
+      {
+        "text": "It is found in Cameroon, Ethiopia, Gambia, Ghana, Guinea, Nigeria, Sudan, and South Sudan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Barka_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua macroura": {
+    "scientificName": "Vidua macroura",
+    "facts": [
+      {
+        "text": "The pin-tailed whydah (Vidua macroura) is a small songbird with a conspicuous pennant-like tail in breeding males.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pin-tailed_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The pin-tailed whydah is 12–13 cm in length, although the breeding male's tail adds another 20 cm to this.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pin-tailed_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a resident breeding bird in most of Africa south of the Sahara Desert.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pin-tailed_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua maryae": {
+    "scientificName": "Vidua maryae",
+    "facts": [
+      {
+        "text": "Because of their inability to incubate their eggs, they lay their eggs in the nest of the rock firefinch and then take away the exact number of laid eggs from the host bird in order to avoid suspicion from the host bird .",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jos_Plateau_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It lays its eggs in the nest of the rock firefinch which is also restricted to Nigeria.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jos_Plateau_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It was thought to be endemic to Nigeria, but has been recently reported from northern Cameroon.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jos_Plateau_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua nigeriae": {
+    "scientificName": "Vidua nigeriae",
+    "facts": [
+      {
+        "text": "It is a brood parasite which lays its eggs in the nest of the African quailfinch, Ortygospiza atricollis, a slightly unusual host since it is only a distant relative to the firefinches parasitised by most indigobirds.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Quailfinch_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It does not destroy the host's egg, but its own eggs are added to those already present.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Quailfinch_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The quailfinch indigobird (Vidua nigeriae) is a small songbird.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Quailfinch_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua obtusa": {
+    "scientificName": "Vidua obtusa",
+    "facts": [
+      {
+        "text": "It is found in woodland and acacia savanna habitat in Sub-Saharan Africa from Angola to Uganda, Tanzania and Mozambique.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Broad-tailed_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua orientalis": {
+    "scientificName": "Vidua orientalis",
+    "facts": [
+      {
+        "text": "When in non-breeding plumage, the males are similar to the females; juveniles are also similar to adult females.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sahel_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "These tail feathers have a width of 24–32 millimetres (0.94–1.26 in) and give breeding season males a full length of 30–31 cm (12–12 in).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sahel_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Vidua orientalis is a resident breeding bird in the Sahel region of north tropical Africa.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sahel_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua paradisaea": {
+    "scientificName": "Vidua paradisaea",
+    "facts": [
+      {
+        "text": "However, there are some cases where females don't use songs to choose their mate but they use either male characteristics like plumage or they can have a shortage of options with song mimicry.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Long-tailed_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males are able to mimic songs where females can use that to discover their mate.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Long-tailed_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "During this time, the males moult into breeding plumage where they have a distinctive long tail.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Long-tailed_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua purpurascens": {
+    "scientificName": "Vidua purpurascens",
+    "facts": [
+      {
+        "text": "It is a brood parasite and parasitizes (lays its eggs in the nest of) Jameson's Firefinch (Lagonosticta rhodopareia).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Purple_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Angola, Botswana, Democratic Republic of the Congo, Kenya, Malawi, Mozambique, South Africa, Tanzania, Zambia, and Zimbabwe.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Purple_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua raricola": {
+    "scientificName": "Vidua raricola",
+    "facts": [
+      {
+        "text": "It is found in Benin, Burkina Faso, Cameroon, Central African Republic, Ghana, Guinea, Ivory Coast, Liberia, Nigeria, Sierra Leone, South Sudan and Togo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jambandu_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua regia": {
+    "scientificName": "Vidua regia",
+    "facts": [
+      {
+        "text": "It is a brood parasite to the violet-eared waxbill.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shaft-tailed_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "During the breeding season the male has black crown and upper body plumage, golden breast and four elongated black tail shaft feathers with expanded tips.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shaft-tailed_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "After the breeding season is over, the male sheds its long tail and grows olive brown female-like plumage.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shaft-tailed_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua togoensis": {
+    "scientificName": "Vidua togoensis",
+    "facts": [
+      {
+        "text": "It is found in Benin, Cameroon, Chad, Ivory Coast, Ghana, Mali, Sierra Leone, and Togo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Togo_paradise_whydah",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vidua wilsoni": {
+    "scientificName": "Vidua wilsoni",
+    "facts": [
+      {
+        "text": "It is found in Cameroon, Central African Republic, Chad, Republic of the Congo, Democratic Republic of the Congo, Ivory Coast, Ghana, Guinea, Guinea-Bissau, Nigeria, Senegal, South Sudan, and Togo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Wilson's_indigobird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini amabilis": {
+    "scientificName": "Vini amabilis",
+    "facts": [
+      {
+        "text": "This bird has been found on the islands of Viti Levu, Vanua Levu, Taveuni and Ovalau.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-throated_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It continues to be threatened by habitat loss, the introduced black rat, as well as introduced feral cats and small Indian mongooses.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-throated_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is known as the Kulawai in Fiji and is the bird found on the Fijian $5 bills.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-throated_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini australis": {
+    "scientificName": "Vini australis",
+    "facts": [
+      {
+        "text": "The blue-crowned lorikeet (Vini australis), also known as the blue-crowned lory, blue-crested lory, Solomon lory or Samoan lory, is a parrot found In the Polynesian Islands of Samoa, Tonga, Fiji, and some other islands off the coast like Niue and Futuna.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-crowned_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini diadema": {
+    "scientificName": "Vini diadema",
+    "facts": [
+      {
+        "text": "The wings are slender and pointed, measuring 91 mm (3.6 in) in the only specimen.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/New_Caledonian_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "These would be the most telling sign of the species, but only to observers familiar with other local parrots' vocalizations.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/New_Caledonian_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The New Caledonian lorikeet (Vini diadema) is a possibly extinct lorikeet endemic to the Melanesian island of New Caledonia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/New_Caledonian_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini kuhlii": {
+    "scientificName": "Vini kuhlii",
+    "facts": []
+  },
+  "vini margarethae": {
+    "scientificName": "Vini margarethae",
+    "facts": [
+      {
+        "text": "It is found throughout the Solomon Islands archipelago.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Duchess_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini meeki": {
+    "scientificName": "Vini meeki",
+    "facts": [
+      {
+        "text": "It is found on Bougainville Island in Papua New Guinea and the Solomon Islands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Meek's_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini palmarum": {
+    "scientificName": "Vini palmarum",
+    "facts": [
+      {
+        "text": "It is found in the Santa Cruz Islands and Vanuatu.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Palm_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini peruviana": {
+    "scientificName": "Vini peruviana",
+    "facts": [
+      {
+        "text": "It was formerly found on 23 islands around Tahiti, but is now restricted to perhaps eight islands: Aitutaki, Apataki, Arutua, Kaukura, Manuae, Maupihaa, Motu One, Rangiroa, and possibly Manihi and Manuae.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They are active birds, feeding on nectar, insects, and ground forage.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The blue lorikeet (Vini peruviana) is a small lorikeet from French Polynesia and the Cook Islands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini rubrigularis": {
+    "scientificName": "Vini rubrigularis",
+    "facts": [
+      {
+        "text": "It is native to New Britain, New Ireland, New Hannover and Karkar Island in Papua New Guinea.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-chinned_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini solitaria": {
+    "scientificName": "Vini solitaria",
+    "facts": [
+      {
+        "text": "It is the only Fijian rainforest bird to adapt to urban landscapes and can be found in urban Suva.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Collared_lory",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is endemic to the islands of Fiji.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Collared_lory",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males and females are similar in plumage, although the latter have a paler crown.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Collared_lory",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini stepheni": {
+    "scientificName": "Vini stepheni",
+    "facts": [
+      {
+        "text": "It is endemic to Henderson Island in the Pitcairn Islands of the South Pacific.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Stephen's_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is threatened by habitat loss and the accidental introduction of predators to the island.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Stephen's_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forest.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Stephen's_lorikeet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vini ultramarina": {
+    "scientificName": "Vini ultramarina",
+    "facts": []
+  },
+  "vireo altiloquus": {
+    "scientificName": "Vireo altiloquus",
+    "facts": [
+      {
+        "text": "It is found in Florida, the Bahamas, many Caribbean islands, and northern and Amazonian South America.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-whiskered_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo atricapilla": {
+    "scientificName": "Vireo atricapilla",
+    "facts": [
+      {
+        "text": "It is the only Vireo that is sexually dichromatic.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-capped_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo bairdi": {
+    "scientificName": "Vireo bairdi",
+    "facts": [
+      {
+        "text": "It is endemic to the Mexican island of Cozumel off the Yucatán Peninsula.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cozumel_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wing coverts are gray-brown with wide yellowish-white tips that form two bold wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cozumel_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Cozumel vireo is 11.5 to 12.5 cm (4.5 to 4.9 in) long and weighs about 11 to 14.5 g (0.39 to 0.51 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cozumel_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo bellii": {
+    "scientificName": "Vireo bellii",
+    "facts": [
+      {
+        "text": "Bell's vireo (Vireo bellii) is a songbird that migrates between a breeding range in Western North America and a winter range in Central America.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bell's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It has a faint white eye ring and faint wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bell's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Consideration of Bell's vireo has been a factor in several land development projects, to protect least Bell's vireo habitat.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bell's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo brevipennis": {
+    "scientificName": "Vireo brevipennis",
+    "facts": [
+      {
+        "text": "\"Few vireos possess such striking plumage as [the] Slaty Vireo\", whose appearance is unique in its range.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slaty_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wing's flight feathers and tail feathers are dull black or blackish slate with wide olive green edges on their outer webs.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slaty_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The slaty vireo is 11.5 to 12 cm (4.5 to 4.7 in) long; one individual weighed 11.8 g (0.42 oz) and two others 12.3 g (0.43 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slaty_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo caribaeus": {
+    "scientificName": "Vireo caribaeus",
+    "facts": [
+      {
+        "text": "Due to habitat loss from the ever expanding population on these small islands, the species has now become limited to a few localities on the southern half of the island, but it is still common in some of these areas.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/San_Andres_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in most habitat types on the island.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/San_Andres_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo carmioli": {
+    "scientificName": "Vireo carmioli",
+    "facts": [
+      {
+        "text": "It is the only vireo found in Costa Rica that has both yellow wing bars and yellow underparts.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-winged_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The yellow-winged vireo is 11 to 11.5 cm (4.3 to 4.5 in) long and weighs about 13 to 15 g (0.46 to 0.53 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-winged_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wing coverts are dark greenish gray with wide whitish to pale yellow tips that show as two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-winged_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo cassinii": {
+    "scientificName": "Vireo cassinii",
+    "facts": [
+      {
+        "text": "Cassin's vireo (Vireo cassinii) is a small North American songbird, ranging from southern British Columbia in Canada through the western coastal states of the United States, including California, Oregon, and Washington.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cassin's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Cassin's Vireo moves down Western United States forests in its migration.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cassin's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "During its migration in early spring and late fall, it spends the winter in regions from southern Arizona (the Sonoran Desert) to southern Mexico, including parts of Baja California and the Pacific coast of Mexico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cassin's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo chivi": {
+    "scientificName": "Vireo chivi",
+    "facts": [
+      {
+        "text": "It is found throughout most of northern, eastern and central South America, only being absent from southern Chile and southern Argentina.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chivi_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It inhabits multiple types of habitat across its range, and appears to adjust well to slightly disturbed habitat.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chivi_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It makes cup nests and lay eggs in clutches of 2–4 which are incubated by the female, taking 10–16 days to hatch.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chivi_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo crassirostris": {
+    "scientificName": "Vireo crassirostris",
+    "facts": [
+      {
+        "text": "It is found on many islands of the West Indies and as an occasional vagrant to south Florida in the United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Thick-billed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo flavifrons": {
+    "scientificName": "Vireo flavifrons",
+    "facts": [
+      {
+        "text": "The tail and wings are dark with white wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-throated_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They also eat berries, especially before migration and in winter, when they are occasionally seen feeding on gumbo-limbo (Bursera simaruba) fruit.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-throated_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their breeding habitat is open deciduous woods in southern Canada and the eastern United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-throated_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo flavoviridis": {
+    "scientificName": "Vireo flavoviridis",
+    "facts": [
+      {
+        "text": "It is migratory breeding from Mexico to Panama and wintering in the northern and eastern Andes and the western Amazon Basin.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-green_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The yellow-green vireo has a nasal nyaaah call, and the song is a repetitive veree veer viree, fee'er vireo viree, shorter and faster than that of the red-eyed vireo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-green_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The adult yellow-green vireo is 14–14.7 cm (5.5–5.8 in) in length and weighs 18.5 g (0.65 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-green_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo gilvus": {
+    "scientificName": "Vireo gilvus",
+    "facts": [
+      {
+        "text": "They also eat berries, especially before migration and in winter quarters, where they are, like other vireos, apparently quite fond of gumbo-limbo seeds, though they will not venture into human-modified habitat to get them.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Warbling_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The western warbling vireo, V. swainsoni, includes V. g. swainsoni, which breeds from southeastern Alaska and southwestern Northwest Territories to the Sierra San Pedro Mártir, Baja California, and V. g. brewsteri, which breeds from southern Idaho, Wyoming, and Montana to south-central Oaxaca.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Warbling_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its breeding habitat is open deciduous and mixed woods from Alaska to Mexico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Warbling_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo gracilirostris": {
+    "scientificName": "Vireo gracilirostris",
+    "facts": [
+      {
+        "text": "It is the only vireo on the island and is found \"[in] any habitat\".",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Noronha_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Noronha vireo is found only on Fernando de Noronha island, which is about 350 km (220 mi) off the coast of northeastern Brazil.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Noronha_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is endemic to the island of Fernando de Noronha, Brazil.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Noronha_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo griseus": {
+    "scientificName": "Vireo griseus",
+    "facts": [
+      {
+        "text": "The wings and tail are dark, and there are two white wing bars on each wing.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-eyed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Length: 4.3–5.1 in (11–13 cm) Weight: 0.3–0.5 oz (10–14 g) Wingspan: 6.7 in (17 cm) Its head and back are a greyish olive, and the underparts are white with yellow flanks.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-eyed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It breeds in the eastern United States from New England west to northern Missouri and south to Texas and Florida, and also in eastern Mexico, northern Central America, Cuba and the Bahamas.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-eyed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo gundlachii": {
+    "scientificName": "Vireo gundlachii",
+    "facts": [
+      {
+        "text": "Their wing coverts are brownish gray with small whitish or pale grayish tips that form two faint wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cuban_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Cuban vireo is about 13 cm (5.1 in) long and weighs about 11 to 15 g (0.39 to 0.53 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cuban_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo huttoni": {
+    "scientificName": "Vireo huttoni",
+    "facts": [
+      {
+        "text": "Their wing coverts are dusky olive with wide pale yellowish olive tips that show as two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hutton's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found from southwestern Canada to Guatemala.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hutton's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Hutton's vireo is 10 to 12 cm (3.9 to 4.7 in) long and weighs about 9 to 15 g (0.32 to 0.53 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hutton's_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo hypochryseus": {
+    "scientificName": "Vireo hypochryseus",
+    "facts": [
+      {
+        "text": "The golden vireo is about 12 to 13 cm (4.7 to 5.1 in) long and weighs an average of 12.2 g (0.43 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo latimeri": {
+    "scientificName": "Vireo latimeri",
+    "facts": [
+      {
+        "text": "Typically, the vireos usually only have enough resources to sustain one chick, and the parents share equal responsibility in caring for the chick by gathering resources and defending the nest from other birds.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Rican_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "A leading cause of this was Shiny Cowbirds after being introduced had a severe reaction to the vireo population, of 83% of nests being parasited, leading to 82% of reduction in fledglings.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Rican_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The primary reason for this decline was brood parasitism by the shiny cowbird (Molothrus bonariensis).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Rican_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo leucophrys": {
+    "scientificName": "Vireo leucophrys",
+    "facts": [
+      {
+        "text": "Their upperparts, wings, and tail are grayish olive to brownish olive-green with yellow edges on the wing coverts.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Brown-capped_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Mexico, much of Central America, and in South America from Venezuela to Bolivia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Brown-capped_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The brown-capped vireo is 11.5 to 12.5 cm (4.5 to 4.9 in) long and weighs about 12 to 13.5 g (0.42 to 0.48 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Brown-capped_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo magister": {
+    "scientificName": "Vireo magister",
+    "facts": [
+      {
+        "text": "It is found on Grand Cayman and in Belize, Honduras, and Mexico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yucatan_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo masteri": {
+    "scientificName": "Vireo masteri",
+    "facts": [
+      {
+        "text": "Their wing coverts are dusky gray with wide white tips that show as two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Choc%C3%B3_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Choco vireo is about 12.5 cm (4.9 in) long and weighs about 11 to 11.5 g (0.39 to 0.41 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Choc%C3%B3_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Juveniles have a paler supercilium, more yellow-tinged wing bars, and paler, more creamy, underparts than adults.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Choc%C3%B3_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo modestus": {
+    "scientificName": "Vireo modestus",
+    "facts": [
+      {
+        "text": "Their wing coverts are brownish gray with wide yellowish white tips that form two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jamaican_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Jamaican vireo is found across the island country of Jamaica.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jamaican_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Jamaican vireo is about 12.5 cm (4.9 in) long and weighs about 9 to 10 g (0.32 to 0.35 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jamaican_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo nanus": {
+    "scientificName": "Vireo nanus",
+    "facts": [
+      {
+        "text": "It is endemic to the Caribbean island of Hispaniola that is shared by Haiti and the Dominican Republic.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Flat-billed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wing coverts are blackish gray with off-white tips that form two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Flat-billed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The flat-billed vireo is 12 to 13 cm (4.7 to 5.1 in) long and weighs about 10 to 11 g (0.35 to 0.39 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Flat-billed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo nelsoni": {
+    "scientificName": "Vireo nelsoni",
+    "facts": [
+      {
+        "text": "Their wing coverts are dusky with grayish white tips that form two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dwarf_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The dwarf vireo is 10 to 11 cm (3.9 to 4.3 in) long; two individuals weighed 9.2 and 9.4 g (0.32 and 0.33 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dwarf_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their tail is dusky with pale yellowish olive green edges on the feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dwarf_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo olivaceus": {
+    "scientificName": "Vireo olivaceus",
+    "facts": [
+      {
+        "text": "The red-eyed vireo (Vireo olivaceus) is a small American songbird.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-eyed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Vireo is a Latin word referring to a green migratory bird, perhaps the female golden oriole, possibly the European greenfinch.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-eyed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo osburni": {
+    "scientificName": "Vireo osburni",
+    "facts": [
+      {
+        "text": "Juveniles have yellow only on their lowermost underparts.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Mountain_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Blue Mountain vireo is 12.5 to 15 cm (4.9 to 5.9 in) long and weighs about 20 to 22 g (0.71 to 0.78 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue_Mountain_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo pallens": {
+    "scientificName": "Vireo pallens",
+    "facts": [
+      {
+        "text": "Their wing coverts are dark gray with yellowish white tips that form two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mangrove_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Mexico and every Central American country except Panama.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mangrove_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The mangrove vireo is 11 to 12 cm (4.3 to 4.7 in) long and weighs about 9 to 13 g (0.32 to 0.46 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mangrove_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo approximans": {
+    "scientificName": "Vireo pallens",
+    "facts": [
+      {
+        "text": "Their wing coverts are dark gray with yellowish white tips that form two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mangrove_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Mexico and every Central American country except Panama.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mangrove_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The mangrove vireo is 11 to 12 cm (4.3 to 4.7 in) long and weighs about 9 to 13 g (0.32 to 0.46 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mangrove_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo philadelphicus": {
+    "scientificName": "Vireo philadelphicus",
+    "facts": [
+      {
+        "text": "\"Vireo\" is a Latin word referring to a green migratory bird, perhaps the female golden oriole, possibly the European greenfinch.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Philadelphia_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo plumbeus": {
+    "scientificName": "Vireo plumbeus",
+    "facts": [
+      {
+        "text": "Their wing coverts are blackish gray with whitish tips that show as two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plumbeous_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The plumbeous vireo is 12.4 to 13.8 cm (4.9 to 5.4 in) long and weighs about 12 to 20 g (0.42 to 0.71 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plumbeous_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo sclateri": {
+    "scientificName": "Vireo sclateri",
+    "facts": [
+      {
+        "text": "It is found in Brazil, Guyana, Suriname, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tepui_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The tepui vireo is 12 cm (4.7 in) long and weighs 10 to 12.5 g (0.35 to 0.44 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tepui_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wings are gray with thin paler gray edges on the outer webs of the primaries and secondaries.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tepui_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo solitarius": {
+    "scientificName": "Vireo solitarius",
+    "facts": [
+      {
+        "text": "The blue-headed vireo (Vireo solitarius) is a migrating song bird found in North and Central America.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-headed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "As the name suggests, the blue-headed vireo is characterized by its blue-grey head and bold yellow wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-headed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Both sexes are very similar in plumage and size.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-headed_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo swainsoni": {
+    "scientificName": "Vireo swainsoni",
+    "facts": [
+      {
+        "text": "They also eat berries, especially before migration and in winter quarters, where they are, like other vireos, apparently quite fond of gumbo-limbo seeds, though they will not venture into human-modified habitat to get them.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Warbling_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The western warbling vireo, V. swainsoni, includes V. g. swainsoni, which breeds from southeastern Alaska and southwestern Northwest Territories to the Sierra San Pedro Mártir, Baja California, and V. g. brewsteri, which breeds from southern Idaho, Wyoming, and Montana to south-central Oaxaca.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Warbling_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its breeding habitat is open deciduous and mixed woods from Alaska to Mexico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Warbling_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireo vicinior": {
+    "scientificName": "Vireo vicinior",
+    "facts": [
+      {
+        "text": "Their wings are mostly dark gray to blackish with white tips on the greater coverts that form a wing bar.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gray_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its principal breeding range is in the southwestern United States in an area roughly bordered by far southeastern California, northeastern Utah and northwestern Colorado, central New Mexico, and southwestern New Mexico and southeastern Arizona.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gray_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It also breeds in a few small areas in south-central California, southeastern Colorado, southeastern New Mexico, southwestern Texas, and northern Baja California.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gray_vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireolanius eximius": {
+    "scientificName": "Vireolanius eximius",
+    "facts": [
+      {
+        "text": "It is found in Colombia, Panama, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-browed_shrike-vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The sexes have the same plumage though that of females is duller than males'.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-browed_shrike-vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They have a bright lemon-yellow supercilium from the bill well past the eye and a patch of the same color under the eye.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-browed_shrike-vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireolanius leucotis": {
+    "scientificName": "Vireolanius leucotis",
+    "facts": [
+      {
+        "text": "It is found in every mainland South American country except Argentina, Chile, Paraguay, and Uruguay.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slaty-capped_shrike-vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their flight feathers are mostly dull blackish gray with olive-green outer webs that show as a bright patch on the closed wing.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slaty-capped_shrike-vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vireolanius melitophrys": {
+    "scientificName": "Vireolanius melitophrys",
+    "facts": []
+  },
+  "vireolanius pulchellus": {
+    "scientificName": "Vireolanius pulchellus",
+    "facts": [
+      {
+        "text": "V. p. verticalis has a mostly green head with blue only on the forehead and hindneck.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Green_shrike-vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Mexico and every Central American country.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Green_shrike-vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The green shrike-vireo is 12 to 15 cm (4.7 to 5.9 in) long and weighs 22 to 30 g (0.78 to 1.1 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Green_shrike-vireo",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "volatinia jacarina": {
+    "scientificName": "Volatinia jacarina",
+    "facts": [
+      {
+        "text": "It is the only member of the genus Volatinia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-black_grassquit",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a common and widespread bird that breeds from southern Mexico through Central America, and South America as far as northern Chile, Argentina, and Paraguay, and in Trinidad and Tobago.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-black_grassquit",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This species is sexually dimorphic; the male is glossy blue with some white under the wing.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-black_grassquit",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vosea whitemanensis": {
+    "scientificName": "Vosea whitemanensis",
+    "facts": [
+      {
+        "text": "It is the only species placed in the genus Vosea.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gilliard's_honeyeater",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gilliard's_honeyeater",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Following the evaluation of its population size, this was found to be correct, and it is consequently uplisted to near threatened status in 2008.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gilliard's_honeyeater",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vultur gryphus": {
+    "scientificName": "Vultur gryphus",
+    "facts": [
+      {
+        "text": "With a maximum wingspan of 3.3 m (10 ft 10 in) and weight of 15 kg (33 lb), the Andean condor is one of the largest flying birds in the world, and is generally considered to be the largest bird of prey in the world.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Andean_condor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is threatened by habitat loss and by secondary poisoning from lead in carcasses killed by hunters.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Andean_condor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is one of the world's longest-living birds, with a lifespan of over 70 years in some cases.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Andean_condor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vicugna vicugna": {
+    "scientificName": "Lama vicugna",
+    "facts": [
+      {
+        "text": "It is a relative of the llama, the domesticated descendant of the guanaco, the only other still wild South American camelid.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vicu%C3%B1a",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The vicuña produces small amounts of extremely fine wool, which is very expensive because the animal has to be caught from the wild to be fleeced and can only be shorn every three years.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vicu%C3%B1a",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Only about 6,000 animals were left when it was declared endangered in 1974.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vicu%C3%B1a",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vitalius roseus": {
+    "scientificName": "Pterinopelma roseum",
+    "facts": []
+  },
+  "vagitanus terminalis": {
+    "scientificName": "Vagitanus terminalis",
+    "facts": []
+  },
+  "vagitanus virescens": {
+    "scientificName": "Vagitanus virescens",
+    "facts": []
+  },
+  "validiblatta australasiae": {
+    "scientificName": "Validiblatta australasiae",
+    "facts": [
+      {
+        "text": "It is, however, slightly smaller than the American cockroach, and has a yellow margin on the thorax and yellow streaks at its sides near the wing base.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Australian_cockroach",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vandijkophrynus angusticeps": {
+    "scientificName": "Vandijkophrynus angusticeps",
+    "facts": [
+      {
+        "text": "It is endemic to South Africa and found in southwestern and southern part of Western Cape Province to extreme southwestern Eastern Cape Province, from Nieuwoudtville in the west to Humansdorp in the east, along the coastal flats and Cape Fold Mountains from the sea level to 1,500 m (4,900 ft) asl.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sand_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vandijkophrynus gariepensis": {
+    "scientificName": "Vandijkophrynus gariepensis",
+    "facts": [
+      {
+        "text": "It is an abundant species that occurs in many types habitat: fynbos heathland, succulent karoo, thickets, grassland, and Nama Karoo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Karoo_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Breeding takes place in permanent and temporary waterbodies (e.g., streams, waterholes, lakes, rain pools, even hoof prints).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Karoo_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vandijkophrynus inyangae": {
+    "scientificName": "Vandijkophrynus inyangae",
+    "facts": [
+      {
+        "text": "Its habitat is relatively intact, but there is a risk of habitat loss from wood plantations, overgrazing by livestock, and human settlement.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Inyanga_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vandijkophrynus nubicola": {
+    "scientificName": "Vandijkophrynus nubicola",
+    "facts": []
+  },
+  "vanessa atalanta": {
+    "scientificName": "Vanessa atalanta",
+    "facts": [
+      {
+        "text": "Red admirals are territorial; females will only mate with males that hold territory.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vanessa_atalanta",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Typically found in moist woodlands, the red admiral caterpillar's primary host plant is the stinging nettle (Urtica dioica); it can also be found on the false nettle (Boehmeria cylindrica).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vanessa_atalanta",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Vanessa atalanta, the red admiral or, previously, the red admirable, is a well-characterized, medium-sized butterfly with black wings, red bands, and white spots.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vanessa_atalanta",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vanessa cardui": {
+    "scientificName": "Vanessa cardui",
+    "facts": [
+      {
+        "text": "It is commonly called the painted lady, or formerly in North America the cosmopolitan butterfly.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vanessa_cardui",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Forewing brighter reddish-ochreous, the apical area and outer margin much paler, the apex being olivescent ochreous-brown; discal irregular band as above, subapical white streak, row of spots and marginal lunules distinct; base of wing and interspace before end of cell white.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vanessa_cardui",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vansonia rueppellii": {
+    "scientificName": "Vansonia rueppellii",
+    "facts": [
+      {
+        "text": "It is the only member of the genus Vansonia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/R%C3%BCppell's_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in dry and moist savanna, subtropical or tropical dry shrubland, and hot deserts.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/R%C3%BCppell's_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varanus cumingi": {
+    "scientificName": "Varanus cumingi",
+    "facts": [
+      {
+        "text": "It thrives in mangrove, forest and water margins in tropical refuges, where it feeds on birds, fishes, mammals, and carrion.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-headed_water_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varanus dumerilii": {
+    "scientificName": "Varanus dumerilii",
+    "facts": [
+      {
+        "text": "This juvenile coloration disappears after only 4–8 weeks.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dumeril's_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Dumeril's monitor is found in southern Burma and north of the Isthmus of Kra to Kanchanaburi Province in Thailand, as well as in Peninsular Malaysia, Singapore, throughout Borneo, Sumatra, Riau, Bangka–Belitung and other smaller islands of Indonesia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dumeril's_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The preferred natural habitat of V. dumerilii is dense evergreen forests with high humidity and mangrove swamps, at altitudes from sea level to 900 m (3,000 ft).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dumeril's_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varanus gouldii": {
+    "scientificName": "Varanus gouldii",
+    "facts": [
+      {
+        "text": "They are seemingly immune to snake venom and will kill and eat even the most venomous species such as the inland taipan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sand_goanna",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adult monitors will prey on mice, other small mammals, small birds, crustaceans, scorpions, large insects, small lizard species, snakes, amphibians, eggs, and carrion.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sand_goanna",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It inhabits a vast range throughout Australia, reaching an average length of 140 cm (4.6 ft) and weighing as much as 6 kg (13 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sand_goanna",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varanus griseus": {
+    "scientificName": "Varanus griseus",
+    "facts": [
+      {
+        "text": "Desert monitors normally display a variety of body coloration from light brown and yellow to grey.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Desert_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their skin is adapted to the desert environment where they live, and they are excellent swimmers and divers and have been known to enter the water occasionally to hunt for food.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Desert_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The desert monitor is carnivorous, feeding on a wide range of vertebrates and invertebrates.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Desert_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varanus salvator": {
+    "scientificName": "Varanus salvator",
+    "facts": [
+      {
+        "text": "It is widely considered to be the second-largest lizard species, after the Komodo dragon.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Asian_water_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is distributed from eastern and northeastern India and Bangladesh, the Andaman and Nicobar Islands, Sri Lanka, through southern China and Hainan Island in the east to Mainland Southeast Asia and the islands of Sumatra, Borneo, Java, Lombok, the Riau Archipelago, and Sulawesi.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Asian_water_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is an excellent swimmer and hunts fish, frogs, invertebrates, water birds, and other aquatic and amphibious prey.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Asian_water_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varanus varius": {
+    "scientificName": "Varanus varius",
+    "facts": [
+      {
+        "text": "A large lizard, it can reach 2 metres (6.6 ft) in total length and 14 kilograms (31 lb) in weight.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lace_monitor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varecia rubra": {
+    "scientificName": "Varecia rubra",
+    "facts": [
+      {
+        "text": "It is one of the largest primates of Madagascar with a body length of 53 cm, a tail length of 60 cm and a weight of 3.3–3.6 kg.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red_ruffed_lemur",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It occurs only in the rainforests of Masoala, in the northeast of the island.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red_ruffed_lemur",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its soft, thick fur is red and black in color and sports a buff or cream colored spot at the nape, but a few are known to have a white or pink patch on the back of the limbs or digits and a ring on the base of the tail in a similar color.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red_ruffed_lemur",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varecia variegata": {
+    "scientificName": "Varecia variegata",
+    "facts": [
+      {
+        "text": "It is unusual in that it exhibits several reproductive traits typically found in small, nocturnal lemurs, such as a short gestation period, large litters and rapid maturation.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-and-white_ruffed_lemur",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Together with the red ruffed lemur, they are the largest extant members of the family Lemuridae, ranging in length from 100 to 120 cm (39 to 47 in) and weighing between 3.1 and 4.1 kg (6.8 and 9.0 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-and-white_ruffed_lemur",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They are arboreal, spending most of their time in the high canopy of the seasonal rainforests on the eastern side of the island.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-and-white_ruffed_lemur",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "varitrella glabra": {
+    "scientificName": "Varitrella glabra",
+    "facts": []
+  },
+  "velarifictorus acutilobus": {
+    "scientificName": "Velarifictorus acutilobus",
+    "facts": []
+  },
+  "velarifictorus arisanicus": {
+    "scientificName": "Velarifictorus arisanicus",
+    "facts": []
+  },
+  "velarifictorus aspersus": {
+    "scientificName": "Velarifictorus aspersus",
+    "facts": []
+  },
+  "velarifictorus beybienkoi": {
+    "scientificName": "Velarifictorus beybienkoi",
+    "facts": []
+  },
+  "velarifictorus brevifrons": {
+    "scientificName": "Velarifictorus brevifrons",
+    "facts": []
+  },
+  "velarifictorus flavifrons": {
+    "scientificName": "Velarifictorus flavifrons",
+    "facts": []
+  },
+  "velarifictorus grylloides": {
+    "scientificName": "Velarifictorus grylloides",
+    "facts": []
+  },
+  "velarifictorus horridus": {
+    "scientificName": "Velarifictorus horridus",
+    "facts": []
+  },
+  "velarifictorus micado": {
+    "scientificName": "Velarifictorus micado",
+    "facts": [
+      {
+        "text": "It is found in southern Asia, along with an introduced population in the United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Velarifictorus_micado",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It was first reported in the US in 1959, likely as overwintering eggs in the soil of imported plants, and has since spread all throughout the eastern half of the country.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Velarifictorus_micado",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "velarifictorus ornatus": {
+    "scientificName": "Velarifictorus ornatus",
+    "facts": []
+  },
+  "velarifictorus sulcifrons": {
+    "scientificName": "Velarifictorus sulcifrons",
+    "facts": []
+  },
+  "velarifictorus tenepalpus": {
+    "scientificName": "Velarifictorus tenepalpus",
+    "facts": []
+  },
+  "vellea cruenta": {
+    "scientificName": "Vellea cruenta",
+    "facts": []
+  },
+  "venustria superba": {
+    "scientificName": "Venustria superba",
+    "facts": []
+  },
+  "vescelia pieli": {
+    "scientificName": "Vescelia pieli",
+    "facts": []
+  },
+  "vespa bicolor": {
+    "scientificName": "Vespa bicolor",
+    "facts": [
+      {
+        "text": "Dendrobium christyanum), found only on the Chinese island of Hainan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespa_bicolor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The orchid produces a chemical that mimics a honey bee pheromone and attracts this predatory wasp.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespa_bicolor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in a wide range of environments and can be found near human dwellings.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespa_bicolor",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespa crabro": {
+    "scientificName": "Vespa crabro",
+    "facts": [
+      {
+        "text": "The European hornet (Vespa crabro) is the largest eusocial wasp native to Europe.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/European_hornet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Unlike most other vespines, reproductive suppression involves worker policing instead of queen pheromone control, as was previously thought.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/European_hornet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is also the only true hornet (genus Vespa) found in North America, having been introduced to the United States and Canada from Europe as early as 1840.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/European_hornet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespa velutina": {
+    "scientificName": "Vespa velutina",
+    "facts": []
+  },
+  "vespadelus darlingtoni": {
+    "scientificName": "Vespadelus darlingtoni",
+    "facts": [
+      {
+        "text": "The large forest bat (Vespadelus darlingtoni) is a common vesper bat found in southeast Australia, Tasmania, and Lord Howe Island.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Large_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The fur over the back and front is a dark shade of brown or brownish red, nearly uniform in colour overall, the population in Tasmania may be very dark to black.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Large_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The range of length in the forearm is 32 to 39 millimetres, and they weigh 4 to 10 grams.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Large_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespadelus finlaysoni": {
+    "scientificName": "Vespadelus finlaysoni",
+    "facts": [
+      {
+        "text": "Finlayson's cave bat (Vespadelus finlaysoni) is a species of vesper bat found only in Australia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Finlayson's_cave_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The bare parts of the face and the wing membranes are dark in colour.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Finlayson's_cave_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "A small microbat, weighing 3 to 7 grams with a forearm length of 30 to 37 millimetres.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Finlayson's_cave_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespadelus pumilus": {
+    "scientificName": "Vespadelus pumilus",
+    "facts": [
+      {
+        "text": "It is found only in Australia, where it has been recorded from Queensland to New South Wales.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespadelus regulus": {
+    "scientificName": "Vespadelus regulus",
+    "facts": [
+      {
+        "text": "The echolocation calls are emitted at a frequency of 38 to 46 kHz, and visual output of signals received by bat detectors are classified as \"curved calls, tail absent or up-sweeping\".",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Southern_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Vespadelus regulus is an aerial predator of insects that hunts at night using echolocation.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Southern_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The skull, at its longest measurement, is 12 to 13 mm (0.47 to 0.51 in) They weigh from 3.6 to 7.0 g (0.13 to 0.25 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Southern_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespadelus troughtoni": {
+    "scientificName": "Vespadelus troughtoni",
+    "facts": [
+      {
+        "text": "It is found only in Australia, where it lives in caves along the east coast and in adjacent inland ranges.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_cave_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespadelus vulturnus": {
+    "scientificName": "Vespadelus vulturnus",
+    "facts": [
+      {
+        "text": "It is found only in south-eastern Australia, including Tasmania.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is sometimes referred to as Australia's smallest mammal, although the Northern or Koopmans Pipistrelle, Pipistrellus westralis, is possibly smaller, weighing on average around 3 g (0.11 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a tiny bat often weighing less than 4 g (0.14 oz) (males in some areas weigh as little as 2.5 g (0.088 oz)).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_forest_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespertilio murinus": {
+    "scientificName": "Vespertilio murinus",
+    "facts": [
+      {
+        "text": "In Western Europe, male groups consist of about 250 animals and are found only during the spring and early summer.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Parti-coloured_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Female bats live in small groups, of about 50 animals, sometimes up to several hundred adult females.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Parti-coloured_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They hibernate alone, and can bear temperatures down to −5 °C (23 °F).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Parti-coloured_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespula alascensis": {
+    "scientificName": "Vespula alascensis",
+    "facts": []
+  },
+  "vespula atropilosa": {
+    "scientificName": "Vespula atropilosa",
+    "facts": [
+      {
+        "text": "Males have either xanthic (yellow) or melanic (black) abdominal coloring.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_atropilosa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The prairie yellowjacket can be found in the Western and Midwestern United States as well as parts of southern Canada.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_atropilosa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It builds its nests underground and prefers large open areas such as pastures and golf courses.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_atropilosa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespula flavopilosa": {
+    "scientificName": "Vespula flavopilosa",
+    "facts": []
+  },
+  "vespula germanica": {
+    "scientificName": "Vespula germanica",
+    "facts": [
+      {
+        "text": "It is very similar to the common wasp (V. vulgaris), but unlike the common wasp, has three tiny black dots on the clypeus.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_germanica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "To further complicate the issue this only applies to workers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_germanica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The German wasp is about 13 mm (0.5 in) long, has a mass of 74.1 ± 9.6 mg, and has typical wasp colours of black and yellow.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_germanica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespula maculifrons": {
+    "scientificName": "Vespula maculifrons",
+    "facts": [
+      {
+        "text": "This yellow jacket is a social insect, living in colonies of hundreds to thousands of individuals.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_yellowjacket",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Although most of their nests are subterranean, they are often considered a pest due to their nesting in recreational areas and buildings.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_yellowjacket",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The eastern yellowjacket or eastern yellow jacket (Vespula maculifrons) is a wasp found in eastern North America.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_yellowjacket",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespula squamosa": {
+    "scientificName": "Vespula squamosa",
+    "facts": [
+      {
+        "text": "V. squamosa, a social insect, has developed a parasitic relationship with the species V. vidua and V. maculifrons.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_squamosa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Due to their painful, venomous stings, the species is considered a pest.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_squamosa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "While the males and workers resemble other yellowjackets, the queen has a unique appearance.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_squamosa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vespula vulgaris": {
+    "scientificName": "Vespula vulgaris",
+    "facts": [
+      {
+        "text": "Vespula vulgaris, known as the common wasp, is a species found in regions that include the United Kingdom, Ireland, Germany, India, China, New Zealand and Australia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_vulgaris",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "In 2010, the ostensible Vespula vulgaris wasps in North America were found to be a different species, Vespula alascensis.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vespula_vulgaris",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vestria viridis": {
+    "scientificName": "Vestria viridis",
+    "facts": []
+  },
+  "vichetia oblongicollis": {
+    "scientificName": "Vichetia oblongicollis",
+    "facts": []
+  },
+  "vietacheta picea": {
+    "scientificName": "Vietacheta picea",
+    "facts": []
+  },
+  "vietanna orientalis": {
+    "scientificName": "Vietanna orientalis",
+    "facts": []
+  },
+  "vietanna rubida": {
+    "scientificName": "Vietanna rubida",
+    "facts": []
+  },
+  "vipera aspis": {
+    "scientificName": "Vipera aspis",
+    "facts": [
+      {
+        "text": "Bites from this species can be more severe than from the European adder, V. berus; not only can they be very painful, but approximately 4% of all untreated bites are fatal.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vipera_aspis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Vipera aspis is a viper species found in southwestern Europe.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vipera_aspis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vipera berus": {
+    "scientificName": "Vipera berus",
+    "facts": [
+      {
+        "text": "It is not regarded as especially dangerous; the snake is not aggressive and usually bites only when really provoked, stepped on, or picked up.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Adder",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The common adder is found in different terrains, habitat complexity being essential for different aspects of its behaviour.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Adder",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The species is extremely widespread and can be found throughout much of Europe, and as far as East Asia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Adder",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vitreorana antisthenesi": {
+    "scientificName": "Vitreorana antisthenesi",
+    "facts": [
+      {
+        "text": "It is endemic to northern Venezuela and is known from the Venezuelan Coastal Range.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vitreorana_antisthenesi",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The eggs are laid on leaves overhanging streams.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vitreorana_antisthenesi",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is main threat is probably habitat loss caused by smallholder farming, logging, burning, and human settlements.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vitreorana_antisthenesi",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vitreorana eurygnatha": {
+    "scientificName": "Vitreorana eurygnatha",
+    "facts": []
+  },
+  "vitreorana parvula": {
+    "scientificName": "Vitreorana parvula",
+    "facts": [
+      {
+        "text": "Its natural habitats are subtropical or tropical moist lowland forests, rivers, and intermittent freshwater marshes, but it is threatened by habitat loss.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vitreorana_parvula",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vitreorana uranoscopa": {
+    "scientificName": "Vitreorana parvula",
+    "facts": [
+      {
+        "text": "Its natural habitats are subtropical or tropical moist lowland forests, rivers, and intermittent freshwater marshes, but it is threatened by habitat loss.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vitreorana_parvula",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vitreorana ritae": {
+    "scientificName": "Vitreorana ritae",
+    "facts": [
+      {
+        "text": "It is found in Amazonian Brazil, Colombia, Ecuador, and Peru, and in southern Guyana, eastern Suriname, and French Guiana.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vitreorana_ritae",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their color looks pale green above, but in fact this is much due to their green skeleton being visible through the weakly pigmented skin.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vitreorana_ritae",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vittagaeana paviei": {
+    "scientificName": "Vittagaeana paviei",
+    "facts": [
+      {
+        "text": "Luang Prabang is now in Laos but Theng probably refers to Điện Biên Phủ, a city in the Northwest region of Vietnam near the border with Laos which was formerly called Thaeng or Muong Thanh (Mường Thanh).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Vittagaeana_paviei",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "volucella zonaria": {
+    "scientificName": "Volucella zonaria",
+    "facts": [
+      {
+        "text": "In Great Britain, it was only known from two specimens prior to 1940, so was regarded as rare.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volucella_zonaria",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Elsewhere in England, only a few scattered records exist.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volucella_zonaria",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This species mimics the European hornet (Vespa crabro), by its size, by its appearance and its buzzing flight.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volucella_zonaria",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vombatus ursinus": {
+    "scientificName": "Vombatus ursinus",
+    "facts": [
+      {
+        "text": "The mainland subspecies is the largest of the three, with its largest specimens measuring up to 1.2 m (3 ft 11 in) and 35 kg (77 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Common_wombat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It has three subspecies: Vombatus ursinus hirsutus, found on the Australian mainland; Vombatus ursinus tasmaniensis (Tasmanian wombat), found in Tasmania; and Vombatus ursinus ursinus (Bass Strait wombat), found on Flinders Island and Maria Island in the Bass Strait.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Common_wombat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The common wombat is herbivorous, mainly nocturnal, and lives in burrows.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Common_wombat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vulpes chama": {
+    "scientificName": "Vulpes chama",
+    "facts": [
+      {
+        "text": "It is the only \"true fox\" occurring in sub-Saharan Africa, and it retains primitive characteristics of Vulpes because it diverged early in the evolutionary history of the group.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cape_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vulpes lagopus": {
+    "scientificName": "Vulpes lagopus",
+    "facts": [
+      {
+        "text": "It is well adapted to living in cold environments, and is known for its thick, warm fur that can be used as camouflage against snow in the winter.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Arctic_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "In the wild, most individuals do not live past their first year but some exceptional ones survive up to 11 years.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Arctic_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It also eats carrion, berries, seaweed, and insects and other small invertebrates.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Arctic_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vulpes macrotis": {
+    "scientificName": "Vulpes macrotis",
+    "facts": [
+      {
+        "text": "These foxes are the smallest of the four species of Vulpes occurring in North America and are among the smallest of the vulpines worldwide.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kit_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It has also been called a North American counterpart of the fennec fox due to its large ears.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kit_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vulpes rueppellii": {
+    "scientificName": "Vulpes rueppellii",
+    "facts": [
+      {
+        "text": "Rüppell's fox (Vulpes rueppellii), also called Rüppell's sand fox, is a fox species living in desert and semi-desert regions of North Africa, the Middle East, and southwestern Asia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/R%C3%BCppell's_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "vulpes vulpes": {
+    "scientificName": "Vulpes vulpes",
+    "facts": [
+      {
+        "text": "The red fox (Vulpes vulpes) is the largest of the true foxes and one of the most widely distributed members of the order Carnivora.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Although the red fox tends to kill smaller predators, including other fox species, it is vulnerable to attack from larger predators, such as wolves, coyotes, golden jackals, large predatory birds such as golden eagles and Eurasian eagle-owls, and medium- and large-sized felids.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Despite its name, the species often produces individuals with other colourings, including leucistic and melanistic individuals.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red_fox",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  }
+}

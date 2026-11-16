@@ -91,6 +91,12 @@ Live Cameras offers a lightweight preview with detection boxes and an optional
 **Source quality** mode for the original go2rtc video without a BirdNET-imposed
 resolution or frame-rate cap. Unsupported source playback falls back to preview.
 
+![Live Cameras showing the feeder video alongside compact recent audio detections](doc/images/ui6.png)
+
+Recent audio detections stay beside the live video, with smaller species names
+and no audio-source, temperature, or moon-phase badges. The main dashboard keeps
+its full detection-card details.
+
 For automatic visual species identification, the
 [YA-WAMF Windows setup](deployment/yawamf/README.md) adds MQTT and a dedicated
 image classifier while retaining BirdNET-Go+ as the dashboard and audio analyzer.

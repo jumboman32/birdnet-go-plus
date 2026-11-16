@@ -1,0 +1,140 @@
+{
+  "scope": "photo and inference smoke test; no real feeder visits",
+  "results": [
+    {
+      "model": "previous-ssd-cpu",
+      "iterations": 70,
+      "meanMs": 22.519016785372514,
+      "medianMs": 21.56211550027365,
+      "p95Ms": 27.827015449292954,
+      "processCPUPercent": 195.87612108157492,
+      "birdPhotos": [
+        {
+          "photo": "Baeolophus_bicolor.jpg",
+          "birdDetected": true,
+          "birdScore": 0.8046875
+        },
+        {
+          "photo": "Cardinalis_cardinalis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.8203125
+        },
+        {
+          "photo": "Cyanocitta_cristata.jpg",
+          "birdDetected": true,
+          "birdScore": 0.8203125
+        },
+        {
+          "photo": "Melanerpes_carolinus.jpg",
+          "birdDetected": true,
+          "birdScore": 0.7265625
+        },
+        {
+          "photo": "Poecile_carolinensis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.8046875
+        },
+        {
+          "photo": "Sitta_carolinensis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.82421875
+        },
+        {
+          "photo": "Spinus_tristis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.8046875
+        }
+      ]
+    },
+    {
+      "model": "yolov9-s-openvino-cpu",
+      "iterations": 70,
+      "meanMs": 22.05874895724784,
+      "medianMs": 18.909169502876466,
+      "p95Ms": 35.966367248693125,
+      "processCPUPercent": 496.7160834623294,
+      "birdPhotos": [
+        {
+          "photo": "Baeolophus_bicolor.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9553462862968445
+        },
+        {
+          "photo": "Cardinalis_cardinalis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9521278738975525
+        },
+        {
+          "photo": "Cyanocitta_cristata.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9700419306755066
+        },
+        {
+          "photo": "Melanerpes_carolinus.jpg",
+          "birdDetected": true,
+          "birdScore": 0.915980875492096
+        },
+        {
+          "photo": "Poecile_carolinensis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9678159356117249
+        },
+        {
+          "photo": "Sitta_carolinensis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9435439109802246
+        },
+        {
+          "photo": "Spinus_tristis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9676344394683838
+        }
+      ]
+    },
+    {
+      "model": "yolov9-t-openvino-cpu",
+      "iterations": 70,
+      "meanMs": 16.935981428416977,
+      "medianMs": 15.159075999690685,
+      "p95Ms": 31.065575001048273,
+      "processCPUPercent": 396.944632676413,
+      "birdPhotos": [
+        {
+          "photo": "Baeolophus_bicolor.jpg",
+          "birdDetected": true,
+          "birdScore": 0.956643283367157
+        },
+        {
+          "photo": "Cardinalis_cardinalis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9516313076019287
+        },
+        {
+          "photo": "Cyanocitta_cristata.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9635182619094849
+        },
+        {
+          "photo": "Melanerpes_carolinus.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9210349917411804
+        },
+        {
+          "photo": "Poecile_carolinensis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9509052634239197
+        },
+        {
+          "photo": "Sitta_carolinensis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.7378187775611877
+        },
+        {
+          "photo": "Spinus_tristis.jpg",
+          "birdDetected": true,
+          "birdScore": 0.9418089985847473
+        }
+      ]
+    }
+  ]
+}

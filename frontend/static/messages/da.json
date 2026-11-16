@@ -259,7 +259,9 @@
       "patterns": "Mønstre",
       "environment": "Miljø",
       "dataQuality": "Datakvalitet"
-    }
+    },
+    "quickSearch": "Hurtig søgning",
+    "skipToContent": "Spring til hovedindhold"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Udforsk eBird (åbner en ny fane)",
         "compareCalls": "Sammenlign kald",
         "compareCallsAria": "Sammenlign kald fra {name} på Cornell All About Birds (åbner en ny fane)"
+      },
+      "funFact": {
+        "title": "Sjov viden",
+        "another": "En anden oplysning",
+        "unavailable": "Der er endnu ingen oplysning med kilde for denne art.",
+        "loadFailed": "Oplysningerne kunne ikke indlæses. Prøv igen."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "brugt",
       "free": "ledig",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stationens tilstand",
+      "description": "Aktuel status for kameraer, visuel import og lydanalyse.",
+      "camerasOnline": "Kameraer online",
+      "audioInference": "Lydinferens (gennemsnit)",
+      "lastAudio": "Seneste vellykkede lydanalyse",
+      "imported": "Importerede observationer",
+      "pipeline": "Behandlingsstatus",
+      "lastImport": "Seneste vellykkede import",
+      "notConfigured": "Ikke konfigureret",
+      "paused": "Planlagt pause",
+      "importFailures": "Importfejl (session)",
+      "audioDrops": "Tabte lydblokke (session)",
+      "updated": "Kontrolleret kl. {time}",
+      "partialError": "Nogle statuskontroller mislykkedes. Utilgængelige målinger vises som ukendte; opdater for at prøve igen.",
+      "liveNote": "Kun aktuel status. Sessionstællere nulstilles ved genstart. Kameraoppetid, videoinferensens latenstid, YA-WAMF-status og synkroniseringsforsinkelse måles ikke her."
     }
   },
   "terminal": {

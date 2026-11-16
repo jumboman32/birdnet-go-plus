@@ -1,0 +1,522 @@
+{
+  "yuhina bakeri": {
+    "scientificName": "Yuhina bakeri",
+    "facts": [
+      {
+        "text": "It is found from the Himalayas to northern Myanmar.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-naped_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yuhina brunneiceps": {
+    "scientificName": "Yuhina brunneiceps",
+    "facts": [
+      {
+        "text": "The Taiwan yuhina (Yuhina brunneiceps), also known as Formosan yuhina, is a small songbird endemic to the island of Taiwan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Taiwan_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The bird's back, wings and tail are dark ash brown, and its lower breast is lighter in colour.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Taiwan_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This species is found in hill forests at elevations of 1,000–3,200 m (3,300–10,500 ft) above sea level, although it is most common between 1,500–2,500 m (4,900–8,200 ft); it can descend to lower altitudes in winter.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Taiwan_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yuhina flavicollis": {
+    "scientificName": "Yuhina flavicollis",
+    "facts": [
+      {
+        "text": "The whiskered yuhina is sometimes found in mixed hunting parties with other yuhina and fulvetta species, but it has also been reported to not associate with mixed hunting parties in some areas.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Whiskered_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Whiskered_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is one among several other birds hunted by livestock herders in Northeast India.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Whiskered_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yuhina gularis": {
+    "scientificName": "Yuhina gularis",
+    "facts": [
+      {
+        "text": "It is found from the Himalayas to southern China and central Vietnam.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Stripe-throated_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Stripe-throated_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yuhina humilis": {
+    "scientificName": "Yuhina humilis",
+    "facts": [
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Burmese_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yuhina nigrimenta": {
+    "scientificName": "Yuhina nigrimenta",
+    "facts": [
+      {
+        "text": "It is found in the Indian subcontinent from the Himalayas eastwards to contiguous hilly regions of Southeast Asia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-chinned_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yuhina occipitalis": {
+    "scientificName": "Yuhina occipitalis",
+    "facts": [
+      {
+        "text": "It is found along the northern parts of the Indian subcontinent, primarily in the Eastern Himalayas, and ranges across Bhutan, India, Tibet, Myanmar, and Nepal.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-vented_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-vented_yuhina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yungipicus canicapillus": {
+    "scientificName": "Yungipicus canicapillus",
+    "facts": [
+      {
+        "text": "Barred black and white above, it usually has unbarred central tail feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-capped_pygmy_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yungipicus kizuki": {
+    "scientificName": "Yungipicus kizuki",
+    "facts": [
+      {
+        "text": "It is found in coniferous and deciduous forests in Russia, China, Korea and Japan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Japanese_pygmy_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yungipicus maculatus": {
+    "scientificName": "Yungipicus maculatus",
+    "facts": [
+      {
+        "text": "It is the smallest woodpecker in the country and is common throughout, found even in urban areas in cities.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Philippine_pygmy_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is endemic to the Philippines, found throughout the entire country except the Sulu Archipelago and Palawan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Philippine_pygmy_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yungipicus moluccensis": {
+    "scientificName": "Yungipicus moluccensis",
+    "facts": [
+      {
+        "text": "It is found in Brunei, Indonesia, Malaysia, and Singapore.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sunda_pygmy_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yungipicus nanus": {
+    "scientificName": "Yungipicus nanus",
+    "facts": [
+      {
+        "text": "They are known for being very active and are not often spotted, despite their constant foraging in the tree canopy.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Brown-capped_pygmy_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yungipicus ramsayi": {
+    "scientificName": "Yungipicus ramsayi",
+    "facts": [
+      {
+        "text": "It is endemic to the Philippines found only on the Sulu Archipelago.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sulu_pygmy_woodpecker",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yungipicus temminckii": {
+    "scientificName": "Yungipicus temminckii",
+    "facts": []
+  },
+  "yanga andriana": {
+    "scientificName": "Yanga andriana",
+    "facts": []
+  },
+  "yanga grandidieri": {
+    "scientificName": "Yanga grandidieri",
+    "facts": []
+  },
+  "yanga guttulata": {
+    "scientificName": "Yanga guttulata",
+    "facts": []
+  },
+  "yanga heathi": {
+    "scientificName": "Yanga heathi",
+    "facts": []
+  },
+  "yanga pulverea": {
+    "scientificName": "Yanga pulverea",
+    "facts": []
+  },
+  "yersinella beybienkoi": {
+    "scientificName": "Yersinella beybienkoi",
+    "facts": []
+  },
+  "yersinella raymondii": {
+    "scientificName": "Yersinella raymondii",
+    "facts": [
+      {
+        "text": "In the females the wings are reduced, protruding only just below the pronotum, where as in the male they are larger, but protrude beyond the neck shield at most by half its length.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yersinella_raymondii",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The basic coloration of the body usually varies from gray to chestnut to reddish brown.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yersinella_raymondii",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "On the sides of the body runs a broad, longitudinal, dark gray or dark brown band, while the top of the body is light gray-colored or light brown, with two longitudinal brown lines.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yersinella_raymondii",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yezoterpnosia fuscoapicalis": {
+    "scientificName": "Yezoterpnosia fuscoapicalis",
+    "facts": []
+  },
+  "yezoterpnosia nigricosta": {
+    "scientificName": "Yezoterpnosia nigricosta",
+    "facts": []
+  },
+  "yezoterpnosia sapporensis": {
+    "scientificName": "Yezoterpnosia nigricosta",
+    "facts": []
+  },
+  "yezoterpnosia obscura": {
+    "scientificName": "Yezoterpnosia obscura",
+    "facts": []
+  },
+  "yezoterpnosia vacua": {
+    "scientificName": "Yezoterpnosia vacua",
+    "facts": []
+  },
+  "yoyetta aaede": {
+    "scientificName": "Yoyetta aaede",
+    "facts": [
+      {
+        "text": "The species is only known from Adelaide, and the adjacent Mount Lofty Ranges northwards to Spring Gully, in South Australia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_aaede",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adult males may be heard in November or December, clinging to the trunks and upper branches of eucalypts, emitting repetitive chirping calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_aaede",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yoyetta abdominalis": {
+    "scientificName": "Yoyetta abdominalis",
+    "facts": [
+      {
+        "text": "The species occurs from the Brindabella Range in the Australian Capital Territory southwards and westwards through much of Victoria to south-eastern South Australia, with an isolated population near Orange in central New South Wales.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_abdominalis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adult males may be heard from November to January, clinging to the upper branches of trees, emitting brief calls terminating in a sharp “tick”.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_abdominalis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yoyetta australicta": {
+    "scientificName": "Yoyetta australicta",
+    "facts": []
+  },
+  "yoyetta bushi": {
+    "scientificName": "Yoyetta bushi",
+    "facts": []
+  },
+  "yoyetta celis": {
+    "scientificName": "Yoyetta celis",
+    "facts": []
+  },
+  "yoyetta corindi": {
+    "scientificName": "Yoyetta corindi",
+    "facts": []
+  },
+  "yoyetta cumberlandi": {
+    "scientificName": "Yoyetta cumberlandi",
+    "facts": []
+  },
+  "yoyetta darug": {
+    "scientificName": "Yoyetta darug",
+    "facts": []
+  },
+  "yoyetta delicata": {
+    "scientificName": "Yoyetta delicata",
+    "facts": []
+  },
+  "yoyetta denisoni": {
+    "scientificName": "Yoyetta denisoni",
+    "facts": []
+  },
+  "yoyetta electrica": {
+    "scientificName": "Yoyetta electrica",
+    "facts": [
+      {
+        "text": "Adult males may be heard from November to January, clinging to the trunks and upper branches of eucalypts, emitting rapid clicking and rattling calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_electrica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yoyetta enigmatica": {
+    "scientificName": "Yoyetta enigmatica",
+    "facts": []
+  },
+  "yoyetta fluviatilis": {
+    "scientificName": "Yoyetta fluviatilis",
+    "facts": [
+      {
+        "text": "The species occurs along the river systems of inland southern Queensland, New South Wales, northern Victoria and eastern South Australia, as well as around Alice Springs in the Northern Territory.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_fluviatilis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adult males may be heard from September to February, clinging to the main trunks and branches of eucalypts, emitting monotonously repetitive, high-pitched buzzing calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_fluviatilis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yoyetta fumea": {
+    "scientificName": "Yoyetta fumea",
+    "facts": []
+  },
+  "yoyetta grandis": {
+    "scientificName": "Yoyetta grandis",
+    "facts": []
+  },
+  "yoyetta humphreyae": {
+    "scientificName": "Yoyetta humphreyae",
+    "facts": []
+  },
+  "yoyetta hunterorum": {
+    "scientificName": "Yoyetta hunterorum",
+    "facts": []
+  },
+  "yoyetta ignita": {
+    "scientificName": "Yoyetta ignita",
+    "facts": []
+  },
+  "yoyetta kershawi": {
+    "scientificName": "Yoyetta kershawi",
+    "facts": []
+  },
+  "yoyetta loftyensis": {
+    "scientificName": "Yoyetta loftyensis",
+    "facts": []
+  },
+  "yoyetta nathani": {
+    "scientificName": "Yoyetta nathani",
+    "facts": []
+  },
+  "yoyetta ngarabal": {
+    "scientificName": "Yoyetta ngarabal",
+    "facts": []
+  },
+  "yoyetta nigrimontana": {
+    "scientificName": "Yoyetta nigrimontana",
+    "facts": []
+  },
+  "yoyetta psammitica": {
+    "scientificName": "Yoyetta psammitica",
+    "facts": []
+  },
+  "yoyetta regalis": {
+    "scientificName": "Yoyetta regalis",
+    "facts": []
+  },
+  "yoyetta repetens": {
+    "scientificName": "Yoyetta repetens",
+    "facts": []
+  },
+  "yoyetta robertsonae": {
+    "scientificName": "Yoyetta robertsonae",
+    "facts": []
+  },
+  "yoyetta robusta": {
+    "scientificName": "Yoyetta robusta",
+    "facts": []
+  },
+  "yoyetta serrata": {
+    "scientificName": "Yoyetta serrata",
+    "facts": [
+      {
+        "text": "The species occurs from Canberra and the Brindabella Range in the Australian Capital Territory, southwards through the South Eastern Highlands bioregion to Bemm River, and westwards to Gisborne, Victoria.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_serrata",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The associated habitat is cool temperate eucalypt forest and woodland.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_serrata",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adult males may be heard while clinging to the trunks and upper branches of eucalypts, emitting rapid, high-pitched, ticking and chirping calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_serrata",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yoyetta spectabilis": {
+    "scientificName": "Yoyetta spectabilis",
+    "facts": []
+  },
+  "yoyetta subalpina": {
+    "scientificName": "Yoyetta subalpina",
+    "facts": [
+      {
+        "text": "The species occurs in New South Wales from Kanangra-Boyd National Park southwards along the tablelands, through higher elevations in the Australian Capital Territory, to eastern Victoria.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_subalpina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The associated habitat is subalpine eucalypt forest and woodland.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_subalpina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adult males may be heard from December to January, clinging to the trunks and branches of tall eucalypts, emitting distinctive “nee-dip, nee-dip” calls interspersed with quiet ticking.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_subalpina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yoyetta timothyi": {
+    "scientificName": "Yoyetta timothyi",
+    "facts": []
+  },
+  "yoyetta verrens": {
+    "scientificName": "Yoyetta verrens",
+    "facts": [
+      {
+        "text": "Adult males may be heard from December to January, clinging to the upper branches of tall eucalypts, including stringybarks, and emitting high-frequency, upwardly inflected \"sssseeep, sssseeep, sssseeep\" calls when in flight.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yoyetta_verrens",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "yungasacris peruviana": {
+    "scientificName": "Yungasacris peruviana",
+    "facts": []
+  }
+}

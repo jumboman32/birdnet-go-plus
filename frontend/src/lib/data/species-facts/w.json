@@ -1,0 +1,85 @@
+{
+  "wetmorethraupis sterrhopteron": {
+    "scientificName": "Wetmorethraupis sterrhopteron",
+    "facts": [
+      {
+        "text": "The orange-throated tanager is the only member of the genus Wetmorethraupis, named after the ornithologist Alexander Wetmore.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orange-throated_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "willisornis poecilinotus": {
+    "scientificName": "Willisornis poecilinotus",
+    "facts": [
+      {
+        "text": "Their wings and tail are black with white edges and tips on many feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Common_scale-backed_antbird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Bolivia, Brazil, Colombia, Ecuador, French Guiana, Guyana, Peru, Suriname, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Common_scale-backed_antbird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The common scale-backed antbird is 12 to 13 cm (4.7 to 5.1 in) long and weighs 15 to 22 g (0.53 to 0.78 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Common_scale-backed_antbird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "willisornis vidua": {
+    "scientificName": "Willisornis vidua",
+    "facts": [
+      {
+        "text": "Their wings and tail are black with white edges and tips on many feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Xingu_scale-backed_antbird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Xingu scale-backed antbird is 12 to 13 cm (4.7 to 5.1 in) long and weighs 14 to 19.5 g (0.49 to 0.69 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Xingu_scale-backed_antbird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "wijayarana masonii": {
+    "scientificName": "Wijayarana masonii",
+    "facts": [
+      {
+        "text": "It is found in Mount Halimun Salak National Park, Ujung Kulon National Park, and Gunung Gede Pangrango National Park in West Java, as well as in Dieng Nature Reserve in Central Java.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Javan_torrent_frog",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a common species within this specific habitat, which is being threatened by sedimentation of streams as well as agro-chemical pollution.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Javan_torrent_frog",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The second harmonic of the calls is ultrasonic.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Javan_torrent_frog",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  }
+}

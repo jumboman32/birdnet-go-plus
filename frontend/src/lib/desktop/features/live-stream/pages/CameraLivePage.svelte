@@ -1,5 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import DetectionCardGrid from '$lib/desktop/features/dashboard/components/DetectionCardGrid.svelte';
+  import type { Detection } from '$lib/types/detection.types';
   import { Camera, Pause, Play, RefreshCw, Settings, VideoOff } from '@lucide/svelte';
   import Card from '$lib/desktop/components/ui/Card.svelte';
   import CameraObservationResults, {
@@ -21,6 +23,12 @@
     enabled: boolean;
     cameras: CameraInfo[];
   }
+  const RECENT_DETECTION_LIMIT = 6;
+  const RECENT_DETECTIONS_API = `/api/v2/detections/recent?limit=${RECENT_DETECTION_LIMIT}&includeWeather=true`;
+  let detections = $state<Detection[]>([]);
+  let detectionsLoading = $state(true);
+  let detectionsError = $state('');
+  let detectionsFrozen = $state(false);
   const OBSERVATIONS_API = '/api/v2/visual-detections?limit=20';
   let observations = $state<VisualObservation[]>([]);
   let observationsLoading = $state(true);
@@ -87,9 +95,10 @@
       request = new AbortController();
       refreshing = true;
       try {
-        const [cameras, visuals] = await Promise.allSettled([
+        const [cameras, visuals, recent] = await Promise.allSettled([
           api.get<CameraResponse>(CAMERAS_API, { signal: request.signal }),
           api.get<{ data: VisualObservation[] }>(OBSERVATIONS_API, { signal: request.signal }),
+          api.get<Detection[]>(RECENT_DETECTIONS_API, { signal: request.signal }),
         ]);
         if (disposed || current !== generation) return;
         if (cameras.status === 'fulfilled') {
@@ -100,9 +109,16 @@
         } else {
           error = t('cameraLive.connectionError');
         }
+        detectionsLoading = false;
+        if (recent.status === 'fulfilled') {
+          if (!detectionsFrozen) detections = Array.isArray(recent.value) ? recent.value : [];
+          detectionsError = '';
+        } else {
+          detectionsError = t('dashboard.errors.recentDetectionsLoad');
+        }
         observationsLoading = false;
         if (visuals.status === 'fulfilled') {
-          observations = visuals.value.data;
+          if (!detectionsFrozen) observations = visuals.value.data;
           observationsError = '';
         } else {
           observationsError = t('cameraLive.observationsError');
@@ -197,147 +213,174 @@
       >
     </div>
   </div>
-  {#if error}<ErrorAlert message={error} />{/if}
-  {#if !data && !error}
-    <p role="status">{t('common.loading')}</p>
-  {:else if data && !data.enabled}
-    <Card
-      ><p>{t('cameraLive.disabled')}</p>
-      <a class="underline" href={settingsURL}>{t('cameraLive.settings')}</a></Card
-    >
-  {:else if data && data.cameras.length === 0}
-    <Card
-      ><p>{t('cameraLive.empty')}</p>
-      <a class="underline" href={settingsURL}>{t('cameraLive.settings')}</a></Card
-    >
-  {:else if data}
-    <Card padding={false}>
-      <div
-        class="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--border-200)] p-4"
-      >
-        <div class="w-64 max-w-full">
-          <SelectDropdown
-            label={t('cameraLive.camera')}
-            value={selected}
-            {options}
-            onChange={value => {
-              if (typeof value === 'string') {
-                selected = value;
-                sourceFallback = false;
-              }
-            }}
-          />
-        </div>
-        <div class="w-64 max-w-full">
-          <SelectDropdown
-            label={t('cameraLive.qualityLabel')}
-            value={quality}
-            options={qualityOptions}
-            onChange={value => {
-              if (value === 'preview' || value === 'source') {
-                quality = value;
-                sourceFallback = false;
-                sourceReady = false;
-              }
-            }}
-          />
-        </div>
-        <div class="flex items-center gap-4">
-          <span class="text-sm tabular-nums opacity-70"
-            >{t('cameraLive.detectionFps')}: {Number.isFinite(camera?.fps)
-              ? camera?.fps.toFixed(1)
-              : '—'}</span
-          >
-          <button
-            type="button"
-            class="inline-flex items-center gap-2 rounded-lg border border-[var(--border-200)] px-4 py-2 text-sm hover:bg-[var(--color-base-200)] focus-visible:outline-2 focus-visible:outline-offset-2"
-            onclick={() => {
-              paused = !paused;
-            }}
-          >
-            {#if paused}<Play size={16} />{t('cameraLive.resume')}{:else}<Pause size={16} />{t(
-                'cameraLive.pause'
-              )}{/if}
-          </button>
-        </div>
-      </div>
-      <div class="border-b border-[var(--border-200)] px-4 py-2 text-sm opacity-80">
-        {#if sourceFallback}<p role="status">{t('cameraLive.sourceFallback')}</p>
-        {:else}<p>{sourceMode ? t('cameraLive.sourceHelp') : t('cameraLive.previewHelp')}</p>{/if}
-      </div>
-      <div class="relative aspect-video max-h-[70vh] overflow-hidden bg-black">
-        {#if active && sourceMode}
-          {#key `${selected}:${streamAttempt}`}
-            <SourceCameraVideo
-              camera={selected}
-              source={buildAppUrl(`${CAMERAS_API}/${encodeURIComponent(selected)}/source`)}
-              onReady={() => {
-                sourceReady = true;
-              }}
-              onError={() => {
-                sourceFallback = true;
-                sourceReady = false;
-              }}
-            />
-          {/key}
-        {:else if active && streamSource}
-          {#key selected}
-            <img
-              bind:this={image}
-              src={streamSource}
-              alt={selected}
-              class="h-full w-full object-contain"
-              onload={() => {
-                ready = true;
-              }}
-              onerror={() => {
-                streamError = true;
-                ready = false;
-              }}
-            />
-          {/key}
-        {/if}
-        {#if !camera?.online || paused || !visible || !(sourceMode ? sourceReady : ready) || streamError}
+  <div class="grid min-w-0 items-start gap-5 md:grid-cols-[minmax(0,1fr)_20rem]">
+    <div class="min-w-0 space-y-5">
+      {#if error}<ErrorAlert message={error} />{/if}
+      {#if !data && !error}
+        <p role="status">{t('common.loading')}</p>
+      {:else if data && !data.enabled}
+        <Card
+          ><p>{t('cameraLive.disabled')}</p>
+          <a class="underline" href={settingsURL}>{t('cameraLive.settings')}</a></Card
+        >
+      {:else if data && data.cameras.length === 0}
+        <Card
+          ><p>{t('cameraLive.empty')}</p>
+          <a class="underline" href={settingsURL}>{t('cameraLive.settings')}</a></Card
+        >
+      {:else if data}
+        <Card padding={false}>
           <div
-            class="absolute inset-0 flex items-center justify-center p-6 text-center text-white bg-black/50"
+            class="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--border-200)] p-4"
           >
-            <div role="status">
-              <VideoOff size={36} class="mx-auto mb-4 opacity-60" />
-              {#if error}<p class="text-lg">{t('cameraLive.unavailable')}</p>
-              {:else if !camera?.online}<p class="text-lg">{t('cameraLive.offline')}</p>
-                <p class="mt-2 text-sm">{t('cameraLive.offlineHelp')}</p>
-              {:else if paused || !visible}<p>{t('cameraLive.paused')}</p>
-              {:else if streamError}<p>{t('cameraLive.unavailable')}</p>
-              {:else}<p>{t('cameraLive.connecting')}</p>{/if}
-              {#if streamError || error}
-                <button
-                  type="button"
-                  class="mt-4 inline-flex items-center gap-2 rounded-lg border border-white/40 px-4 py-2 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2"
-                  onclick={retry}
-                  aria-disabled={refreshing}
-                >
-                  <RefreshCw size={16} />{refreshing ? t('common.loading') : t('common.retry')}
-                </button>
-              {/if}
+            <div class="w-64 max-w-full">
+              <SelectDropdown
+                label={t('cameraLive.camera')}
+                value={selected}
+                {options}
+                onChange={value => {
+                  if (typeof value === 'string') {
+                    selected = value;
+                    sourceFallback = false;
+                  }
+                }}
+              />
+            </div>
+            <div class="w-64 max-w-full">
+              <SelectDropdown
+                label={t('cameraLive.qualityLabel')}
+                value={quality}
+                options={qualityOptions}
+                onChange={value => {
+                  if (value === 'preview' || value === 'source') {
+                    quality = value;
+                    sourceFallback = false;
+                    sourceReady = false;
+                  }
+                }}
+              />
+            </div>
+            <div class="flex items-center gap-4">
+              <span class="text-sm tabular-nums opacity-70"
+                >{t('cameraLive.detectionFps')}: {Number.isFinite(camera?.fps)
+                  ? camera?.fps.toFixed(1)
+                  : '—'}</span
+              >
+              <button
+                type="button"
+                class="inline-flex items-center gap-2 rounded-lg border border-[var(--border-200)] px-4 py-2 text-sm hover:bg-[var(--color-base-200)] focus-visible:outline-2 focus-visible:outline-offset-2"
+                onclick={() => {
+                  paused = !paused;
+                }}
+              >
+                {#if paused}<Play size={16} />{t('cameraLive.resume')}{:else}<Pause size={16} />{t(
+                    'cameraLive.pause'
+                  )}{/if}
+              </button>
             </div>
           </div>
-        {/if}
+          <div class="border-b border-[var(--border-200)] px-4 py-2 text-sm opacity-80">
+            {#if sourceFallback}<p role="status">{t('cameraLive.sourceFallback')}</p>
+            {:else}<p>
+                {sourceMode ? t('cameraLive.sourceHelp') : t('cameraLive.previewHelp')}
+              </p>{/if}
+          </div>
+          <div class="relative aspect-video max-h-[84vh] overflow-hidden bg-black">
+            <div class="absolute inset-0 scale-105">
+              {#if active && sourceMode}
+                {#key `${selected}:${streamAttempt}`}
+                  <SourceCameraVideo
+                    camera={selected}
+                    source={buildAppUrl(`${CAMERAS_API}/${encodeURIComponent(selected)}/source`)}
+                    onReady={() => {
+                      sourceReady = true;
+                    }}
+                    onError={() => {
+                      sourceFallback = true;
+                      sourceReady = false;
+                    }}
+                  />
+                {/key}
+              {:else if active && streamSource}
+                {#key selected}
+                  <img
+                    bind:this={image}
+                    src={streamSource}
+                    alt={selected}
+                    class="h-full w-full object-contain"
+                    onload={() => {
+                      ready = true;
+                    }}
+                    onerror={() => {
+                      streamError = true;
+                      ready = false;
+                    }}
+                  />
+                {/key}
+              {/if}
+            </div>
+            {#if !camera?.online || paused || !visible || !(sourceMode ? sourceReady : ready) || streamError}
+              <div
+                class="absolute inset-0 flex items-center justify-center p-6 text-center text-white bg-black/50"
+              >
+                <div role="status">
+                  <VideoOff size={36} class="mx-auto mb-4 opacity-60" />
+                  {#if error}<p class="text-lg">{t('cameraLive.unavailable')}</p>
+                  {:else if !camera?.online}<p class="text-lg">{t('cameraLive.offline')}</p>
+                    <p class="mt-2 text-sm">{t('cameraLive.offlineHelp')}</p>
+                  {:else if paused || !visible}<p>{t('cameraLive.paused')}</p>
+                  {:else if streamError}<p>{t('cameraLive.unavailable')}</p>
+                  {:else}<p>{t('cameraLive.connecting')}</p>{/if}
+                  {#if streamError || error}
+                    <button
+                      type="button"
+                      class="mt-4 inline-flex items-center gap-2 rounded-lg border border-white/40 px-4 py-2 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2"
+                      onclick={retry}
+                      aria-disabled={refreshing}
+                    >
+                      <RefreshCw size={16} />{refreshing ? t('common.loading') : t('common.retry')}
+                    </button>
+                  {/if}
+                </div>
+              </div>
+            {/if}
+          </div>
+          <div class="flex items-center justify-between gap-4 px-4 py-3 text-sm">
+            <span role="status" class="inline-flex items-center gap-2"
+              ><span
+                aria-hidden="true"
+                class="h-2 w-2 rounded-full {live ? 'bg-emerald-500' : 'bg-amber-500'}"
+              ></span>{status}</span
+            >
+            <span class="inline-flex items-center gap-2 opacity-70"
+              ><Camera size={15} />{sourceMode
+                ? t('cameraLive.sourceQuality')
+                : t('cameraLive.previewQuality')} · {t('cameraLive.videoOnly')}</span
+            >
+          </div>
+        </Card>
+      {/if}
+    </div>
+    <aside
+      class="relative min-w-0 md:self-stretch"
+      aria-label={t('dashboard.recentDetections.title')}
+    >
+      <div class="max-h-[84vh] overflow-y-auto rounded-2xl md:absolute md:inset-0 md:max-h-none">
+        <DetectionCardGrid
+          data={detections}
+          cameraData={observations}
+          loading={detectionsLoading}
+          error={detectionsError}
+          compact
+          limit={RECENT_DETECTION_LIMIT}
+          onRefresh={() => refresh()}
+          updatesAreFrozen={detectionsFrozen}
+          onFreezeStart={() => (detectionsFrozen = true)}
+          onFreezeEnd={() => (detectionsFrozen = false)}
+        />
       </div>
-      <div class="flex items-center justify-between gap-4 px-4 py-3 text-sm">
-        <span role="status" class="inline-flex items-center gap-2"
-          ><span
-            aria-hidden="true"
-            class="h-2 w-2 rounded-full {live ? 'bg-emerald-500' : 'bg-amber-500'}"
-          ></span>{status}</span
-        >
-        <span class="inline-flex items-center gap-2 opacity-70"
-          ><Camera size={15} />{sourceMode
-            ? t('cameraLive.sourceQuality')
-            : t('cameraLive.previewQuality')} · {t('cameraLive.videoOnly')}</span
-        >
-      </div>
-    </Card>
-  {/if}
+    </aside>
+  </div>
   <CameraObservationResults
     data={observations}
     loading={observationsLoading}

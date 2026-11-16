@@ -1,0 +1,4318 @@
+{
+  "iole indica": {
+    "scientificName": "Acritillas indica",
+    "facts": [
+      {
+        "text": "It is found in the forests of southern India and Sri Lanka.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-browed_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They are easily located by their loud calls but tend to skulk within foliage below the forest canopy.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-browed_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus cinnamomeus": {
+    "scientificName": "Botaurus cinnamomeus",
+    "facts": [
+      {
+        "text": "The cinnamon bittern (Botaurus cinnamomeus) or chestnut bittern is a small Old World bittern, breeding in tropical and subtropical Asia from India east to China and Indonesia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cinnamon_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is mainly resident, but some northern birds migrate short distances.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cinnamon_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus dubius": {
+    "scientificName": "Botaurus dubius",
+    "facts": [
+      {
+        "text": "Formerly lumped with the little bittern, it is one of the smallest herons in the world.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-backed_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus eurhythmus": {
+    "scientificName": "Botaurus eurhythmus",
+    "facts": [
+      {
+        "text": "It breeds in southeast Siberia, east China, the Korean Peninsula and Japan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Von_Schrenck's_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It winters from the Malay Peninsula to the Greater Sunda Islands, Sulawesi and the Philippines.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Von_Schrenck's_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus exilis": {
+    "scientificName": "Botaurus exilis",
+    "facts": [
+      {
+        "text": "Cory's least bittern was once fairly common, but it is now exceptionally rare, with only five sightings since 1950.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Least_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The least bittern (Botaurus exilis) is a small heron, the smallest member of the family Ardeidae found in the Americas.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Least_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus flavicollis": {
+    "scientificName": "Botaurus flavicollis",
+    "facts": [
+      {
+        "text": "The black bittern (Botaurus flavicollis) is a bittern of Old World origin, breeding in tropical Asia from Pakistan, India, Bangladesh and Sri Lanka east to China, Indonesia, and Australia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is mainly resident, but some northern birds migrate short distances.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus involucris": {
+    "scientificName": "Botaurus involucris",
+    "facts": [
+      {
+        "text": "Commonly found near freshwater swamps, marshes, lake shores and streams, stripe-backed bitterns span over a wide distribution that divides into the northern and southern populations, spanning on both sides of the Andes.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Stripe-backed_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus minutus": {
+    "scientificName": "Botaurus minutus",
+    "facts": [
+      {
+        "text": "It is the smallest of the breeding herons of Europe and is characterised by its tiny size, long and sharp bill and thick neck.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The underparts are pale buff and the wing has a pinkish buff oval shaped panel which contrasts with the otherwise black wings and is formed by the inner wing coverts.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The little bittern has a length of 33–38 centimetres (13–15 in) and a wing span of 52–58 centimetres (20–23 in).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus sinensis": {
+    "scientificName": "Botaurus sinensis",
+    "facts": [
+      {
+        "text": "The yellow bittern (Botaurus sinensis) is a small bittern of Old World origins that breeds in the northern Indian subcontinent, east to the Russian Far East, Japan, and Indonesia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is mainly a resident bird, but some northern birds migrate short distances.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixobrychus sturmii": {
+    "scientificName": "Botaurus sturmii",
+    "facts": [
+      {
+        "text": "Two individual were observed on the island of Fuerteventura in the Canary Islands in the winter of 2017.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dwarf_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a rare vagrant in the Western Palearctic (which consists of Europe, North Africa and the Middle East), with several sightings in the Canary Islands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dwarf_bittern",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ianthocincla bieti": {
+    "scientificName": "Ianthocincla bieti",
+    "facts": []
+  },
+  "ianthocincla cineracea": {
+    "scientificName": "Ianthocincla cineracea",
+    "facts": [
+      {
+        "text": "It is found in China, India, and Myanmar where its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Moustached_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ianthocincla konkakinhensis": {
+    "scientificName": "Ianthocincla konkakinhensis",
+    "facts": [
+      {
+        "text": "Endemic to Kon Tum Province, Vietnam, the only known site for this species is a small area in Kon Ka Kinh National Park (which is also the origin of the species' scientific name).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chestnut-eared_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Vietnam and possibly Laos.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chestnut-eared_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This laughingthrush has boldly and irregularly barred black and white upperparts, a black-streaked grey forehead, chestnut ear-coverts, and a white-tipped tail with a broad black sub-terminal band.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chestnut-eared_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ianthocincla lunulata": {
+    "scientificName": "Ianthocincla lunulata",
+    "facts": [
+      {
+        "text": "It is endemic to central China where its natural habitat is temperate forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Barred_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ianthocincla maxima": {
+    "scientificName": "Ianthocincla maxima",
+    "facts": [
+      {
+        "text": "The female birds often lay between 1 and 3 blue colored eggs which are bred by both parents for a period of 2 weeks.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Giant_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in central China and far northern India and Myanmar.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Giant_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ianthocincla ocellata": {
+    "scientificName": "Ianthocincla ocellata",
+    "facts": [
+      {
+        "text": "It is found in Bhutan, China, India, Myanmar, and Nepal.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ianthocincla rufogularis": {
+    "scientificName": "Ianthocincla rufogularis",
+    "facts": [
+      {
+        "text": "This mid-sized laughingthrush is found along the Himalayas and can be identified by the combination of the black cap and band on the brown tail.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-chinned_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "A distinctive pale loreal patch of buff colour and a broad dark moustachial stripe which borders the rufous chin and ear coverts are identifying features.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-chinned_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "There is however considerable geographic variation in plumage.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-chinned_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ianthocincla sukatschewi": {
+    "scientificName": "Ianthocincla sukatschewi",
+    "facts": [
+      {
+        "text": "It is endemic to northern China where its natural habitat is temperate forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Snowy-cheeked_laughingthrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ibidorhyncha struthersii": {
+    "scientificName": "Ibidorhyncha struthersii",
+    "facts": []
+  },
+  "ibycter americanus": {
+    "scientificName": "Ibycter americanus",
+    "facts": [
+      {
+        "text": "Unique among caracaras, it mainly feeds on the larvae of bees and wasps, but also takes the adult insects and fruits and berries.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-throated_caracara",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found from far southern Mexico through parts of Central and South America south to Peru, Bolivia, and Brazil.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-throated_caracara",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ichthyaetus audouinii": {
+    "scientificName": "Ichthyaetus audouinii",
+    "facts": [
+      {
+        "text": "This species, unlike many large gulls, rarely scavenges, but is a specialist fish eater, and is therefore strictly coastal and pelagic.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audouin's_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It breeds on small islands colonially or alone, laying 2–3 eggs on a ground nest.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audouin's_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "In the late 1960s, this was one of the world's rarest gulls, with a population of only 1,000 pairs.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audouin's_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ichthyaetus hemprichii": {
+    "scientificName": "Ichthyaetus hemprichii",
+    "facts": [
+      {
+        "text": "It is found in Bahrain, Djibouti, Egypt, Eritrea, India, Iran, Israel, Jordan, Kenya, Lebanon, Maldives, Mozambique, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Somalia, Sri Lanka, Sudan, Tanzania, United Arab Emirates, and Yemen.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sooty_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ichthyaetus ichthyaetus": {
+    "scientificName": "Ichthyaetus ichthyaetus",
+    "facts": []
+  },
+  "ichthyaetus leucophthalmus": {
+    "scientificName": "Ichthyaetus leucophthalmus",
+    "facts": [
+      {
+        "text": "The white-eyed gull (Ichthyaetus leucophthalmus) is a small gull that is endemic to the Red Sea.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-eyed_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ichthyaetus melanocephalus": {
+    "scientificName": "Ichthyaetus melanocephalus",
+    "facts": [
+      {
+        "text": "This gull breeds almost entirely in the Western Palearctic, mainly in the south east, especially around the Black Sea, and in central Turkey.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mediterranean_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ichthyaetus relictus": {
+    "scientificName": "Ichthyaetus relictus",
+    "facts": [
+      {
+        "text": "Non-breeding adults feature uniformly dark-smudged ear-coverts and hind crown, white-tipped wings, prominent, isolated black subterminal markings on outer primaries, and no white leading edge to outer wing.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Relict_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Breeding birds have black hoods (including napes) with grey-brown foreheads, and broad, white, half-moon colouring behind, below, and above their eyes.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Relict_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The gulls breed starting in early June and going through early August in colonies on islands in saltwater lakes.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Relict_gull",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icteria virens": {
+    "scientificName": "Icteria virens",
+    "facts": [
+      {
+        "text": "The yellow-breasted chat (Icteria virens) is a large songbird found in North and Central America; it is the only member of the family Icteriidae.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-breasted_chat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus abeillei": {
+    "scientificName": "Icterus abeillei",
+    "facts": [
+      {
+        "text": "It is one of the few species that can consume monarch butterflies due to evolving a tolerance to their natural poison.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-backed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitats are subtropical or tropical moist lowland forest and subtropical or tropical moist montane forest, but it is also found in cities.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-backed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus auratus": {
+    "scientificName": "Icterus auratus",
+    "facts": [
+      {
+        "text": "According to The Cornell Lab of Ornithology Birds of the World, they have suggested that this species might be better named the \"Yucatan Oriole\" because they are only found in Southeast Mexico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orange_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its color resembles the fruit orange, and it has black markings on its wings and tail.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orange_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The orange oriole is known for its song and can be found in forests and gardens.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orange_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus auricapillus": {
+    "scientificName": "Icterus auricapillus",
+    "facts": [
+      {
+        "text": "It is found in eastern Panama, Colombia and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orange-crowned_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus bonana": {
+    "scientificName": "Icterus bonana",
+    "facts": [
+      {
+        "text": "It is endemic to Martinique, French West Indies.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Martinique_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus bullockiorum": {
+    "scientificName": "Icterus bullockiorum",
+    "facts": [
+      {
+        "text": "At one time, this species and the Baltimore oriole were considered to be a single species, the northern oriole.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bullock's_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus bullockii": {
+    "scientificName": "Icterus bullockiorum",
+    "facts": [
+      {
+        "text": "At one time, this species and the Baltimore oriole were considered to be a single species, the northern oriole.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bullock's_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus cayanensis": {
+    "scientificName": "Icterus cayanensis",
+    "facts": [
+      {
+        "text": "The epaulet oriole is found in Bolivia, Brazil, Colombia, Ecuador, French Guiana, Guyana, Peru, and Suriname.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Epaulet_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus chrysocephalus": {
+    "scientificName": "Icterus cayanensis",
+    "facts": [
+      {
+        "text": "The epaulet oriole is found in Bolivia, Brazil, Colombia, Ecuador, French Guiana, Guyana, Peru, and Suriname.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Epaulet_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus chrysater": {
+    "scientificName": "Icterus chrysater",
+    "facts": [
+      {
+        "text": "Adult males display strongly contrasting yellow and black plumage.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-backed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The wings, tail, shoulders, throat, and face are all black; by contrast, the back and underparts are an extremely bright yellow.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-backed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Despite differences in plumage coloration between sexes, it is likely that this species is extremely difficult to sex in the field.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-backed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus croconotus": {
+    "scientificName": "Icterus croconotus",
+    "facts": [
+      {
+        "text": "It is found in Guyana, Brazil, Paraguay, and eastern Ecuador, Bolivia, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orange-backed_troupial",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus cucullatus": {
+    "scientificName": "Icterus cucullatus",
+    "facts": [
+      {
+        "text": "The male of this species ranges in color from a bright orange to a paler yellow, with a black back, face, tail and bib, with the wing containing two white bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hooded_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The female is more of an olive color with some yellow accents.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hooded_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus dominicensis": {
+    "scientificName": "Icterus dominicensis",
+    "facts": [
+      {
+        "text": "A similar species that is often mistaken for the Hispaniolan oriole is the yellow-shouldered blackbird (Agelaius xanthomus), which is a similar size but only has yellow patches on the shoulders.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hispaniolan_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is endemic to the Caribbean island of Hispaniola (split between the Dominican Republic and Haiti).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hispaniolan_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The length of the Hispaniolan oriole is an average of 20–22 cm, with males weighing 35–38 g while the females weigh 33–40 g.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hispaniolan_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus galbula": {
+    "scientificName": "Icterus galbula",
+    "facts": [
+      {
+        "text": "The Baltimore oriole (Icterus galbula) is a small icterid blackbird common in eastern North America as a migratory breeding bird.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Baltimore_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Observations of interbreeding between the Baltimore oriole and the western Bullock's oriole Icterus bullockii, led to both being classified as a single species, called the northern oriole, from 1973 to 1995.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Baltimore_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It received its name from the resemblance of the male's colors to those on the coat-of-arms of 17th-century Lord Baltimore.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Baltimore_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus graceannae": {
+    "scientificName": "Icterus graceannae",
+    "facts": []
+  },
+  "icterus graduacauda": {
+    "scientificName": "Icterus graduacauda",
+    "facts": [
+      {
+        "text": "Like most Central American birds, it is not a migratory species and does not display significant sexual dimorphism.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audubon's_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is the only species to have a black hood and yellow body.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audubon's_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus gularis": {
+    "scientificName": "Icterus gularis",
+    "facts": [
+      {
+        "text": "These birds are permanent residents, and unlike the migratory orioles that breed in the US, the species is sexually monomorphic—both the males and the females have elaborate coloration and patterning.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Altamira_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The bird nests in open woodland, with the nest being a very long woven pouch, attached to the end of a horizontal tree branch, sometimes to telephone wires.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Altamira_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "At 25 cm (9.8 in) and 56 g (2.0 oz), this is the largest oriole in genus Icterus.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Altamira_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus icterus": {
+    "scientificName": "Icterus icterus",
+    "facts": [
+      {
+        "text": "It is found in Colombia, Venezuela, and the Caribbean islands of Aruba, Curaçao, Bonaire, Trinidad, and Puerto Rico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Venezuelan_troupial",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus jamacaii": {
+    "scientificName": "Icterus jamacaii",
+    "facts": []
+  },
+  "icterus laudabilis": {
+    "scientificName": "Icterus laudabilis",
+    "facts": []
+  },
+  "icterus laudablis": {
+    "scientificName": "Icterus laudabilis",
+    "facts": []
+  },
+  "icterus leucopteryx": {
+    "scientificName": "Icterus leucopteryx",
+    "facts": [
+      {
+        "text": "It is found in Jamaica and on the Colombian island of San Andrés.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jamaican_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wings are mostly black with wide white edges on the inner flight feathers and white coverts; the last show as a large white patch on the folded wing.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jamaican_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Jamaican oriole is about 21 cm (8.3 in) long and weighs 34 to 42 g (1.2 to 1.5 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jamaican_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus maculialatus": {
+    "scientificName": "Icterus maculialatus",
+    "facts": [
+      {
+        "text": "The bar-winged oriole is 20.5 to 23 cm (8.1 to 9.1 in) long and weighs 31 to 59 g (1.1 to 2.1 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bar-winged_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The yellow shows as a patch and the white as a wing bar on the closed wing.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bar-winged_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in El Salvador, Guatemala, Honduras, and Mexico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bar-winged_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus melanopsis": {
+    "scientificName": "Icterus melanopsis",
+    "facts": [
+      {
+        "text": "Adults measure 20 cm (7.9 in) long with a 10 cm (3.9 in) wing length.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cuban_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The taxon was formerly lumped with Bahama orioles (Icterus northropi), Hispaniolan orioles (Icterus dominicensis), and Puerto Rican orioles (Icterus portoricensis) into a single species known as the Greater Antillean oriole until all four birds were elevated to full species status in 2010.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cuban_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus mesomelas": {
+    "scientificName": "Icterus mesomelas",
+    "facts": [
+      {
+        "text": "This is the only oriole with prominent yellow in the tail, hence the species' name.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-tailed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It breeds from southern Mexico to western Peru and northwestern Venezuela; in Peru it also lives in a river valley corridor.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-tailed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The yellow-tailed oriole is 22–23 cm (8.7–9.1 in) long and weighs 70 g (2.5 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-tailed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus nigrogularis": {
+    "scientificName": "Icterus nigrogularis",
+    "facts": [
+      {
+        "text": "I. n. helioeides is the largest subspecies and has the thickest bill.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Aruba, Bonaire, Brazil, Colombia, Curaçao, French Guiana, Guyana, Suriname, Trinidad, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The yellow oriole is 20 to 21 cm (7.9 to 8.3 in) long and weighs about 38 g (1.3 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus northropi": {
+    "scientificName": "Icterus northropi",
+    "facts": [
+      {
+        "text": "It wasn't until 2010 that all four birds were again elevated to full species status based on a combination of evidence from DNA, plumage and song differences.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bahama_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Since it was not recognized as a distinct species for so long, the Bahama oriole's preferred non-breeding season habitat is unknown and current estimates of its exact numbers remain vague.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bahama_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The species was originally classified as its own distinct species in 1890 by Joel Asaph Allen before it was lumped with the Cuban oriole (Icterus melanopsis), Hispaniolan oriole (Icterus dominicensis), and Puerto Rican oriole (Icterus portoricensis) into a single species by the ornithologist James Bond in his book \"Birds of the West Indies\".",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bahama_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus oberi": {
+    "scientificName": "Icterus oberi",
+    "facts": [
+      {
+        "text": "Most of them were almost wiped out during the volcano eruptions and only about 200 of them are still surviving.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Montserrat_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It inhabits the Centre Hills and South Soufriere Hills Important Bird Areas on the island of Montserrat in the Lesser Antilles of the West Indies, and is the national bird of this British territory.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Montserrat_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Much of its habitat was destroyed by deforestation, Hurricane Hugo and the volcanic activity between 1995 and 1997.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Montserrat_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus parisorum": {
+    "scientificName": "Icterus parisorum",
+    "facts": [
+      {
+        "text": "The male of this species is bright yellow and black; the female is similar, but with more muted colors.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scott's_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is primarily found in the Southwestern United States and south to Baja California Sur and central Mexico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scott's_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "There have been proposals to rename this species the yucca oriole to reflect its preferred habitat, and to address the negative historical connotations associated with its current namesake's involvement in the Trail of Tears and other episodes of ethnic cleansing in the Southeastern United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scott's_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus pectoralis": {
+    "scientificName": "Icterus pectoralis",
+    "facts": [
+      {
+        "text": "The spot-breasted oriole ranges only on the Pacific side of Central America.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spot-breasted_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The sexes are similar looking generally but females and juveniles are olive-green on the back and tail, dusky wings, and little or no black on face, throat, or breast.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spot-breasted_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males weigh around 50 g (1.8 oz) on average, while females weigh 45 g (1.6 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spot-breasted_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus portoricensis": {
+    "scientificName": "Icterus portoricensis",
+    "facts": [
+      {
+        "text": "The Puerto Rican oriole was previously grouped with Cuban oriole (Icterus melanopsis), Hispaniolan oriole (Icterus dominicensis), and Bahama oriole (Icterus northropi) as a single species, (Icterus dominicensis).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Rican_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus prosthemelas": {
+    "scientificName": "Icterus prosthemelas",
+    "facts": [
+      {
+        "text": "In the north, its crown and upperparts are olive-yellow, while its face, throat, upper breast, wings, and tail are black.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-cowled_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The female lays three eggs in a shallow pendent nest, which is stitched to the underside of a large leaf.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-cowled_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Both parents defend the nest, and brood and feed the young.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-cowled_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus pustulatus": {
+    "scientificName": "Icterus pustulatus",
+    "facts": [
+      {
+        "text": "It is found in Mexico, in Central America from Guatemala to Costa Rica, and occasionally in the United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Streak-backed_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus pyrrhopterus": {
+    "scientificName": "Icterus pyrrhopterus",
+    "facts": [
+      {
+        "text": "It is found in Argentina, Bolivia, Brazil, Paraguay, and Uruguay.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Variable_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus spurius": {
+    "scientificName": "Icterus spurius",
+    "facts": [
+      {
+        "text": "The orchard oriole is a small bird with a length of 5.9-7.1 inches, a weight of 0.6-1.0 ounces, and a wingspan of 9.8 inches.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orchard_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They are nocturnal migrants and feed on insects, spiders, fruit, nectar, and seeds depending on the season.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orchard_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The orchard oriole (Icterus spurius) is the smallest species of icterid.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orchard_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus fuertesi": {
+    "scientificName": "Icterus spurius",
+    "facts": [
+      {
+        "text": "The orchard oriole is a small bird with a length of 5.9-7.1 inches, a weight of 0.6-1.0 ounces, and a wingspan of 9.8 inches.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orchard_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They are nocturnal migrants and feed on insects, spiders, fruit, nectar, and seeds depending on the season.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orchard_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The orchard oriole (Icterus spurius) is the smallest species of icterid.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Orchard_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icterus wagleri": {
+    "scientificName": "Icterus wagleri",
+    "facts": [
+      {
+        "text": "It is found in El Salvador, Guatemala, Honduras, Mexico, Nicaragua, and the United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-vented_oriole",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icthyophaga humilis": {
+    "scientificName": "Icthyophaga humilis",
+    "facts": [
+      {
+        "text": "Lesser fish eagles are fish-eating birds that have feet adapted to aid in gripping slippery fish.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lesser_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icthyophaga ichthyaetus": {
+    "scientificName": "Icthyophaga ichthyaetus",
+    "facts": [
+      {
+        "text": "The lesser fish eagle is similar in plumage but smaller and the Pallas's fish eagle shares the same habitat and feeding behaviour but is larger with longer wings and darker underparts.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-headed_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The grey-headed fish eagle (Icthyophaga ichthyaetus) is a fish-eating bird of prey from Southeast Asia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-headed_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Is often called tank eagle in Sri Lanka due to its fondness for irrigation tanks.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-headed_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icthyophaga leucogaster": {
+    "scientificName": "Icthyophaga leucogaster",
+    "facts": [
+      {
+        "text": "Human disturbance to its habitat is the main threat, both from direct human activity near nests which impacts on breeding success, and from removal of suitable trees for nesting.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-bellied_sea_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "A distinctive bird, the adult white-bellied sea eagle has a white head, breast, under-wing coverts and tail.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-bellied_sea_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Like many raptors, the female is larger than the male, and can measure up to 90 cm (35 in) long with a wingspan of up to 2.2 m (7.2 ft), and weigh 4.5 kg (9.9 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-bellied_sea_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icthyophaga sanfordi": {
+    "scientificName": "Icthyophaga sanfordi",
+    "facts": [
+      {
+        "text": "It is the only large predator on the Solomon Islands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sanford's_sea_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Sanford's sea eagle (Icthyophaga sanfordi), also known as Sanford's fish eagle or the Solomon eagle, is a sea eagle endemic to the Solomon Islands archipelago.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sanford's_sea_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It can reach a length of 70–90 cm (28–35 in) and a weight between 1.1 and 2.7 kg (2.4 and 6.0 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sanford's_sea_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icthyophaga vocifer": {
+    "scientificName": "Icthyophaga vocifer",
+    "facts": [
+      {
+        "text": "This is a generalist species, requiring only open water with sufficient prey and a good perch, as evidenced by the number of habitat types in which this species may be found, including grasslands, swamps, marshes, tropical rainforests, fynbos, and even desert-bordering coastlines, such as that of Namibia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males usually have wingspans around 2.0 m (6.6 ft), while females have wingspans of 2.4 m (7.9 ft).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The African fish eagle feeds mainly on fish, which it swoops down upon from a perch in a tree, snatching the prey from the water with its large, clawed talons.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icthyophaga vociferoides": {
+    "scientificName": "Icthyophaga vociferoides",
+    "facts": [
+      {
+        "text": "It is endemic to the coastal strip in the northwest of Madagascar.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Madagascar_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is about 63 cm (25 in) long and has a pale brown head, dark brown body and white tail.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Madagascar_fish_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ictinaetus malaiensis": {
+    "scientificName": "Ictinaetus malaiensis",
+    "facts": [
+      {
+        "text": "It soars over forests in the hilly regions of tropical and subtropical South and Southeast Asia, as well as southeastern China, hunting mammals and birds, particularly at their nests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The black eagle (Ictinaetus malaiensis) is a bird of prey.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black_eagle",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ictinia mississippiensis": {
+    "scientificName": "Ictinia mississippiensis",
+    "facts": [
+      {
+        "text": "Mississippi kites have narrow, pointed wings and are graceful in flight, often appearing to float in the air.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mississippi_kite",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ictinia plumbea": {
+    "scientificName": "Ictinia plumbea",
+    "facts": [
+      {
+        "text": "It is migratory in the northern part of its range which extends north to Mexico.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plumbeous_kite",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It feeds on insects which it catches either from a perch or while in flight.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plumbeous_kite",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "idiopsar brachyurus": {
+    "scientificName": "Idiopsar brachyurus",
+    "facts": [
+      {
+        "text": "It is found in Argentina, Bolivia, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Boulder_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical high-altitude grassland.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Boulder_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "idiopsar dorsalis": {
+    "scientificName": "Idiopsar dorsalis",
+    "facts": [
+      {
+        "text": "It is found in the Southern Andean Yungas of Bolivia and northern Chile and Argentina, where its natural habitat is subtropical or tropical high-altitude grassland.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Red-backed_sierra_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "idiopsar erythronotus": {
+    "scientificName": "Idiopsar erythronotus",
+    "facts": [
+      {
+        "text": "Unlike adults, juveniles have extensive brown on the back, with some brown on the underparts as well.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-throated_sierra_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The white-throated sierra finch is a relatively large tanager, with a total adult length of 14-18 cm and a wing length of approximately 10-11 cm.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-throated_sierra_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adults are mostly gray in plumage, with a medium-to-dark gray head, mantle, and breast contrasting with a white throat, belly, and undertail coverts.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-throated_sierra_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "idiopsar speculifer": {
+    "scientificName": "Idiopsar speculifer",
+    "facts": [
+      {
+        "text": "The nest is a bulky structure in the form of a cup, made of grass, twigs and feathers: it can weigh up to half a pound, and may be laid directly on the ice.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Glacier_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Two eggs are laid in April or May; the young leave the nest in June or July.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Glacier_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Peru, Bolivia and far northern Chile and Argentina.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Glacier_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iduna caligata": {
+    "scientificName": "Iduna caligata",
+    "facts": [
+      {
+        "text": "This species breeds in Eastern Europe and western Asia, wintering in south Asia. it is a regular vagrant to Western Europe.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Booted_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iduna natalensis": {
+    "scientificName": "Iduna natalensis",
+    "facts": [
+      {
+        "text": "The African yellow warbler is a medium-sized warbler in which the whole of the upperparts and tail are yellowish-brown, with a slightly browner crown and yellower rump.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_yellow_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The wings have brown feathers edged with yellow.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_yellow_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The total length is 13 cm (5.1 in) and the birds weigh between 10 and 15 g (0.35 and 0.53 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_yellow_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iduna opaca": {
+    "scientificName": "Iduna opaca",
+    "facts": []
+  },
+  "iduna pallida": {
+    "scientificName": "Iduna pallida",
+    "facts": [
+      {
+        "text": "The eastern olivaceous warbler (Iduna pallida), known simply as the olivaceous warbler when its western relative is referred to as the 'isabelline warbler', is a small passerine bird with drab plumage tones, that is native to the Old World.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_olivaceous_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "For the most part it breeds in southeastern Europe, the Middle East and adjacent western Asia, and winters in the northern Afrotropics.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_olivaceous_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iduna rama": {
+    "scientificName": "Iduna rama",
+    "facts": [
+      {
+        "text": "Its breeding range is from northeast Arabia to Turkestan, west China and Afghanistan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sykes's_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Like the booted warbler, many populations of the species migrate in winter to the Indian subcontinent as far south as Sri Lanka.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sykes's_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iduna similis": {
+    "scientificName": "Iduna similis",
+    "facts": [
+      {
+        "text": "The Mountain yellow warbler (Iduna similis) is a medium sized bird with a mix of olive and yellow coloration.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_yellow_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This bird is mostly found throughout the forests of Africa.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_yellow_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "We see this bird normally feeding on flies but sometimes on remaining crops from harvests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_yellow_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ifrita kowaldi": {
+    "scientificName": "Ifrita kowaldi",
+    "facts": [
+      {
+        "text": "Despite their toxicity, blue-capped ifrits are non-aggressive and typically found in small groups within high altitude forest habitats.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue-capped_ifrit",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ilicura militaris": {
+    "scientificName": "Ilicura militaris",
+    "facts": [
+      {
+        "text": "The pin-tailed manakin has an elaborate courtship ritual called lekking, and is suspected to breed sometime between November and February.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pin-tailed_manakin",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They have black and dark-green wings, with a signature pin shape tail that has a small fork near the tip, helping to give it its common name in English.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pin-tailed_manakin",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The diet is relatively unknown, but is hypothesized to be able to transform the keto-carotenoids found within its diet into rhodoxanthin, a rare pigment in animals, that gives this bird its signature red color.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pin-tailed_manakin",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illadopsis albipectus": {
+    "scientificName": "Illadopsis albipectus",
+    "facts": [
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forest, specifically in the understory and lower levels.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scaly-breasted_illadopsis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illadopsis cleaveri": {
+    "scientificName": "Illadopsis cleaveri",
+    "facts": [
+      {
+        "text": "It is native to areas surrounding the Gulf of Guinea (including Bioko island).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blackcap_illadopsis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forest.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blackcap_illadopsis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illadopsis distans": {
+    "scientificName": "Illadopsis distans",
+    "facts": []
+  },
+  "illadopsis fulvescens": {
+    "scientificName": "Illadopsis fulvescens",
+    "facts": [
+      {
+        "text": "It is widely spread throughout the African tropical rainforest.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Brown_illadopsis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illadopsis puveli": {
+    "scientificName": "Illadopsis puveli",
+    "facts": [
+      {
+        "text": "Its horizontal interrupted range of presence extends across the African tropical rainforest (mainly West Africa, on either side of the Dahomey Gap).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Puvel's_illadopsis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illadopsis pyrrhoptera": {
+    "scientificName": "Illadopsis pyrrhoptera",
+    "facts": [
+      {
+        "text": "It is found in the Albertine Rift montane forests, Kenya, northern Malawi and western Tanzania.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mountain_illadopsis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illadopsis rufescens": {
+    "scientificName": "Illadopsis rufescens",
+    "facts": [
+      {
+        "text": "It is found in Benin, Ivory Coast, Ghana, Guinea, Liberia, Senegal, Sierra Leone, and Togo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-winged_illadopsis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illadopsis rufipennis": {
+    "scientificName": "Illadopsis rufipennis",
+    "facts": [
+      {
+        "text": "It is found throughout the African tropical rainforest (including Bioko).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pale-breasted_illadopsis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illadopsis turdina": {
+    "scientificName": "Illadopsis turdina",
+    "facts": [
+      {
+        "text": "It is found in Angola, Cameroon, Central African Republic, Democratic Republic of the Congo, South Sudan, and Zambia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_thrush-babbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incana incana": {
+    "scientificName": "Incana incana",
+    "facts": [
+      {
+        "text": "This warbler is endemic to Socotra, an island in the Indian Ocean which is part of Yemen.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Socotra_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is the only species in the monospecific genus Incana.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Socotra_warbler",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incaspiza laeta": {
+    "scientificName": "Incaspiza laeta",
+    "facts": [
+      {
+        "text": "The buff-bridled Inca finch is 14.5 cm (5.7 in) long and weighs 19.5 to 23.5 g (0.69 to 0.83 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Buff-bridled_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It has a long tail and a slim pointed bill.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Buff-bridled_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wings are mostly gray with browner edges on the tertials.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Buff-bridled_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incaspiza ortizi": {
+    "scientificName": "Incaspiza ortizi",
+    "facts": [
+      {
+        "text": "The grey-winged Inca finch is 16.5 cm (6.5 in) long and weighs 29 to 38 g (1.0 to 1.3 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-winged_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It has a long tail and a slim pointed bill.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-winged_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wings are mostly gray with browner inner greater coverts and brown edges on the tertials.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-winged_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incaspiza personata": {
+    "scientificName": "Incaspiza personata",
+    "facts": [
+      {
+        "text": "The rufous-backed Inca finch is 16.5 to 18 cm (6.5 to 7.1 in) long and weighs 29.5 to 33 g (1.0 to 1.2 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-backed_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It has a long tail and a slim pointed bill.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-backed_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wings are mostly rufous with gray outer median and greater coverts and browner basal halves of the tertials.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-backed_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incaspiza pulchra": {
+    "scientificName": "Incaspiza pulchra",
+    "facts": [
+      {
+        "text": "The great Inca finch is 16.5 cm (6.5 in) long and weighs 25.5 to 32 g (0.90 to 1.1 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Great_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It has a long tail and a slim pointed bill.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Great_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wings are mostly rufous with gray lesser coverts and browner basal halves of the tertials.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Great_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incaspiza watkinsi": {
+    "scientificName": "Incaspiza watkinsi",
+    "facts": [
+      {
+        "text": "The little Inca finch is 13 cm (5.1 in) long and weighs about 20 g (0.71 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It has a long tail and a slim pointed bill.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wings are mostly black or dusky with rufous brown edges on the inner coverts and tertials and gray edges on the rest of the coverts and flight feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Little_Inca_finch",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator archipelagicus": {
+    "scientificName": "Indicator archipelagicus",
+    "facts": [
+      {
+        "text": "The Malaysian honeyguide occurs throughout lowland broadleaved forests of western Thailand, Peninsular Malaysia, Borneo and the island of Sumatra.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Malaysian_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The call of the Malaysian honeyguide is a cat-like \"meow\", followed by a rattling sound.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Malaysian_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator exilis": {
+    "scientificName": "Indicator exilis",
+    "facts": [
+      {
+        "text": "The plumage of the adult least honeyguide is an olive brown, with dark grey colouration on its underside and face.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Least_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This species is often found in close proximity to bee's nests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Least_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Pale spots are visible above the bill as well as on the tail when in flight.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Least_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator indicator": {
+    "scientificName": "Indicator indicator",
+    "facts": [
+      {
+        "text": "The greater honeyguide is a resident breeder in sub-Saharan Africa.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Greater_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator maculatus": {
+    "scientificName": "Indicator maculatus",
+    "facts": [
+      {
+        "text": "It is found in Angola, Benin, Cameroon, Central African Republic, Republic of the Congo, Democratic Republic of the Congo, Ivory Coast, Equatorial Guinea, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Mali, Nigeria, Senegal, Sierra Leone, South Sudan, Togo, and Uganda.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator meliphilus": {
+    "scientificName": "Indicator meliphilus",
+    "facts": [
+      {
+        "text": "It is found in Angola, Democratic Republic of the Congo, Kenya, Malawi, Mozambique, Tanzania, Uganda, Zambia, and Zimbabwe.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pallid_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator minor": {
+    "scientificName": "Indicator minor",
+    "facts": [
+      {
+        "text": "Like other honeyguides, it is a brood parasite that lays eggs most commonly in the nests of African barbets, but will also occasionally use the nests of other birds as well, such as starlings and woodpeckers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lesser_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator conirostris": {
+    "scientificName": "Indicator minor",
+    "facts": [
+      {
+        "text": "Like other honeyguides, it is a brood parasite that lays eggs most commonly in the nests of African barbets, but will also occasionally use the nests of other birds as well, such as starlings and woodpeckers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lesser_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator pumilio": {
+    "scientificName": "Indicator pumilio",
+    "facts": [
+      {
+        "text": "Just like other honeyguides, this species is a brood parasite.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dwarf_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is endemic to the Albertine Rift montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dwarf_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator variegatus": {
+    "scientificName": "Indicator variegatus",
+    "facts": [
+      {
+        "text": "They have a mutualistic relationship with humans in which they attract beekeepers towards bees' nests and then feeding on the remains, especially larvae.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scaly-throated_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males are larger than females, with recorded weights of males ranging from 50 to 56 grams (0.110 to 0.123 lb) and weights of females generally ranging from 36.6 to 55 grams (0.081 to 0.121 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scaly-throated_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Mature scaly-throated honeyguides range between 18 and 19 centimetres (7.1 and 7.5 in) and typically weigh around 34 to 55 grams (0.075 to 0.121 lb), occasionally reaching up to 61 grams (0.134 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scaly-throated_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator willcocksi": {
+    "scientificName": "Indicator willcocksi",
+    "facts": [
+      {
+        "text": "It is found mainly throughout the African tropical rainforest.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Willcocks%27s_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indicator xanthonotus": {
+    "scientificName": "Indicator xanthonotus",
+    "facts": [
+      {
+        "text": "They are brood parasites, laying their eggs in the nests of tree-hole breeders, possibly barbets.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-rumped_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males tend to be territorial and stay near honeycombs while females and juveniles forage widely.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-rumped_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They perch on honeycombs and feed on wax.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-rumped_honeyguide",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "inezia caudata": {
+    "scientificName": "Inezia caudata",
+    "facts": [
+      {
+        "text": "Their wings are dusky with whitish to yellowish outer edges on the flight feathers and white tips of the wing coverts; the latter show as two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pale-tipped_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Brazil, Colombia, French Guiana, Guyana, Suriname, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pale-tipped_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The pale-tipped inezia is about 12 cm (4.7 in) long and weighs 7.5 to 10 g (0.26 to 0.35 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pale-tipped_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "inezia inornata": {
+    "scientificName": "Inezia inornata",
+    "facts": [
+      {
+        "text": "Their wings are dusky with dull white edges on the inner flight feathers and tips of the wing coverts; the latter show as two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plain_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Argentina, Bolivia, Brazil, Paraguay, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plain_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The plain inezia is about 9 cm (3.5 in) long and weighs 5.5 to 6 g (0.19 to 0.21 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plain_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "inezia subflava": {
+    "scientificName": "Inezia subflava",
+    "facts": [
+      {
+        "text": "It is found in Bolivia, Brazil, Colombia, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Amazonian_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They were separated based on differences in their plumage and vocalizations that were detailed in a study published in 2000.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Amazonian_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "inezia tenuirostris": {
+    "scientificName": "Inezia tenuirostris",
+    "facts": [
+      {
+        "text": "Their wings are dusky with dull white edges on the inner flight feathers and tips of the wing coverts; the latter show as two wing bars.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slender-billed_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The slender-billed inezia is 9 to 9.5 cm (3.5 to 3.7 in) long and weighs 5 to 6 g (0.18 to 0.21 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slender-billed_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their tail is dusky olive with thin white outer edges and tips on the feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Slender-billed_inezia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iodopleura fusca": {
+    "scientificName": "Iodopleura fusca",
+    "facts": [
+      {
+        "text": "They have long wings, a short tail, and a wide bill with a hooked tip.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dusky_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adults have a mostly slaty blackish head, back, wings, and tail.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dusky_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Brazil, French Guiana, Guyana, Suriname, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dusky_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iodopleura isabellae": {
+    "scientificName": "Iodopleura isabellae",
+    "facts": [
+      {
+        "text": "They have long wings, a short tail, and a wide bill with a hooked tip.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-browed_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The rest of their head and their back, wings, and tail are blackish brown.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-browed_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Bolivia, Brazil, Colombia, Ecuador, Peru, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-browed_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iodopleura pipra": {
+    "scientificName": "Iodopleura pipra",
+    "facts": [
+      {
+        "text": "They have long wings, a short tail, and a wide bill with a hooked tip.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Buff-throated_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The buff-throated purpletuft is 8.7 to 10.5 cm (3.4 to 4.1 in) long; two individuals weighed 9.6 and 10.5 g (0.34 and 0.37 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Buff-throated_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their wings are mostly dusky to blackish with dusky coverts.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Buff-throated_purpletuft",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iole cacharensis": {
+    "scientificName": "Iole cacharensis",
+    "facts": [
+      {
+        "text": "The Cachar bulbul (Iole cacharensis) is a species of songbird in the bulbul family, Pycnonotidae.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cachar_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Cachar bulbul was considered as a subspecies of the olive bulbul until it was split off and re-classified as a separate species by the IOC in 2017.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cachar_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in north-eastern India and south-eastern Bangladesh.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cachar_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iole charlottae": {
+    "scientificName": "Iole charlottae",
+    "facts": [
+      {
+        "text": "It is found on Borneo in its natural habitat of subtropical or tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Charlotte%27s_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iole crypta": {
+    "scientificName": "Iole crypta",
+    "facts": [
+      {
+        "text": "It is found in south-eastern Myanmar, south-western Thailand, on the Malay Peninsula, Sumatra and nearby islands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Buff-vented_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Buff-vented_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iole finschii": {
+    "scientificName": "Iole finschii",
+    "facts": [
+      {
+        "text": "It is found on the Malay Peninsula, Sumatra, and Borneo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Finsch's_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Finsch's_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iole palawanensis": {
+    "scientificName": "Iole palawanensis",
+    "facts": [
+      {
+        "text": "Its natural habitat is tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sulphur-bellied_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Birds collected in breeding condition with enlarged gonads in April.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sulphur-bellied_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its habitat is primary lowland forest, secondary growth and forest edge.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sulphur-bellied_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iole propinqua": {
+    "scientificName": "Iole propinqua",
+    "facts": [
+      {
+        "text": "It is found in Southeast Asia in its natural habitat of subtropical or tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-eyed_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iole viridescens": {
+    "scientificName": "Iole viridescens",
+    "facts": [
+      {
+        "text": "It is found from southern Myanmar to south-western Thailand and the Malay Peninsula.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Olive_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "irania gutturalis": {
+    "scientificName": "Irania gutturalis",
+    "facts": [
+      {
+        "text": "It breeds on high-altitude mountain slopes with dense scrub in western Asia and winters in East Africa.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-throated_robin",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "irediparra gallinacea": {
+    "scientificName": "Irediparra gallinacea",
+    "facts": []
+  },
+  "irena cyanogastra": {
+    "scientificName": "Irena cyanogastra",
+    "facts": [
+      {
+        "text": "It is endemic to the Philippines being found in the islands of Luzon, Mindanao, Samar Leyte, and Bohol.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Philippine_fairy-bluebird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is threatened by habitat loss and hunting for both food and pet trade.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Philippine_fairy-bluebird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "irena puella": {
+    "scientificName": "Irena puella",
+    "facts": [
+      {
+        "text": "Two or three eggs are laid in a small cup nest in a tree.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Asian_fairy-bluebird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This fairy-bluebird is found in forests across tropical southern Asia, Indochina and the Greater Sundas.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Asian_fairy-bluebird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Asian fairy bluebird eats fruits, nectar and some insects.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Asian_fairy-bluebird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "irena tweeddalii": {
+    "scientificName": "Irena tweeddalii",
+    "facts": [
+      {
+        "text": "It is native to Balabac Island, Palawan and the Calamian Islands in the Philippines.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Palawan_fairy-bluebird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitats are tropical moist lowland forest and it is declining due to habitat destruction and deforestation.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Palawan_fairy-bluebird",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iridophanes pulcherrimus": {
+    "scientificName": "Iridophanes pulcherrimus",
+    "facts": [
+      {
+        "text": "It is the only member of the genus Iridophanes.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-collared_honeycreeper",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Colombia, Ecuador, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-collared_honeycreeper",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iridosornis analis": {
+    "scientificName": "Iridosornis analis",
+    "facts": [
+      {
+        "text": "It is found in Colombia, Ecuador, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-throated_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-throated_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iridosornis jelskii": {
+    "scientificName": "Iridosornis jelskii",
+    "facts": [
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-collared_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iridosornis porphyrocephalus": {
+    "scientificName": "Iridosornis porphyrocephalus",
+    "facts": []
+  },
+  "iridosornis reinhardti": {
+    "scientificName": "Iridosornis reinhardti",
+    "facts": [
+      {
+        "text": "It is found in forests in the Andean highlands in Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-scarfed_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "iridosornis rufivertex": {
+    "scientificName": "Iridosornis rufivertex",
+    "facts": [
+      {
+        "text": "It is found in Colombia, Ecuador, Peru, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-crowned_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Golden-crowned_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isleria guttata": {
+    "scientificName": "Isleria guttata",
+    "facts": [
+      {
+        "text": "Their wings and tail are blackish brown with cinnamon edges on the flight feathers and pale cinnamon tips on the wing coverts and tail feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-bellied_antwren",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Brazil, French Guiana, Guyana, Suriname, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-bellied_antwren",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The rufous-bellied antwren is 8.5 to 9.5 cm (3.3 to 3.7 in) long and weighs 8.5 to 11 g (0.30 to 0.39 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rufous-bellied_antwren",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isleria hauxwelli": {
+    "scientificName": "Isleria hauxwelli",
+    "facts": [
+      {
+        "text": "Their wings and tail are blackish brown with white edges on the flight feathers and white tips on the wing coverts and tail feathers.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plain-throated_antwren",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Bolivia, Brazil, Colombia, Ecuador, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plain-throated_antwren",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The plain-throated antwren is 8.5 to 10 cm (3.3 to 3.9 in) long and weighs 9 to 12 g (0.32 to 0.42 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Plain-throated_antwren",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ispidina lecontei": {
+    "scientificName": "Ispidina lecontei",
+    "facts": [
+      {
+        "text": "This is the world's smallest kingfisher with a length of 10 centimetres (3.9 in) and a weight of 9–12 grams (0.32–0.42 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_dwarf_kingfisher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "I. l. ruficeps Hartlaub, 1857 – Sierra Leone to Ghana, west of the Dahomey gap in the rainforest.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_dwarf_kingfisher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It inhabits African rainforests and is found in Angola, Cameroon, Central African Republic, Republic of the Congo, Democratic Republic of the Congo, Ivory Coast, Equatorial Guinea, Gabon, Ghana, Guinea, Liberia, Nigeria, Sierra Leone, South Sudan, and Uganda.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_dwarf_kingfisher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ispidina picta": {
+    "scientificName": "Ispidina picta",
+    "facts": [
+      {
+        "text": "The African pygmy kingfisher (Ispidina picta) is a small insectivorous kingfisher found in the Afrotropics, mostly in woodland habitats.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_pygmy_kingfisher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The bird was also illustrated in a hand-coloured plate engraved by François-Nicolas Martinet in the Planches Enluminées D'Histoire Naturelle which was produced under the supervision of Edme-Louis Daubenton to accompany Buffon's text.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/African_pygmy_kingfisher",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ithaginis cruentus": {
+    "scientificName": "Ithaginis cruentus",
+    "facts": []
+  },
+  "ixonotus guttatus": {
+    "scientificName": "Ixonotus guttatus",
+    "facts": [
+      {
+        "text": "It is widely spread throughout the African tropical rainforest, from Sierra Leone and Guinea to Ghana; southern Nigeria to Uganda, northern Tanzania, eastern and central Democratic Republic of the Congo and extreme north-western Angola.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_greenbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixoreus naevius": {
+    "scientificName": "Ixoreus naevius",
+    "facts": [
+      {
+        "text": "There have been only five recorded sightings since 1921.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Varied_thrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Eggs are generally 3–4 per nest, but sometimes 2–5.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Varied_thrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is the only species in the monotypic genus Ixoreus.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Varied_thrush",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixos leucogrammicus": {
+    "scientificName": "Ixos leucogrammicus",
+    "facts": []
+  },
+  "ixos malaccensis": {
+    "scientificName": "Ixos malaccensis",
+    "facts": [
+      {
+        "text": "It is found on the Malay Peninsula, Sumatra, and Borneo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Streaked_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Streaked_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is becoming rare due to habitat loss.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Streaked_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixos mcclellandii": {
+    "scientificName": "Ixos mcclellandii",
+    "facts": []
+  },
+  "ixos sumatranus": {
+    "scientificName": "Ixos sumatranus",
+    "facts": []
+  },
+  "ixos virescens": {
+    "scientificName": "Ixos virescens",
+    "facts": [
+      {
+        "text": "It is endemic to the island of Java in Indonesia in its natural habitat of subtropical or tropical moist montane forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Javan_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixothraupis guttata": {
+    "scientificName": "Ixothraupis guttata",
+    "facts": [
+      {
+        "text": "The wings and tail are black edged with green, and the underparts are white spotted with black.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Speckled_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The small cup nest is built in a tree and the normal clutch is two brown-blotched white eggs.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Speckled_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The female incubates the eggs for 13 days to hatching, with another 15 days before the chicks fledge.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Speckled_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixothraupis punctata": {
+    "scientificName": "Ixothraupis punctata",
+    "facts": [
+      {
+        "text": "It is found in Bolivia, Brazil, Ecuador, French Guiana, Guyana, Peru, Suriname, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixothraupis rufigula": {
+    "scientificName": "Ixothraupis rufigula",
+    "facts": []
+  },
+  "ixothraupis varia": {
+    "scientificName": "Ixothraupis varia",
+    "facts": [
+      {
+        "text": "It is found in Brazil, French Guiana, Suriname, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dotted_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixothraupis xanthogastra": {
+    "scientificName": "Ixothraupis xanthogastra",
+    "facts": [
+      {
+        "text": "It is found in the Amazon Basin's western half.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-bellied_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "islerothraupis luctuosa": {
+    "scientificName": "Loriotus luctuosus",
+    "facts": [
+      {
+        "text": "The bulky cup nest is built in low vegetation, and the female lays three brown-blotched cream eggs.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-shouldered_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This tanager is a resident breeder from Honduras to Panama, South America south to Ecuador and southern Brazil, and on Trinidad.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-shouldered_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "White-shouldered tanagers are 14 cm long and weigh 14 g.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-shouldered_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "islerothraupis rufiventer": {
+    "scientificName": "Loriotus rufiventer",
+    "facts": [
+      {
+        "text": "Adult females have a gray head and an olive nape, back, wings, and tail.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-crested_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Bolivia, Brazil, and Peru.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-crested_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The yellow-crested tanager is 15 to 16 cm (5.9 to 6.3 in) long and weighs 15.5 to 20 g (0.55 to 0.71 oz).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-crested_tanager",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixodia cyaniventris": {
+    "scientificName": "Rubigula cyaniventris",
+    "facts": [
+      {
+        "text": "It is found on the Malay Peninsula, Sumatra and Borneo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-bellied_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Grey-bellied_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixodia erythropthalmos": {
+    "scientificName": "Rubigula erythropthalmos",
+    "facts": [
+      {
+        "text": "It is found on the Malay Peninsula, Sumatra, and Borneo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Spectacled_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ixodia squamata": {
+    "scientificName": "Rubigula squamata",
+    "facts": [
+      {
+        "text": "It is found from the Malay Peninsula to Borneo.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scaly-breasted_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Scaly-breasted_bulbul",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla melacaena": {
+    "scientificName": "Bromeliohyla melacaena",
+    "facts": [
+      {
+        "text": "It is endemic to the Sierra de Omoa in north-western Honduras where it has been recorded from Cusuco National Park and Merendón Reserve.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bromeliohyla_melacaena",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Tadpoles have been found in the same bromeliads.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bromeliohyla_melacaena",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Males call at night some 1–5 m above the ground.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bromeliohyla_melacaena",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indosylvirana doni": {
+    "scientificName": "Hylarana doni",
+    "facts": []
+  },
+  "indosylvirana indica": {
+    "scientificName": "Hylarana indica",
+    "facts": [
+      {
+        "text": "It was formerly considered as conspecific with Indosylvirana temporalis but was found to be a distinct species in a 2014 study.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_indica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "This species is endemic to the Western Ghats north of the Palghat Gap in the states of Karnataka and Kerala.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_indica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It inhabits the secondary and primary forests, also found near wetlands adjacent to forest and sometimes associated with perennial fast flowing streams.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_indica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indosylvirana intermedia": {
+    "scientificName": "Hylarana intermedia",
+    "facts": [
+      {
+        "text": "Indosylvirana intermedia is found in the Western Ghats north of the Palakkad Gap, in the Indian states of Karnataka and Kerala.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_intermedia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Later examination of photographic evidence suggested the mushroom to be Mycena sp., a saprotrophic fungi which is mostly found in decomposing wood, although it has already been reported to grow on living tree roots.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_intermedia",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indosylvirana montana": {
+    "scientificName": "Hylarana montana",
+    "facts": []
+  },
+  "indosylvirana nicobariensis": {
+    "scientificName": "Hylarana nicobariensis",
+    "facts": [
+      {
+        "text": "The species is known from Nicobar Islands (the type locality), Thailand, Peninsular Malaysia, Sumatra, Java, Bali, Borneo and Palawan.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hylarana_nicobariensis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indosylvirana serendipi": {
+    "scientificName": "Hylarana serendipi",
+    "facts": [
+      {
+        "text": "The frog is point endemic, where specimen only found from Kudawa araa of Sinharaja rain forest.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_serendipi",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indosylvirana temporalis": {
+    "scientificName": "Hylarana temporalis",
+    "facts": [
+      {
+        "text": "Individuals are not shy and react by jumping only when provoked.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_temporalis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They are found abundantly on or close to the ground near water.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_temporalis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Some related species found in the Western Ghats of India were formerly included in this species but were separated in a 2014 study.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indosylvirana_temporalis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indosylvirana urbis": {
+    "scientificName": "Hylarana urbis",
+    "facts": []
+  },
+  "iberodorcadion fuliginator": {
+    "scientificName": "Iberodorcadion fuliginator",
+    "facts": [
+      {
+        "text": "The larvae hatch in May or June, feed on grass roots, and pupate after winter hibernation.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Iberodorcadion_fuliginator",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adults emerge from the pupae in July or August, but remain in the soil until the end of their second winter hibernation.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Iberodorcadion_fuliginator",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Iberodorcadion fuliginator is a flightless beetle that feeds on grass.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Iberodorcadion_fuliginator",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ichneumia albicauda": {
+    "scientificName": "Ichneumia albicauda",
+    "facts": [
+      {
+        "text": "On average it appears to be the longest and heaviest extant species of mongoose, although its linear and body mass parameters broadly overlap with other larger mongoose species, in particular, the marsh mongoose seems to most closely rival (and possibly match) in range of body masses reported if not average weight.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-tailed_mongoose",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The white-tailed mongoose attains a weight range of 1.8 to 5.2 kg (4.0 to 11.5 lb), with an average of approximately 3.38 kg (7.5 lb), has a head-and-body length of 53 to 71 cm (21 to 28 in) and a tail length of 40 to 47 cm (16 to 19 in).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-tailed_mongoose",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The base of the large, bushy tail is brownish yellow, and on its distal half, and the tail is white as its name suggests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/White-tailed_mongoose",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "icosium tomentosum": {
+    "scientificName": "Icosium tomentosum",
+    "facts": []
+  },
+  "ictalurus furcatus": {
+    "scientificName": "Ictalurus furcatus",
+    "facts": [
+      {
+        "text": "The continent's largest catfish, it can live to 20 years, with a typical fish being between 25–46 in (64–117 cm) and 30–70 lb (14–32 kg).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue_catfish",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "An omnivorous predator, it has been introduced in a number of reservoirs and rivers, notably the Santee Cooper lakes of Lake Marion and Lake Moultrie in South Carolina, the James River in Virginia, Powerton Lake in Pekin, Illinois, and Lake Springfield in Springfield, Illinois.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue_catfish",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is also found in some lakes in Florida.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Blue_catfish",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ictalurus punctatus": {
+    "scientificName": "Ictalurus punctatus",
+    "facts": []
+  },
+  "ictidomys parvidens": {
+    "scientificName": "Ictidomys parvidens",
+    "facts": [
+      {
+        "text": "Most burrows have a sleeping chamber for the offspring which is lined with grasses.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rio_Grande_ground_squirrel",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Rio Grande ground squirrel is found in grasslands and scrub habitat from southwestern New Mexico to northern Zacatecas and east to the gulf coast.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rio_Grande_ground_squirrel",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "While much of its original habitat has been destroyed by humans, it has adapted well to human civilization and can now be found on golf courses and other grassy areas such as the sides of highways.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rio_Grande_ground_squirrel",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ictidomys tridecemlineatus": {
+    "scientificName": "Ictidomys tridecemlineatus",
+    "facts": [
+      {
+        "text": "The thirteen-lined ground squirrel (Ictidomys tridecemlineatus), also known as the striped gopher, leopard ground squirrel, and squinny (formerly known as the leopard-spermophile in the age of Audubon), is a species of hibernating ground squirrel that is widely distributed over grasslands and prairies of North America.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Thirteen-lined_ground_squirrel",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "idionotus incurvus": {
+    "scientificName": "Idionotus incurvus",
+    "facts": []
+  },
+  "idionotus siskiyou": {
+    "scientificName": "Idionotus siskiyou",
+    "facts": []
+  },
+  "idionotus tehachapi": {
+    "scientificName": "Idionotus tehachapi",
+    "facts": []
+  },
+  "idionotus tuolumne": {
+    "scientificName": "Idionotus tuolumne",
+    "facts": []
+  },
+  "idionycteris phyllotis": {
+    "scientificName": "Idionycteris phyllotis",
+    "facts": [
+      {
+        "text": "I. phyllotis) is the only species in North America known to emit long, constant frequency-frequency modulated echolocation calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Allen%27s_big-eared_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their fur is basally blackish in color with tips that are a yellow-gray color.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Allen%27s_big-eared_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It occurs in Mexico and in Arizona, California, Nevada, New Mexico, Utah, and Colorado in the United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Allen%27s_big-eared_bat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "idiostatus aberrans": {
+    "scientificName": "Idiostatus aberrans",
+    "facts": []
+  },
+  "idiostatus aequalis": {
+    "scientificName": "Idiostatus aequalis",
+    "facts": []
+  },
+  "idiostatus apollo": {
+    "scientificName": "Idiostatus apollo",
+    "facts": []
+  },
+  "idiostatus callimerus": {
+    "scientificName": "Idiostatus callimerus",
+    "facts": []
+  },
+  "idiostatus fuscopunctatus": {
+    "scientificName": "Idiostatus fuscopunctatus",
+    "facts": []
+  },
+  "idiostatus inermis": {
+    "scientificName": "Idiostatus inermis",
+    "facts": []
+  },
+  "idiostatus inyo": {
+    "scientificName": "Idiostatus inyo",
+    "facts": []
+  },
+  "idiostatus kathleenae": {
+    "scientificName": "Idiostatus kathleenae",
+    "facts": []
+  },
+  "idiostatus martinellii": {
+    "scientificName": "Idiostatus martinellii",
+    "facts": []
+  },
+  "idiostatus wymorei": {
+    "scientificName": "Idiostatus wymorei",
+    "facts": []
+  },
+  "iguana iguana": {
+    "scientificName": "Iguana iguana",
+    "facts": [
+      {
+        "text": "Commonly found in captivity as a pet due to its calm disposition and bright colors, it can be very demanding to care for properly.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Green_iguana",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Usually, this animal is simply called the iguana.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Green_iguana",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It grows to 1.7 m (5.6 ft) in length from head to tail, although a few specimens have grown more than 2 m (6.6 ft) with bodyweights upward of 9 kg (20 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Green_iguana",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ikakogi tayrona": {
+    "scientificName": "Ikakogi tayrona",
+    "facts": [
+      {
+        "text": "It is the only glass frog that is known to show maternal care (in other glass frogs parental care is provided by males, if at all).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ikakogi_tayrona",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is endemic to the Sierra Nevada de Santa Marta, Magdalena Department, Colombia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ikakogi_tayrona",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illyria australensis": {
+    "scientificName": "Illyria australensis",
+    "facts": [
+      {
+        "text": "The species occurs from coastal north-western Western Australia, between Cygnet Bay and Port Hedland, eastwards to Daly Waters in the Northern Territory.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_australensis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adults have been heard from December to February, clinging to the branches and trunks of small trees, uttering metallic, buzzing calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_australensis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illyria burkei": {
+    "scientificName": "Illyria burkei",
+    "facts": []
+  },
+  "illyria hilli": {
+    "scientificName": "Illyria hilli",
+    "facts": [
+      {
+        "text": "The species occurs from the western Top End of the Northern Territory, extending south to Daly Waters and west to the Ord River basin in far north-eastern Western Australia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_hilli",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adults may be heard from September to February, clinging to the stems, upper branches and trunks of small trees, uttering simple buzzing calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_hilli",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illyria ignis": {
+    "scientificName": "Illyria ignis",
+    "facts": [
+      {
+        "text": "The species occurs in the Kimberley region of far north Western Australia, from Kings Sound eastwards to the Northern Territory border.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_ignis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The habitat includes eucalypt woodland and Acacia shrubland.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_ignis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adults may be heard from October to January, clinging in loose aggregations to the stems and branches of trees, uttering persistent, coarse, rattling and buzzing calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_ignis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "illyria major": {
+    "scientificName": "Illyria major",
+    "facts": [
+      {
+        "text": "The species occurs in arid regions of northern Western Australia from Shark Bay, eastwards through the central Northern Territory to Mount Isa in north-western Queensland.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_major",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Adults cling to the stems of shrubs and small trees, uttering loud, penetrating, rattling calls.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Illyria_major",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "imatismus villosus": {
+    "scientificName": "Imatismus villosus",
+    "facts": []
+  },
+  "incertana decorata": {
+    "scientificName": "Incertana decorata",
+    "facts": []
+  },
+  "incilius alvarius": {
+    "scientificName": "Incilius alvarius",
+    "facts": [
+      {
+        "text": "The Colorado River toad can grow to about 190 millimetres (7.5 in) long and is the largest toad in the United States apart from the non-native cane toad (Rhinella marina).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Colorado_River_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Raccoons (Procyon lotor) have learned to pull a toad away from a pond by the back leg, turn it on its back and start feeding on its belly, a strategy that keeps the raccoon well away from the poison glands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Colorado_River_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Ingestion of Bufo toad toxins and eggs by humans has resulted in several reported cases of poisoning, some of which resulted in death.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Colorado_River_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius aucoinae": {
+    "scientificName": "Incilius aucoinae",
+    "facts": [
+      {
+        "text": "It is found in south-western Costa Rica and adjacent western Panama.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_aucoinae",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius canaliferus": {
+    "scientificName": "Incilius canaliferus",
+    "facts": [
+      {
+        "text": "It is found along the Pacific slopes of western El Salvador, Guatemala, and southern Mexico (Oaxaca and Chiapas states).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_canaliferus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Habitat loss and possibly water pollution are threats to this toad.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_canaliferus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius coccifer": {
+    "scientificName": "Incilius coccifer",
+    "facts": [
+      {
+        "text": "It is found in southern Mexico and southeastward in the Central America through Guatemala, El Salvador, Honduras, and Nicaragua to northwestern Costa Rica.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_coccifer",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius coniferus": {
+    "scientificName": "Incilius coniferus",
+    "facts": [
+      {
+        "text": "These colors on its back and other areas of the body are arranged in a camouflage pattern that can be unique between each member of the species.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_coniferus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The toad is commonly found in lowland wet and moist forest zones, and is less frequently found in per-mountain wet forest and lower mountain wet forest zones.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_coniferus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The evergreen toad (also known as the \"green climbing toad\") can be colored with browns, greens, and even yellows.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_coniferus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius gemmifer": {
+    "scientificName": "Incilius gemmifer",
+    "facts": [
+      {
+        "text": "It is endemic to Mexico and known from the Pacific Coast between Acapulco (Guerrero state) and Jamiltepec (Oaxaca state).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jeweled_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a rare species threatened by habitat loss caused by agricultural expansion, wood extraction, and the expansion of plantations.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jeweled_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius luetkenii": {
+    "scientificName": "Incilius luetkenii",
+    "facts": [
+      {
+        "text": "It is found in Mesoamerica along the Pacific versant from central Costa Rica to extreme southern Chiapas, Mexico (including the intervening Guatemala, El Salvador, Honduras, and Nicaragua), as well as dry interior valleys of Guatemala and Honduras and San Juan River drainage in Costa Rica on the Atlantic versant.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_luetkenii",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius marmoreus": {
+    "scientificName": "Incilius marmoreus",
+    "facts": [
+      {
+        "text": "It is endemic to Mexico and found along the Pacific coastal plain between northern Sinaloa and Chiapas.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_marmoreus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a very common species that might locally be affected by extreme habitat alteration.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_marmoreus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius mazatlanensis": {
+    "scientificName": "Incilius mazatlanensis",
+    "facts": [
+      {
+        "text": "It is endemic to Mexico and found in the Pacific coastal plain and slopes from southwestern Chihuahua and northern Sonora south to Colima.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_mazatlanensis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius melanochlorus": {
+    "scientificName": "Incilius melanochlorus",
+    "facts": [
+      {
+        "text": "It is found in southern Nicaragua, in the northern Cordillera Central (central highlands) and on the Atlantic slopes of eastern Costa Rica, and in western Panama.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_melanochlorus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius nebulifer": {
+    "scientificName": "Incilius nebulifer",
+    "facts": [
+      {
+        "text": "It is found on the coast of Gulf of Mexico from Veracruz in Mexico to Mississippi in the United States.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_nebulifer",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Breeding takes place in various kinds of pools, including roadside and irrigation ditches.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_nebulifer",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius occidentalis": {
+    "scientificName": "Incilius occidentalis",
+    "facts": [
+      {
+        "text": "Breeding takes place in streams, and desiccation, alteration and pollution of its breeding habitat are the main threats to this species.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pine_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "In 2016, the enigmatic Bufo intermedius, known only from old museum specimens supposedly collected from Ecuador and long suspected to be related to some Mexican species, was found to be synonym of Incilius occidentalis.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pine_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is endemic to Mexico and found on the Central Mexican Plateau.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pine_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius perplexus": {
+    "scientificName": "Incilius perplexus",
+    "facts": [
+      {
+        "text": "It is endemic to southern Mexico and found in the Tepalcatepec River basin in the state of Michoacán and western Balsas River basin in the state of Guerrero.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_perplexus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is threatened by habitat loss caused by infrastructure development and agricultural expansion.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Incilius_perplexus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "incilius porteri": {
+    "scientificName": "Incilius porteri",
+    "facts": []
+  },
+  "incilius valliceps": {
+    "scientificName": "Incilius valliceps",
+    "facts": [
+      {
+        "text": "Their back varies in color from nearly black, to shades of brown and grey with a distinctive white or yellowish colored stripe down the center, and sometimes lighter colored patches on the sides.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_Coast_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They are typically found not far from a permanent water source, which they use for breeding in the spring, but they are capable of travelling long distances while foraging for food.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_Coast_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The Gulf Coast toad is found in a wide range of habitats, including open grassland, semi-arid regions, light forest, and even suburban backyards.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_Coast_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indirana chiravasi": {
+    "scientificName": "Indirana chiravasi",
+    "facts": [
+      {
+        "text": "It is only known from its type locality, the laterite plateaus by the hill-station of Amboli, Maharashtra.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indirana_chiravasi",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indirana semipalmata": {
+    "scientificName": "Indirana semipalmata",
+    "facts": [
+      {
+        "text": "The species breeds during the monsoons, laying their eggs on moist rocks and tree bark.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indirana_semipalmata",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their tadpoles are terrestrial – hatching, feeding, and undergoing metamorphosis without ever entering any standing bodies of water.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indirana_semipalmata",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indopurana cheeveeda": {
+    "scientificName": "Indopurana cheeveeda",
+    "facts": []
+  },
+  "indotyphlops braminus": {
+    "scientificName": "Indotyphlops braminus",
+    "facts": [
+      {
+        "text": "Indotyphlops braminus, commonly known as the brahminy blind snake and other names, is a non-venomous blind snake species, found mostly in Africa and Asia, and has been introduced in many other parts of the world.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indotyphlops_braminus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "indri indri": {
+    "scientificName": "Indri indri",
+    "facts": [
+      {
+        "text": "The indri ( ; Indri indri), also called the babakoto, is one of the largest living lemurs, with a head-body length of about 64–72 cm (25–28+1⁄2 in) and a weight of between 6 and 9.5 kg (13 and 21 lb).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indri",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The groups are quite vocal, communicating with other groups by singing, roaring and other vocalisations.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indri",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is a diurnal tree-dweller related to the sifakas and, like all lemurs, it is native to Madagascar.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indri",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ingerophrynus biporcatus": {
+    "scientificName": "Ingerophrynus biporcatus",
+    "facts": []
+  },
+  "ingerophrynus celebensis": {
+    "scientificName": "Ingerophrynus celebensis",
+    "facts": [
+      {
+        "text": "It is a common and abundant species found in a wide range of habitats, including primary rainforest, secondary forest, plantations, cultivated land and towns.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sulawesian_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Breeding takes place in ponds, paddy fields, and pools within slow-moving streams.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sulawesian_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ingerophrynus chrysolophus": {
+    "scientificName": "Ingerophrynus chrysolophus",
+    "facts": []
+  },
+  "ingerophrynus divergens": {
+    "scientificName": "Ingerophrynus divergens",
+    "facts": [
+      {
+        "text": "Both of which are novel appearances of these parasitic organisms in I. divergens.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ingerophrynus_divergens",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Malay Peninsula (Thailand, presumably Malaysia), Borneo (Brunei, Indonesia, and Malaysia), Sumatra, and Natuna Islands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ingerophrynus_divergens",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It breeds in standing water and slow-moving intermittent streams.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ingerophrynus_divergens",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ingerophrynus galeatus": {
+    "scientificName": "Ingerophrynus galeatus",
+    "facts": [
+      {
+        "text": "It is found in Cambodia, Laos, and Vietnam.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bony-headed_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Earlier it has been also reported from Hainan Island (China), but these have now been named as a new species, Ingerophrynus ledongensis.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bony-headed_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ingerophrynus ledongensis": {
+    "scientificName": "Ingerophrynus galeatus",
+    "facts": [
+      {
+        "text": "It is found in Cambodia, Laos, and Vietnam.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bony-headed_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Earlier it has been also reported from Hainan Island (China), but these have now been named as a new species, Ingerophrynus ledongensis.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bony-headed_toad",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ingerophrynus parvus": {
+    "scientificName": "Ingerophrynus parvus",
+    "facts": [
+      {
+        "text": "It is found in southern Myanmar, southwestern Thailand, southwestern Cambodia, Peninsular Malaysia, and Java and Sumatra (Indonesia).",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ingerophrynus_parvus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitats are primary and regenerating rainforests where it is found inhabiting streams.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ingerophrynus_parvus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Breeding takes place in pools and slow-moving streams.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ingerophrynus_parvus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ingerophrynus philippinicus": {
+    "scientificName": "Ingerophrynus philippinicus",
+    "facts": []
+  },
+  "ingerophrynus quadriporcatus": {
+    "scientificName": "Ingerophrynus quadriporcatus",
+    "facts": [
+      {
+        "text": "It is found in Peninsular Malaysia, Singapore, Borneo (Sabah, Brunei, Sarawak, and Kalimantan), Sumatra, and the Natuna Islands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ingerophrynus_quadriporcatus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitats are swamp forests, but it has also been found on rubber plantations.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ingerophrynus_quadriporcatus",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "inia geoffrensis": {
+    "scientificName": "Inia geoffrensis",
+    "facts": [
+      {
+        "text": "The Amazon river dolphin is the largest species of river dolphin, with many adult males reaching 185 kilograms (408 lb) in weight, and 2.5 metres (8.2 ft) in length.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Amazon_river_dolphin",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Threats include incidental catch in fishing lines, direct hunting for use as fishing bait or predator control, damming, and pollution.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Amazon_river_dolphin",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Until 2025, it was the only species of river dolphin kept in captivity, mainly in South American countries like Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Amazon_river_dolphin",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "insara apache": {
+    "scientificName": "Insara apache",
+    "facts": []
+  },
+  "insara covilleae": {
+    "scientificName": "Insara covilleae",
+    "facts": []
+  },
+  "insara elegans": {
+    "scientificName": "Insara elegans",
+    "facts": []
+  },
+  "insara gemmicula": {
+    "scientificName": "Insara gemmicula",
+    "facts": []
+  },
+  "insara juniperi": {
+    "scientificName": "Insara juniperi",
+    "facts": []
+  },
+  "insara lamellata": {
+    "scientificName": "Insara lamellata",
+    "facts": []
+  },
+  "insara tessellata": {
+    "scientificName": "Insara tessellata",
+    "facts": []
+  },
+  "inscudderia strigata": {
+    "scientificName": "Inscudderia strigata",
+    "facts": []
+  },
+  "inscudderia taxodii": {
+    "scientificName": "Inscudderia taxodii",
+    "facts": []
+  },
+  "inscudderia walkeri": {
+    "scientificName": "Inscudderia walkeri",
+    "facts": []
+  },
+  "intellagama lesueurii": {
+    "scientificName": "Intellagama lesueurii",
+    "facts": [
+      {
+        "text": "The Gippsland water dragon may be distinguished by its green-blue colour, especially during the breeding season, when this overall colouration is quite distinct.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Australian_water_dragon",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "inthaxara flexa": {
+    "scientificName": "Inthaxara flexa",
+    "facts": []
+  },
+  "inyodectes pallidus": {
+    "scientificName": "Inyodectes pallidus",
+    "facts": []
+  },
+  "ioba leopardina": {
+    "scientificName": "Ioba leopardina",
+    "facts": [
+      {
+        "text": "They normally call from branches near the middle of the tree, well camouflaged against predators when settled on the rough bark.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ioba_leopardina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "They are 4–5 cm (1.6–2.0 in) long, including the wings, and with mottled grey cryptic colouration.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ioba_leopardina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "According to Distant this species is found almost throughout the Ethiopian region, but apparently it is absent in Madagascar.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ioba_leopardina",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ischnocnema abdita": {
+    "scientificName": "Ischnocnema abdita",
+    "facts": []
+  },
+  "ischnocnema bolbodactyla": {
+    "scientificName": "Ischnocnema bolbodactyla",
+    "facts": [
+      {
+        "text": "It is endemic to the southern Rio de Janeiro state in Brazil; records from São Paulo apply to Ischnocnema nigriventris and Ischnocnema gehrti.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ischnocnema_bolbodactyla",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is threatened by habitat loss caused by deforestation, infrastructure development, and fires.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ischnocnema_bolbodactyla",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ischnocnema concolor": {
+    "scientificName": "Ischnocnema concolor",
+    "facts": []
+  },
+  "ischnocnema gualteri": {
+    "scientificName": "Ischnocnema gualteri",
+    "facts": [
+      {
+        "text": "It is endemic to the state of Rio de Janeiro, Brazil, and is only known from the Serra dos Órgãos (\"Organ Mountains\").",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ischnocnema_gualteri",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ischnocnema guentheri": {
+    "scientificName": "Ischnocnema guentheri",
+    "facts": [
+      {
+        "text": "It is found in Argentina, Brazil, and possibly Paraguay.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ischnocnema_guentheri",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ischnocnema henselii": {
+    "scientificName": "Ischnocnema henselii",
+    "facts": [
+      {
+        "text": "It is found in subtropical rain forests in southern Brazil and northeastern Argentina (Misiones Province), and likely in adjacent Paraguay.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ischnocnema_henselii",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Its natural habitat is subtropical or tropical moist lowland forests.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ischnocnema_henselii",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ischnocnema hoehnei": {
+    "scientificName": "Ischnocnema hoehnei",
+    "facts": []
+  },
+  "ischnocnema holti": {
+    "scientificName": "Ischnocnema holti",
+    "facts": [
+      {
+        "text": "It is endemic to the state of Rio de Janeiro, Brazil, and is known from the Serra da Mantiqueira in Itatiaia and Serra dos Órgãos in Teresópolis.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ischnocnema_holti",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "ischnocnema juipoca": {
+    "scientificName": "Ischnocnema juipoca",
+    "facts": []
+  },
+  "ischnocnema lactea": {
+    "scientificName": "Ischnocnema lactea",
+    "facts": []
+  },
+  "ischnocnema manezinho": {
+    "scientificName": "Ischnocnema manezinho",
+    "facts": []
+  },
+  "ischnocnema nasuta": {
+    "scientificName": "Ischnocnema nasuta",
+    "facts": []
+  },
+  "ischnocnema parva": {
+    "scientificName": "Ischnocnema parva",
+    "facts": []
+  },
+  "ischnocnema randorum": {
+    "scientificName": "Ischnocnema randorum",
+    "facts": []
+  },
+  "ischnocnema spanios": {
+    "scientificName": "Ischnocnema spanios",
+    "facts": []
+  },
+  "ischnohyla nigropunctata": {
+    "scientificName": "Ischnohyla nigropunctata",
+    "facts": [
+      {
+        "text": "It is found in New Guinea (both in the Indonesian part (West Papua) and in Papua New Guinea) and some adjacent islands, including Yapen, its type locality, and Gebe in the Maluku Islands.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Black-dotted_tree_frog",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isoodon macrourus": {
+    "scientificName": "Isoodon macrourus",
+    "facts": [
+      {
+        "text": "The northern brown bandicoot (Isoodon macrourus), a marsupial species, is a bandicoot found only on the northern and eastern coasts of Australia and nearby islands, mainly Papua New Guinea.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Northern_brown_bandicoot",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The two species differ in both size, with the northern brown bandicoot larger, and regional locality, in that the southern brown bandicoot is found only on the southern coastline of Australia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Northern_brown_bandicoot",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The northern brown bandicoot has typical body and tail lengths of 40 and 15 cm (15.7 and 5.9 in), respectively.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Northern_brown_bandicoot",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isoodon obesulus": {
+    "scientificName": "Isoodon obesulus",
+    "facts": [
+      {
+        "text": "The southern brown bandicoot (Isoodon obesulus) is a short-nosed bandicoot, a type of marsupial, found mostly in southern Australia.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Southern_brown_bandicoot",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isophya camptoxypha": {
+    "scientificName": "Isophya camptoxypha",
+    "facts": []
+  },
+  "isophya costata": {
+    "scientificName": "Isophya costata",
+    "facts": [
+      {
+        "text": "The wings are vestigial and scale-like; in the male, the visible wing length is slightly shorter than that of the pronotum, while in the female the wing length is about half that of the pronotum.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isophya_costata",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "A white line runs backward from the eye along the edges of the pronotum and through the margin of the wing to the wing's tip.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isophya_costata",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is one of the largest representatives of its genus.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isophya_costata",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isophya kraussii": {
+    "scientificName": "Isophya kraussii",
+    "facts": [
+      {
+        "text": "It is found in Poland, Germany, Austria, the Czech Republic, Slovakia, Slovenia, Croatia and Hungary.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isophya_kraussii",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The imagines appear early in the year from about mid-June, but the majority are to be found from July.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isophya_kraussii",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isophya mavromoustakisi": {
+    "scientificName": "Isophya mavromoustakisi",
+    "facts": []
+  },
+  "isophya modesta": {
+    "scientificName": "Isophya modesta",
+    "facts": []
+  },
+  "isophya modestior": {
+    "scientificName": "Isophya modestior",
+    "facts": []
+  },
+  "isophya obtusa": {
+    "scientificName": "Isophya obtusa",
+    "facts": []
+  },
+  "isophya pavelii": {
+    "scientificName": "Isophya pavelii",
+    "facts": []
+  },
+  "isophya pienensis": {
+    "scientificName": "Isophya pienensis",
+    "facts": []
+  },
+  "isophya plevnensis": {
+    "scientificName": "Isophya plevnensis",
+    "facts": []
+  },
+  "isophya posthumoidalis": {
+    "scientificName": "Isophya posthumoidalis",
+    "facts": []
+  },
+  "isophya pyrenaea": {
+    "scientificName": "Isophya pyrenaea",
+    "facts": []
+  },
+  "isophya rhodopensis": {
+    "scientificName": "Isophya rhodopensis",
+    "facts": []
+  },
+  "isophya savignyi": {
+    "scientificName": "Isophya savignyi",
+    "facts": []
+  },
+  "isophya speciosa": {
+    "scientificName": "Isophya speciosa",
+    "facts": []
+  },
+  "isophya stysi": {
+    "scientificName": "Isophya stysi",
+    "facts": []
+  },
+  "isophya taurica": {
+    "scientificName": "Isophya taurica",
+    "facts": []
+  },
+  "isophya tosevski": {
+    "scientificName": "Isophya tosevski",
+    "facts": []
+  },
+  "isopsera brevissima": {
+    "scientificName": "Isopsera brevissima",
+    "facts": []
+  },
+  "isothrix bistriata": {
+    "scientificName": "Isothrix bistriata",
+    "facts": [
+      {
+        "text": "They are nocturnal and arboreal animals found in lowland evergreen rainforest, probably restricted to igapó and várzea habitats.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-crowned_brush-tailed_rat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in Bolivia, Brazil, Colombia, Ecuador, Peru, and Venezuela.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-crowned_brush-tailed_rat",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla angustilineata": {
+    "scientificName": "Isthmohyla angustilineata",
+    "facts": [
+      {
+        "text": "It is a nocturnal species that breeds in small puddles and water-filled depressions.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Narrow-lined_tree_frog",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla calypsa": {
+    "scientificName": "Isthmohyla calypsa",
+    "facts": [
+      {
+        "text": "Prior to its description in 1996, this species was confused with Isthmohyla lancasteri, a species now known from lower altitudes only.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_calypsa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla debilis": {
+    "scientificName": "Isthmohyla debilis",
+    "facts": [
+      {
+        "text": "The dorsal color is drab green with small, black flecks, turning white with black flecking on the flanks.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_debilis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Habitat loss caused by agriculture, logging, and human settlement represent additional threats.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_debilis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla lancasteri": {
+    "scientificName": "Isthmohyla lancasteri",
+    "facts": [
+      {
+        "text": "The tadpoles are relatively large and have oval body with a long, muscular tail and short tail fins.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_lancasteri",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is endemic to humid premontane slopes of the Cordillera de Talamanca in Costa Rica and western Panama.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_lancasteri",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "Their color is brown, with some darker or green markings.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_lancasteri",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla picadoi": {
+    "scientificName": "Isthmohyla picadoi",
+    "facts": []
+  },
+  "isthmohyla pictipes": {
+    "scientificName": "Isthmohyla pictipes",
+    "facts": []
+  },
+  "isthmohyla pseudopuma": {
+    "scientificName": "Isthmohyla pseudopuma",
+    "facts": [
+      {
+        "text": "It is found in Costa Rica and Panama.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_pseudopuma",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla rivularis": {
+    "scientificName": "Isthmohyla rivularis",
+    "facts": [
+      {
+        "text": "The species was thought to already have become extinct, but in 2007, it was re-discovered in the Monteverde Cloud Forest of Costa Rica when a single male was found.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_rivularis",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla tica": {
+    "scientificName": "Isthmohyla tica",
+    "facts": [
+      {
+        "text": "Males usually call from vegetation overhanging the fastest-flowing stretches of streams, about 1–3 m (3–10 ft) above the water.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_tica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in the Cordillera de Tilarán, Cordillera Central, and Cordillera de Talamanca of Costa Rica and western Panama.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_tica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "The tadpoles have small, somewhat flattened body and a very long tail with low fins.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Isthmohyla_tica",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "isthmohyla zeteki": {
+    "scientificName": "Isthmohyla zeteki",
+    "facts": []
+  },
+  "isyndus obscurus": {
+    "scientificName": "Isyndus obscurus",
+    "facts": []
+  },
+  "italohippus albicornis": {
+    "scientificName": "Italohippus albicornis",
+    "facts": []
+  },
+  "italohippus modestus": {
+    "scientificName": "Italohippus modestus",
+    "facts": []
+  },
+  "italohippus monticola": {
+    "scientificName": "Italohippus monticola",
+    "facts": []
+  },
+  "itapotihyla langsdorffii": {
+    "scientificName": "Itapotihyla langsdorffii",
+    "facts": [
+      {
+        "text": "It is monotypic, being represented by the single species Itapotihyla langsdorffii, commonly known as the ocellated treefrog.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Itapotihyla",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      },
+      {
+        "text": "It is found in the Atlantic Forest biome of Brazil, with an isolated population in eastern Paraguay and adjacent Brazil and northeastern Argentina.",
+        "sourceName": "Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Itapotihyla",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "excerpt": true
+      }
+    ]
+  },
+  "itara kirejtshuki": {
+    "scientificName": "Itara kirejtshuki",
+    "facts": []
+  },
+  "itara minor": {
+    "scientificName": "Itara minor",
+    "facts": []
+  },
+  "ischyra plana": {
+    "scientificName": "Turpilia plana",
+    "facts": []
+  },
+  "ischyra vigens": {
+    "scientificName": "Turpilia vigens",
+    "facts": []
+  }
+}

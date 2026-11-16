@@ -98,6 +98,23 @@ describe('DetectionDetail all-time species count', () => {
     expect(url.searchParams.has('end_date')).toBe(false);
   });
 
+  it('updates the sourced fun fact when moving between species', async () => {
+    const { container, rerender } = detailTest.render({ detectionId: 'one' });
+    await waitFor(() =>
+      expect(within(container).getByText(/Blue Jays are not blue because/)).toBeInTheDocument()
+    );
+    const section = container.querySelector('section[aria-labelledby="fun-fact-heading"]');
+    expect(section?.querySelector('a')).toHaveAttribute(
+      'href',
+      'https://www.allaboutbirds.org/guide/Blue_Jay/overview'
+    );
+    await rerender({ detectionId: 'two' });
+    await waitFor(() =>
+      expect(within(container).getByText(/A cardinal may spend hours/)).toBeInTheDocument()
+    );
+    expect(within(container).queryByText(/Blue Jays are not blue because/)).not.toBeInTheDocument();
+  });
+
   it('displays a valid zero count', async () => {
     vi.mocked(fetchWithCSRF).mockResolvedValue({ total: 0 });
     const { container } = detailTest.render({ detectionId: 'one' });

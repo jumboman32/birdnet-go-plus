@@ -259,7 +259,9 @@
       "patterns": "Mønstre",
       "environment": "Miljø",
       "dataQuality": "Datakvalitet"
-    }
+    },
+    "quickSearch": "Hurtigsøk",
+    "skipToContent": "Hopp til hovedinnhold"
   },
   "about": {
     "title": "BirdNET-Go",
@@ -916,6 +918,12 @@
         "exploreEbirdAria": "Utforsk eBird (åpnes i en ny fane)",
         "compareCalls": "Sammenlign lyder",
         "compareCallsAria": "Sammenlign lyder fra {name} på Cornell All About Birds (åpnes i en ny fane)"
+      },
+      "funFact": {
+        "title": "Visste du?",
+        "another": "Et annet faktum",
+        "unavailable": "Det finnes ennå ingen kildebelagte fakta for denne arten.",
+        "loadFailed": "Fakta kunne ikke lastes. Prøv igjen."
       }
     },
     "headers": {
@@ -1992,6 +2000,23 @@
       "used": "brukt",
       "free": "ledig",
       "ram": "RAM"
+    },
+    "stationHealth": {
+      "title": "Stasjonens tilstand",
+      "description": "Sanntidsstatus for kameraer, visuell import og lydanalyse.",
+      "camerasOnline": "Kameraer på nett",
+      "audioInference": "Lydinferens (gjennomsnitt)",
+      "lastAudio": "Siste vellykkede lydanalyse",
+      "imported": "Importerte observasjoner",
+      "pipeline": "Behandlingsstatus",
+      "lastImport": "Siste vellykkede import",
+      "notConfigured": "Ikke konfigurert",
+      "paused": "Planlagt pause",
+      "importFailures": "Importfeil (økt)",
+      "audioDrops": "Tapte lydblokker (økt)",
+      "updated": "Kontrollert kl. {time}",
+      "partialError": "Noen statuskontroller mislyktes. Utilgjengelige målinger vises som ukjente; oppdater for å prøve igjen.",
+      "liveNote": "Kun sanntidsstatus. Økttellere nullstilles ved omstart. Kameraoppetid, videoinferensens forsinkelse, YA-WAMF-status og synkroniseringsforsinkelse måles ikke her."
     }
   },
   "terminal": {

@@ -361,6 +361,21 @@ describe('i18n store - locale loading', () => {
       );
   }
 
+  it('does not enumerate the dictionary again for each translated label', async () => {
+    const { store } = await startHeld();
+    expect(store.t('greeting')).toBe('Hello');
+    const keysSpy = vi.spyOn(Object, 'keys');
+    try {
+      for (let index = 0; index < 100; index++) {
+        store.t('greeting');
+        store.hasTranslations();
+      }
+      expect(keysSpy).not.toHaveBeenCalled();
+    } finally {
+      keysSpy.mockRestore();
+    }
+  });
+
   it('sets the html lang attribute once the new locale messages have loaded', async () => {
     const store = await import('./store.svelte');
     await store.waitForTranslations();

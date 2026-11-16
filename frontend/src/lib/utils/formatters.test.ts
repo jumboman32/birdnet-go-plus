@@ -2,7 +2,7 @@
  * Tests for date and time formatting utilities
  */
 
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import {
   formatDate,
   formatDateTime,
@@ -22,6 +22,27 @@ import {
 import { getLocalDateString } from './date';
 
 describe('formatters', () => {
+  it('reuses locale formatters for repeated values without caching the formatted output', async () => {
+    vi.resetModules();
+    const formatters = await import('./formatters');
+    const numberSpy = vi.spyOn(Intl, 'NumberFormat');
+    const relativeSpy = vi.spyOn(Intl, 'RelativeTimeFormat');
+    try {
+      expect(formatters.formatNumber(1234, 2)).toBe('1,234.00');
+      expect(formatters.formatNumber(5678, 2)).toBe('5,678.00');
+      expect(formatters.formatNumber(12, 0)).toBe('12');
+      expect(numberSpy).toHaveBeenCalledTimes(2);
+
+      const now = Date.now();
+      expect(formatters.formatRelativeTime(now - 5 * 60 * 1000)).toBe('5 minutes ago');
+      expect(formatters.formatRelativeTime(now - 10 * 60 * 1000)).toBe('10 minutes ago');
+      expect(relativeSpy).toHaveBeenCalledTimes(1);
+    } finally {
+      numberSpy.mockRestore();
+      relativeSpy.mockRestore();
+    }
+  });
+
   describe('formatDate', () => {
     it('formats Date objects correctly', () => {
       const date = new Date('2024-08-25T15:30:00');
