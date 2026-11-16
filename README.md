@@ -7,7 +7,7 @@ A custom fork of BirdNET-Go with additional tools for exploring local bird and w
 </p>
 
 - Six photographic detection cards, a wider dashboard, and a dark green theme.
-- Weekly bird calendar comparing local eBird history with microphone detections.
+- Weekly bird calendar comparing local eBird history with microphone detections. (requires import)
 - Regional species checklist tracking lifetime detections against county and state eBird species lists.
 - Recent eBird observations and BirdCast migration context.
 - Native Frigate integration with live cameras, snapshot cards in Recent Detections,
